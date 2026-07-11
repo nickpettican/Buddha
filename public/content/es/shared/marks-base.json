@@ -1,0 +1,603 @@
+{
+  "major": [
+    {
+      "n": 1,
+      "name": "Pies de pisada uniforme",
+      "native": "supratiṣṭhita-pāda",
+      "anchor": "feet"
+    },
+    {
+      "n": 2,
+      "name": "Ruedas de mil radios en las plantas de los pies",
+      "native": "cakrāṅkita-pāda-tala",
+      "anchor": "feet"
+    },
+    {
+      "n": 3,
+      "name": "Talones prominentes",
+      "native": "āyata-pārṣṇi",
+      "anchor": "feet"
+    },
+    {
+      "n": 4,
+      "name": "Dedos largos en manos y pies",
+      "native": "dīrghāṅguli",
+      "anchor": "hands"
+    },
+    {
+      "n": 5,
+      "name": "Manos y pies suaves y delicados",
+      "native": "mṛdu-taruṇa-hasta-pāda",
+      "anchor": "hands"
+    },
+    {
+      "n": 6,
+      "name": "Líneas en forma de red en manos y pies",
+      "native": "jālāvanaddha-hasta-pāda",
+      "anchor": "hands"
+    },
+    {
+      "n": 7,
+      "name": "Tobillos elevados",
+      "native": "ucchaṅkha-pāda",
+      "anchor": "feet"
+    },
+    {
+      "n": 8,
+      "name": "Piernas como las de un antílope",
+      "native": "aiṇeya-jaṅgha",
+      "anchor": "legs"
+    },
+    {
+      "n": 9,
+      "name": "Manos que llegan a las rodillas estando de pie",
+      "native": "sthitānavanata-pralamba-bāhu",
+      "anchor": "arms"
+    },
+    {
+      "n": 10,
+      "name": "Órgano masculino recogido en una vaina",
+      "native": "kośagata-vasti-guhya",
+      "anchor": "hips"
+    },
+    {
+      "n": 11,
+      "name": "Tez de matiz dorado",
+      "native": "suvarṇa-varṇa",
+      "anchor": "full"
+    },
+    {
+      "n": 12,
+      "name": "Piel tan fina que el polvo no se adhiere",
+      "native": "sūkṣma-cchavi",
+      "anchor": "torso"
+    },
+    {
+      "n": 13,
+      "name": "Un solo pelo en cada poro",
+      "native": "ekaika-roma",
+      "anchor": "torso"
+    },
+    {
+      "n": 14,
+      "name": "Vello corporal que se riza hacia arriba",
+      "native": "ūrdhvāgra-roma",
+      "anchor": "torso"
+    },
+    {
+      "n": 15,
+      "name": "Cuerpo erguido como el de Brahmā",
+      "native": "ṛju-gātra",
+      "anchor": "full"
+    },
+    {
+      "n": 16,
+      "name": "Siete superficies convexas",
+      "native": "saptotsada",
+      "anchor": "chest"
+    },
+    {
+      "n": 17,
+      "name": "Torso como el de un león",
+      "native": "siṃha-pūrvārdha-kāya",
+      "anchor": "chest"
+    },
+    {
+      "n": 18,
+      "name": "Sin hueco entre los hombros",
+      "native": "citāntarāṃsa",
+      "anchor": "shoulders"
+    },
+    {
+      "n": 19,
+      "name": "Proporcionado como un baniano: envergadura igual a la estatura",
+      "native": "nyagrodha-parimaṇḍala",
+      "anchor": "full"
+    },
+    {
+      "n": 20,
+      "name": "Hombros uniformemente redondeados",
+      "native": "susaṃvṛtta-skandha",
+      "anchor": "shoulders"
+    },
+    {
+      "n": 21,
+      "name": "Sentido del gusto supremo",
+      "native": "rasa-rasāgra",
+      "anchor": "throat"
+    },
+    {
+      "n": 22,
+      "name": "Mandíbula como la de un león",
+      "native": "siṃha-hanu",
+      "anchor": "face"
+    },
+    {
+      "n": 23,
+      "name": "Cuarenta dientes",
+      "native": "catvāriṃśad-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 24,
+      "name": "Dientes uniformes",
+      "native": "sama-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 25,
+      "name": "Dientes sin espacios entre sí",
+      "native": "aviraḷa-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 26,
+      "name": "Caninos de un blanco resplandeciente",
+      "native": "suśukla-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 27,
+      "name": "Lengua larga y esbelta",
+      "native": "prabhūta-jihvā",
+      "anchor": "mouth"
+    },
+    {
+      "n": 28,
+      "name": "Voz como la de Brahmā, como el ave karavīka",
+      "native": "brahma-svara",
+      "anchor": "throat"
+    },
+    {
+      "n": 29,
+      "name": "Ojos de azul profundo",
+      "native": "abhinīla-netra",
+      "anchor": "eyes"
+    },
+    {
+      "n": 30,
+      "name": "Pestañas como las de un buey",
+      "native": "gopakṣma-netra",
+      "anchor": "eyes"
+    },
+    {
+      "n": 31,
+      "name": "Ūrṇā: un pelo blanco entre las cejas",
+      "native": "ūrṇā-kośa",
+      "anchor": "brow"
+    },
+    {
+      "n": 32,
+      "name": "Uṣṇīṣa: la protuberancia de la coronilla",
+      "native": "uṣṇīṣa-śiraska",
+      "anchor": "crown"
+    }
+  ],
+  "minor": [
+    {
+      "n": 1,
+      "name": "Uñas redondeadas",
+      "anchor": "hands"
+    },
+    {
+      "n": 2,
+      "name": "Uñas de color cobrizo",
+      "anchor": "hands"
+    },
+    {
+      "n": 3,
+      "name": "Uñas brillantes",
+      "anchor": "hands"
+    },
+    {
+      "n": 4,
+      "name": "Dedos redondeados en manos y pies",
+      "anchor": "hands"
+    },
+    {
+      "n": 5,
+      "name": "Dedos largos en manos y pies",
+      "anchor": "hands"
+    },
+    {
+      "n": 6,
+      "name": "Dedos bien proporcionados en manos y pies",
+      "anchor": "hands"
+    },
+    {
+      "n": 7,
+      "name": "Venas ocultas",
+      "anchor": "full"
+    },
+    {
+      "n": 8,
+      "name": "Tobillos ocultos",
+      "anchor": "feet"
+    },
+    {
+      "n": 9,
+      "name": "Articulaciones ocultas",
+      "anchor": "full"
+    },
+    {
+      "n": 10,
+      "name": "Pies uniformes",
+      "anchor": "feet"
+    },
+    {
+      "n": 11,
+      "name": "Talones anchos",
+      "anchor": "feet"
+    },
+    {
+      "n": 12,
+      "name": "Líneas uniformes en las manos",
+      "anchor": "hands"
+    },
+    {
+      "n": 13,
+      "name": "Líneas nítidas en las manos",
+      "anchor": "hands"
+    },
+    {
+      "n": 14,
+      "name": "Líneas profundas en las manos",
+      "anchor": "hands"
+    },
+    {
+      "n": 15,
+      "name": "Líneas rectas en las manos",
+      "anchor": "hands"
+    },
+    {
+      "n": 16,
+      "name": "Líneas bien dispuestas en las manos",
+      "anchor": "hands"
+    },
+    {
+      "n": 17,
+      "name": "Labios rojos como el fruto del bimba",
+      "anchor": "mouth"
+    },
+    {
+      "n": 18,
+      "name": "Una voz que no es estridente",
+      "anchor": "throat"
+    },
+    {
+      "n": 19,
+      "name": "Una lengua flexible, suave y cobriza",
+      "anchor": "mouth"
+    },
+    {
+      "n": 20,
+      "name": "Una voz melodiosa como el barrito de un elefante o el trueno",
+      "anchor": "throat"
+    },
+    {
+      "n": 21,
+      "name": "Brazos largos",
+      "anchor": "arms"
+    },
+    {
+      "n": 22,
+      "name": "Un cuerpo de limpieza excelente",
+      "anchor": "full"
+    },
+    {
+      "n": 23,
+      "name": "Un cuerpo suave",
+      "anchor": "full"
+    },
+    {
+      "n": 24,
+      "name": "Un cuerpo libre de miedo o vacilación",
+      "anchor": "full"
+    },
+    {
+      "n": 25,
+      "name": "Un cuerpo bien proporcionado",
+      "anchor": "full"
+    },
+    {
+      "n": 26,
+      "name": "Un cuerpo heroico",
+      "anchor": "full"
+    },
+    {
+      "n": 27,
+      "name": "Un cuerpo hermoso",
+      "anchor": "full"
+    },
+    {
+      "n": 28,
+      "name": "Un cuerpo bien compuesto",
+      "anchor": "full"
+    },
+    {
+      "n": 29,
+      "name": "Rótulas anchas y bien desarrolladas",
+      "anchor": "legs"
+    },
+    {
+      "n": 30,
+      "name": "Un cuerpo redondeado",
+      "anchor": "full"
+    },
+    {
+      "n": 31,
+      "name": "Un cuerpo muy terso",
+      "anchor": "full"
+    },
+    {
+      "n": 32,
+      "name": "Un cuerpo erguido",
+      "anchor": "full"
+    },
+    {
+      "n": 33,
+      "name": "Un cuerpo bien estructurado",
+      "anchor": "full"
+    },
+    {
+      "n": 34,
+      "name": "Un ombligo profundo",
+      "anchor": "torso"
+    },
+    {
+      "n": 35,
+      "name": "Un ombligo que no está torcido",
+      "anchor": "torso"
+    },
+    {
+      "n": 36,
+      "name": "Un ombligo que se estrecha",
+      "anchor": "torso"
+    },
+    {
+      "n": 37,
+      "name": "Conducta pura como la de un sabio",
+      "anchor": "full"
+    },
+    {
+      "n": 38,
+      "name": "Una figura sumamente atractiva",
+      "anchor": "full"
+    },
+    {
+      "n": 39,
+      "name": "Una apariencia pura",
+      "anchor": "full"
+    },
+    {
+      "n": 40,
+      "name": "Un cuerpo que resplandece y disipa la oscuridad",
+      "anchor": "full"
+    },
+    {
+      "n": 41,
+      "name": "El andar sereno de un elefante",
+      "anchor": "full"
+    },
+    {
+      "n": 42,
+      "name": "La zancada de un león",
+      "anchor": "full"
+    },
+    {
+      "n": 43,
+      "name": "El paso de un gran toro",
+      "anchor": "full"
+    },
+    {
+      "n": 44,
+      "name": "El vuelo descendente de un cisne",
+      "anchor": "full"
+    },
+    {
+      "n": 45,
+      "name": "Pasos que giran hacia la derecha",
+      "anchor": "feet"
+    },
+    {
+      "n": 46,
+      "name": "Costados redondeados",
+      "anchor": "torso"
+    },
+    {
+      "n": 47,
+      "name": "Costados bien proporcionados",
+      "anchor": "torso"
+    },
+    {
+      "n": 48,
+      "name": "Costados rectos",
+      "anchor": "torso"
+    },
+    {
+      "n": 49,
+      "name": "Una cintura fina como la curva de un arco",
+      "anchor": "torso"
+    },
+    {
+      "n": 50,
+      "name": "Un cuerpo libre de imperfecciones y manchas oscuras",
+      "anchor": "full"
+    },
+    {
+      "n": 51,
+      "name": "Caninos redondeados",
+      "anchor": "mouth"
+    },
+    {
+      "n": 52,
+      "name": "Caninos afilados y bien espaciados",
+      "anchor": "mouth"
+    },
+    {
+      "n": 53,
+      "name": "Una nariz elegantemente alta",
+      "anchor": "face"
+    },
+    {
+      "n": 54,
+      "name": "Ojos claros",
+      "anchor": "eyes"
+    },
+    {
+      "n": 55,
+      "name": "Ojos inmaculados",
+      "anchor": "eyes"
+    },
+    {
+      "n": 56,
+      "name": "Ojos cálidos",
+      "anchor": "eyes"
+    },
+    {
+      "n": 57,
+      "name": "Ojos alargados",
+      "anchor": "eyes"
+    },
+    {
+      "n": 58,
+      "name": "Ojos grandes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 59,
+      "name": "Ojos como lotos azules",
+      "anchor": "eyes"
+    },
+    {
+      "n": 60,
+      "name": "Cejas uniformes",
+      "anchor": "brow"
+    },
+    {
+      "n": 61,
+      "name": "Cejas pobladas",
+      "anchor": "brow"
+    },
+    {
+      "n": 62,
+      "name": "Cejas oscuras",
+      "anchor": "brow"
+    },
+    {
+      "n": 63,
+      "name": "Cejas continuas",
+      "anchor": "brow"
+    },
+    {
+      "n": 64,
+      "name": "Cejas que se afinan",
+      "anchor": "brow"
+    },
+    {
+      "n": 65,
+      "name": "Mejillas llenas",
+      "anchor": "face"
+    },
+    {
+      "n": 66,
+      "name": "Mejillas uniformes",
+      "anchor": "face"
+    },
+    {
+      "n": 67,
+      "name": "Mejillas sin imperfecciones",
+      "anchor": "face"
+    },
+    {
+      "n": 68,
+      "name": "Mejillas libres de todo rubor de ira",
+      "anchor": "face"
+    },
+    {
+      "n": 69,
+      "name": "Órganos de los sentidos claramente formados",
+      "anchor": "face"
+    },
+    {
+      "n": 70,
+      "name": "Un mechón perfecto entre las cejas",
+      "anchor": "brow"
+    },
+    {
+      "n": 71,
+      "name": "Rostro y frente proporcionados",
+      "anchor": "face"
+    },
+    {
+      "n": 72,
+      "name": "Una cabeza grande",
+      "anchor": "crown"
+    },
+    {
+      "n": 73,
+      "name": "Cabello negro",
+      "anchor": "crown"
+    },
+    {
+      "n": 74,
+      "name": "Cabello uniforme",
+      "anchor": "crown"
+    },
+    {
+      "n": 75,
+      "name": "Cabello fragante",
+      "anchor": "crown"
+    },
+    {
+      "n": 76,
+      "name": "Cabello suave",
+      "anchor": "crown"
+    },
+    {
+      "n": 77,
+      "name": "Cabello bien cuidado",
+      "anchor": "crown"
+    },
+    {
+      "n": 78,
+      "name": "Cabello bien dispuesto",
+      "anchor": "crown"
+    },
+    {
+      "n": 79,
+      "name": "Cabello rizado",
+      "anchor": "crown"
+    },
+    {
+      "n": 80,
+      "name": "Cabello que se riza formando emblemas auspiciosos",
+      "anchor": "crown"
+    }
+  ],
+  "note": {
+    "heading": "La semejanza más cercana",
+    "body": "Do Tulku Rinpoche habla de la estatua tenida por la más parecida a Śākyamuni en vida: hecha a partir de la memoria de una anciana que había visto al Buda antes de su muerte — ella falleció antes de terminarla, dejando un dedo del pie incompleto. Por lo demás, cualquier imagen sirve: los Budas redondeados de Japón y Taiwán, el Buda tailandés con túnicas 'ceñidas a su cuerpo', el Buda nepalí y tibetano de ojos alargados que 'simbolizan la sabiduría'.",
+    "citation": "Do Tulku Rinpoche, enseñanza oral"
+  }
+}

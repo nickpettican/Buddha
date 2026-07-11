@@ -1,0 +1,33 @@
+{
+  "title": "What the Buddha Taught",
+  "intro": "The Vajrayāna receives the Buddha's teaching as tantra in four classes, distinguished by their balance of outer ritual and inner yoga — the classification of the Sarma schools.",
+  "source": "The tantras",
+  "system": {
+    "name": "The Four Classes of Tantra",
+    "url": "https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-theory/the-differences-among-the-four-classes-of-tantra",
+    "note": "Sarma fourfold classification, as presented by Study Buddhism"
+  },
+  "sections": [
+    {
+      "heading": "Action Tantra",
+      "native": "kriyā",
+      "body": "The first class stresses outward action: ritual purity, cleanliness, fasting, mudrās, mantras and offerings. The practitioner relates to the deity as a servant to a lord, receiving accomplishment from a being visualised as superior to oneself. Outer conduct carries most of the weight here, with inner yoga still lightly developed."
+    },
+    {
+      "heading": "Conduct Tantra",
+      "native": "caryā",
+      "body": "Also called performance tantra, this class holds outer ritual and inner yoga in equal balance. The practitioner meets the deity not as a servant but as a companion, a near-equal. Its most celebrated text is the Mahāvairocana Sūtra, which pairs elaborate ritual with meditation on arising as the deity."
+    },
+    {
+      "heading": "Yoga Tantra",
+      "native": "yoga — incl. Tattvasaṃgraha, Sarvadurgatipariśodhana",
+      "body": "Here inner yoga outweighs outward ritual. The practitioner meditates on being the deity, uniting method and wisdom through the four seals. Its root text is the Compendium of Truth of All the Tathāgatas (Tattvasaṃgraha); the Purification of All Bad Rebirths (Sarvadurgatipariśodhana) belongs here too, turning the same yoga to the welfare of the dead. These Yoga tantras are also the heart of East Asian esoteric Buddhism: received through Tang China and carried to Japan by Kūkai, they are maintained there by the Shingon school to this day."
+    },
+    {
+      "heading": "Unexcelled Yoga Tantra",
+      "native": "anuttarayoga — incl. Guhyasamāja, Kālacakra, Saṃvarodaya",
+      "body": "The highest class works almost entirely within. Through the generation stage the practitioner arises as the deity; through the completion stage they work directly with the subtle body — its channels, winds and drops — to actualise the innate clear-light mind. The Guhyasamāja, Cakrasaṃvara (Saṃvarodaya) and Kālacakra tantras belong here.",
+      "restricted": true
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "title": "The Tipiṭaka",
+  "intro": "The three baskets of the Pali Canon, preserved by the Theravāda school. The divisions below follow SuttaCentral, the standard scholarly reference for the early texts.",
+  "source": "The Pali Tipiṭaka, preserved by the Theravāda school",
+  "system": {
+    "name": "SuttaCentral",
+    "url": "https://suttacentral.net",
+    "note": "divisions and ordering as SuttaCentral presents the Tipiṭaka"
+  },
+  "baskets": [
+    {
+      "name": "Sutta Piṭaka",
+      "native": "The basket of discourses",
+      "description": "The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.",
+      "contents": [
+        "Dīgha Nikāya — long discourses",
+        "Majjhima Nikāya — middle discourses",
+        "Saṃyutta Nikāya — linked discourses",
+        "Aṅguttara Nikāya — numbered discourses",
+        "Khuddaka Nikāya — minor collection"
+      ]
+    },
+    {
+      "name": "Vinaya Piṭaka",
+      "native": "The basket of discipline",
+      "description": "The training and communal life of monastics: the precepts for monks and nuns, each with the incident that occasioned it, together with the procedures of ordination, the observance days and the settling of disputes. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages: this South Indian Theravāda recension, and the North Indian Mūlasarvāstivāda and Dharmaguptaka recensions kept by the northern traditions.",
+      "contents": [
+        "Bhikkhu Vibhaṅga — monks' rules",
+        "Bhikkhunī Vibhaṅga — nuns' rules",
+        "Khandhakas — monastic procedures",
+        "Parivāra — summaries and analyses"
+      ]
+    },
+    {
+      "name": "Abhidhamma Piṭaka",
+      "native": "The basket of higher doctrine",
+      "description": "A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.",
+      "contents": [
+        "Dhammasaṅgaṇī",
+        "Vibhaṅga",
+        "Dhātukathā",
+        "Puggalapaññatti",
+        "Kathāvatthu",
+        "Yamaka",
+        "Paṭṭhāna"
+      ]
+    }
+  ],
+  "next": {
+    "mode": "mahayana",
+    "label": "The Mahāyāna inherits these three baskets and expands each one — switch to Mahāyāna mode to watch the canon grow."
+  }
+}

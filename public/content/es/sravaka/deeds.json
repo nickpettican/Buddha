@@ -1,0 +1,44 @@
+{
+  "title": "Los cuatro grandes acontecimientos",
+  "intro": "La tradición pali recuerda la vida del Buda a través de cuatro acontecimientos decisivos, en cuatro lugares que el propio Buda señaló como dignos de peregrinación para un discípulo fiel.",
+  "source": "Mahāparinibbāna Sutta (DN 16)",
+  "deeds": [
+    {
+      "n": 1,
+      "name": "Nacimiento en Lumbinī",
+      "native": "jāti",
+      "description": "El primero de los cuatro lugares inspiradores que el Buda señaló para la peregrinación: 'Aquí nació el Realizado.' En Lumbinī el bodhisatta tomó nacimiento en su existencia final, la vida en la que despertaría. Quien lo visita con fe, y muere en un viaje así, renace en un buen lugar, un reino celestial.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/birth-lumbini.jpg"
+    },
+    {
+      "n": 2,
+      "name": "Despertar en Bodhgayā",
+      "native": "abhisambodhi",
+      "description": "El segundo lugar inspirador: 'Aquí el Realizado despertó como un Buda supremo y plenamente despierto.' Al pie del árbol Bodhi su larga búsqueda terminó y alcanzó lo no nacido y lo inmortal, convirtiéndose en el Buda, el Despierto.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/complete-awakening.jpg"
+    },
+    {
+      "n": 3,
+      "name": "Primer discurso en Isipatana",
+      "native": "dhammacakkappavattana",
+      "description": "El tercer lugar inspirador: 'Aquí el Realizado puso a rodar la suprema Rueda del Dhamma.' En el Parque de los Ciervos de Isipatana enseñó a los cinco ascetas que una vez fueron sus compañeros, poniendo la enseñanza en movimiento y fundando la comunidad.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/turning-the-wheel.jpg"
+    },
+    {
+      "n": 4,
+      "name": "Nibbāna final en Kusinārā",
+      "native": "parinibbāna",
+      "description": "El cuarto lugar inspirador: 'Aquí el Realizado quedó plenamente extinguido en el elemento de la extinción sin residuo.' En Kusinārā, entre dos árboles sala, pasó al Nibbāna final, terminada para siempre la rueda del nacimiento y la muerte.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/parinirvana.jpg"
+    }
+  ],
+  "outro": {
+    "heading": "El poder de su nombre",
+    "body": "El Buda señaló estos lugares para el recuerdo, y el recuerdo mismo lleva su poder: el simple hecho de pensar en el Buda, oír su nombre o ver su imagen 'es en sí mismo una acción virtuosa' — una práctica completa, no ligada a ninguna postura, lugar o estado de ánimo. Jigme Khyentse Rinpoche cuenta que unos mercaderes en el mar, amenazados por un monstruo marino, invocaron el nombre del Buda — y en el momento en que oyó el nombre se calmó y los perdonó, pues el monstruo había tomado refugio en una vida pasada, y el nombre cambió su karma.",
+    "citation": "Jigme Khyentse Rinpoche, enseñanza oral sobre el Buda"
+  }
+}

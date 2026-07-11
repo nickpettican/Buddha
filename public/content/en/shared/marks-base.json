@@ -1,0 +1,603 @@
+{
+  "major": [
+    {
+      "n": 1,
+      "name": "Feet with level tread",
+      "native": "supratiṣṭhita-pāda",
+      "anchor": "feet"
+    },
+    {
+      "n": 2,
+      "name": "Thousand-spoked wheels on the soles of the feet",
+      "native": "cakrāṅkita-pāda-tala",
+      "anchor": "feet"
+    },
+    {
+      "n": 3,
+      "name": "Projecting heels",
+      "native": "āyata-pārṣṇi",
+      "anchor": "feet"
+    },
+    {
+      "n": 4,
+      "name": "Long fingers and toes",
+      "native": "dīrghāṅguli",
+      "anchor": "hands"
+    },
+    {
+      "n": 5,
+      "name": "Soft and tender hands and feet",
+      "native": "mṛdu-taruṇa-hasta-pāda",
+      "anchor": "hands"
+    },
+    {
+      "n": 6,
+      "name": "Net-like lines on hands and feet",
+      "native": "jālāvanaddha-hasta-pāda",
+      "anchor": "hands"
+    },
+    {
+      "n": 7,
+      "name": "High-raised ankles",
+      "native": "ucchaṅkha-pāda",
+      "anchor": "feet"
+    },
+    {
+      "n": 8,
+      "name": "Legs like an antelope's",
+      "native": "aiṇeya-jaṅgha",
+      "anchor": "legs"
+    },
+    {
+      "n": 9,
+      "name": "Hands that reach the knees when standing",
+      "native": "sthitānavanata-pralamba-bāhu",
+      "anchor": "arms"
+    },
+    {
+      "n": 10,
+      "name": "Male organ enclosed in a sheath",
+      "native": "kośagata-vasti-guhya",
+      "anchor": "hips"
+    },
+    {
+      "n": 11,
+      "name": "Golden-hued complexion",
+      "native": "suvarṇa-varṇa",
+      "anchor": "full"
+    },
+    {
+      "n": 12,
+      "name": "Skin so fine that no dust adheres",
+      "native": "sūkṣma-cchavi",
+      "anchor": "torso"
+    },
+    {
+      "n": 13,
+      "name": "One hair to each pore",
+      "native": "ekaika-roma",
+      "anchor": "torso"
+    },
+    {
+      "n": 14,
+      "name": "Body hairs curling upwards",
+      "native": "ūrdhvāgra-roma",
+      "anchor": "torso"
+    },
+    {
+      "n": 15,
+      "name": "Body straight as Brahmā's",
+      "native": "ṛju-gātra",
+      "anchor": "full"
+    },
+    {
+      "n": 16,
+      "name": "Seven convex surfaces",
+      "native": "saptotsada",
+      "anchor": "chest"
+    },
+    {
+      "n": 17,
+      "name": "Torso like a lion's",
+      "native": "siṃha-pūrvārdha-kāya",
+      "anchor": "chest"
+    },
+    {
+      "n": 18,
+      "name": "No hollow between the shoulders",
+      "native": "citāntarāṃsa",
+      "anchor": "shoulders"
+    },
+    {
+      "n": 19,
+      "name": "Proportioned like a banyan tree: arm-span equal to height",
+      "native": "nyagrodha-parimaṇḍala",
+      "anchor": "full"
+    },
+    {
+      "n": 20,
+      "name": "Evenly rounded shoulders",
+      "native": "susaṃvṛtta-skandha",
+      "anchor": "shoulders"
+    },
+    {
+      "n": 21,
+      "name": "Supreme sense of taste",
+      "native": "rasa-rasāgra",
+      "anchor": "throat"
+    },
+    {
+      "n": 22,
+      "name": "Jaw like a lion's",
+      "native": "siṃha-hanu",
+      "anchor": "face"
+    },
+    {
+      "n": 23,
+      "name": "Forty teeth",
+      "native": "catvāriṃśad-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 24,
+      "name": "Even teeth",
+      "native": "sama-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 25,
+      "name": "Teeth without gaps",
+      "native": "aviraḷa-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 26,
+      "name": "Gleaming white canine teeth",
+      "native": "suśukla-danta",
+      "anchor": "mouth"
+    },
+    {
+      "n": 27,
+      "name": "Long and slender tongue",
+      "native": "prabhūta-jihvā",
+      "anchor": "mouth"
+    },
+    {
+      "n": 28,
+      "name": "Voice like Brahmā's, like the karavīka bird",
+      "native": "brahma-svara",
+      "anchor": "throat"
+    },
+    {
+      "n": 29,
+      "name": "Deep-blue eyes",
+      "native": "abhinīla-netra",
+      "anchor": "eyes"
+    },
+    {
+      "n": 30,
+      "name": "Eyelashes like an ox's",
+      "native": "gopakṣma-netra",
+      "anchor": "eyes"
+    },
+    {
+      "n": 31,
+      "name": "Ūrṇā: a white hair between the eyebrows",
+      "native": "ūrṇā-kośa",
+      "anchor": "brow"
+    },
+    {
+      "n": 32,
+      "name": "Uṣṇīṣa: the crown protuberance",
+      "native": "uṣṇīṣa-śiraska",
+      "anchor": "crown"
+    }
+  ],
+  "minor": [
+    {
+      "n": 1,
+      "name": "Rounded fingernails",
+      "anchor": "hands"
+    },
+    {
+      "n": 2,
+      "name": "Copper-coloured nails",
+      "anchor": "hands"
+    },
+    {
+      "n": 3,
+      "name": "Glossy nails",
+      "anchor": "hands"
+    },
+    {
+      "n": 4,
+      "name": "Rounded fingers and toes",
+      "anchor": "hands"
+    },
+    {
+      "n": 5,
+      "name": "Long fingers and toes",
+      "anchor": "hands"
+    },
+    {
+      "n": 6,
+      "name": "Well-proportioned fingers and toes",
+      "anchor": "hands"
+    },
+    {
+      "n": 7,
+      "name": "Concealed veins",
+      "anchor": "full"
+    },
+    {
+      "n": 8,
+      "name": "Concealed anklebones",
+      "anchor": "feet"
+    },
+    {
+      "n": 9,
+      "name": "Concealed joints",
+      "anchor": "full"
+    },
+    {
+      "n": 10,
+      "name": "Even feet",
+      "anchor": "feet"
+    },
+    {
+      "n": 11,
+      "name": "Broad heels",
+      "anchor": "feet"
+    },
+    {
+      "n": 12,
+      "name": "Even lines on the hands",
+      "anchor": "hands"
+    },
+    {
+      "n": 13,
+      "name": "Clear lines on the hands",
+      "anchor": "hands"
+    },
+    {
+      "n": 14,
+      "name": "Deep lines on the hands",
+      "anchor": "hands"
+    },
+    {
+      "n": 15,
+      "name": "Straight lines on the hands",
+      "anchor": "hands"
+    },
+    {
+      "n": 16,
+      "name": "Well-arranged lines on the hands",
+      "anchor": "hands"
+    },
+    {
+      "n": 17,
+      "name": "Lips red like the bimba fruit",
+      "anchor": "mouth"
+    },
+    {
+      "n": 18,
+      "name": "A voice that is not loud",
+      "anchor": "throat"
+    },
+    {
+      "n": 19,
+      "name": "A supple, soft, coppery tongue",
+      "anchor": "mouth"
+    },
+    {
+      "n": 20,
+      "name": "A voice melodious as an elephant's trumpet or thunder",
+      "anchor": "throat"
+    },
+    {
+      "n": 21,
+      "name": "Long arms",
+      "anchor": "arms"
+    },
+    {
+      "n": 22,
+      "name": "An excellently clean body",
+      "anchor": "full"
+    },
+    {
+      "n": 23,
+      "name": "A soft body",
+      "anchor": "full"
+    },
+    {
+      "n": 24,
+      "name": "A body free of fear or hesitancy",
+      "anchor": "full"
+    },
+    {
+      "n": 25,
+      "name": "A well-proportioned body",
+      "anchor": "full"
+    },
+    {
+      "n": 26,
+      "name": "A heroic body",
+      "anchor": "full"
+    },
+    {
+      "n": 27,
+      "name": "A beautiful body",
+      "anchor": "full"
+    },
+    {
+      "n": 28,
+      "name": "A well-composed body",
+      "anchor": "full"
+    },
+    {
+      "n": 29,
+      "name": "Broad, well-developed kneecaps",
+      "anchor": "legs"
+    },
+    {
+      "n": 30,
+      "name": "A rounded body",
+      "anchor": "full"
+    },
+    {
+      "n": 31,
+      "name": "A very smooth body",
+      "anchor": "full"
+    },
+    {
+      "n": 32,
+      "name": "A straight body",
+      "anchor": "full"
+    },
+    {
+      "n": 33,
+      "name": "A well-structured body",
+      "anchor": "full"
+    },
+    {
+      "n": 34,
+      "name": "A deep navel",
+      "anchor": "torso"
+    },
+    {
+      "n": 35,
+      "name": "A navel that is not crooked",
+      "anchor": "torso"
+    },
+    {
+      "n": 36,
+      "name": "A tapering navel",
+      "anchor": "torso"
+    },
+    {
+      "n": 37,
+      "name": "Conduct pure as a sage's",
+      "anchor": "full"
+    },
+    {
+      "n": 38,
+      "name": "An exceedingly attractive form",
+      "anchor": "full"
+    },
+    {
+      "n": 39,
+      "name": "A pure appearance",
+      "anchor": "full"
+    },
+    {
+      "n": 40,
+      "name": "A body that shines, dispelling darkness",
+      "anchor": "full"
+    },
+    {
+      "n": 41,
+      "name": "The serene gait of an elephant",
+      "anchor": "full"
+    },
+    {
+      "n": 42,
+      "name": "The stride of a lion",
+      "anchor": "full"
+    },
+    {
+      "n": 43,
+      "name": "The step of a great bull",
+      "anchor": "full"
+    },
+    {
+      "n": 44,
+      "name": "The swoop of a swan",
+      "anchor": "full"
+    },
+    {
+      "n": 45,
+      "name": "Steps that circle to the right",
+      "anchor": "feet"
+    },
+    {
+      "n": 46,
+      "name": "Rounded sides",
+      "anchor": "torso"
+    },
+    {
+      "n": 47,
+      "name": "Well-proportioned sides",
+      "anchor": "torso"
+    },
+    {
+      "n": 48,
+      "name": "Straight sides",
+      "anchor": "torso"
+    },
+    {
+      "n": 49,
+      "name": "A waist slight as a bow's curve",
+      "anchor": "torso"
+    },
+    {
+      "n": 50,
+      "name": "A body free of blemishes and dark spots",
+      "anchor": "full"
+    },
+    {
+      "n": 51,
+      "name": "Rounded canine teeth",
+      "anchor": "mouth"
+    },
+    {
+      "n": 52,
+      "name": "Sharp, well-spaced canines",
+      "anchor": "mouth"
+    },
+    {
+      "n": 53,
+      "name": "An elegantly high nose",
+      "anchor": "face"
+    },
+    {
+      "n": 54,
+      "name": "Clear eyes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 55,
+      "name": "Stainless eyes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 56,
+      "name": "Warm eyes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 57,
+      "name": "Elongated eyes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 58,
+      "name": "Large eyes",
+      "anchor": "eyes"
+    },
+    {
+      "n": 59,
+      "name": "Eyes like blue lotuses",
+      "anchor": "eyes"
+    },
+    {
+      "n": 60,
+      "name": "Even eyebrows",
+      "anchor": "brow"
+    },
+    {
+      "n": 61,
+      "name": "Thick eyebrows",
+      "anchor": "brow"
+    },
+    {
+      "n": 62,
+      "name": "Dark eyebrows",
+      "anchor": "brow"
+    },
+    {
+      "n": 63,
+      "name": "Continuous eyebrows",
+      "anchor": "brow"
+    },
+    {
+      "n": 64,
+      "name": "Tapered eyebrows",
+      "anchor": "brow"
+    },
+    {
+      "n": 65,
+      "name": "Plump cheeks",
+      "anchor": "face"
+    },
+    {
+      "n": 66,
+      "name": "Even cheeks",
+      "anchor": "face"
+    },
+    {
+      "n": 67,
+      "name": "Unblemished cheeks",
+      "anchor": "face"
+    },
+    {
+      "n": 68,
+      "name": "Cheeks free of any flush of anger",
+      "anchor": "face"
+    },
+    {
+      "n": 69,
+      "name": "Clearly formed sense organs",
+      "anchor": "face"
+    },
+    {
+      "n": 70,
+      "name": "A perfect tuft of hair between the brows",
+      "anchor": "brow"
+    },
+    {
+      "n": 71,
+      "name": "A proportional face and forehead",
+      "anchor": "face"
+    },
+    {
+      "n": 72,
+      "name": "A large head",
+      "anchor": "crown"
+    },
+    {
+      "n": 73,
+      "name": "Black hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 74,
+      "name": "Even hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 75,
+      "name": "Fragrant hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 76,
+      "name": "Soft hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 77,
+      "name": "Well-kempt hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 78,
+      "name": "Well-arranged hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 79,
+      "name": "Curly hair",
+      "anchor": "crown"
+    },
+    {
+      "n": 80,
+      "name": "Hair curling into auspicious emblems",
+      "anchor": "crown"
+    }
+  ],
+  "note": {
+    "heading": "The nearest likeness",
+    "body": "Do Tulku Rinpoche tells of the statue held closest to how Śākyamuni looked while alive: made from the memory of an old woman who had seen the Buddha before he passed away — she died before finishing it, leaving one toe incomplete. Otherwise any image serves: the rounded Japanese and Taiwanese Buddhas, the Thai Buddha with robes 'clinging to his body', the Nepalese and Tibetan Buddha with long eyes that 'symbolise wisdom.'",
+    "citation": "Do Tulku Rinpoche, oral teaching"
+  }
+}

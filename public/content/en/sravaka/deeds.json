@@ -1,0 +1,44 @@
+{
+  "title": "The Four Great Events",
+  "intro": "The Pali tradition remembers the Buddha's life through four decisive events, at four places the Buddha himself named as worthy of pilgrimage for a faithful disciple.",
+  "source": "Mahāparinibbāna Sutta (DN 16)",
+  "deeds": [
+    {
+      "n": 1,
+      "name": "Birth at Lumbinī",
+      "native": "jāti",
+      "description": "The first of the four inspiring places the Buddha named for pilgrimage: 'Here the Realized One was born.' At Lumbinī the bodhisatta took birth into his final existence, the life in which he would awaken. One who visits in faith, and who should die on such a journey, is reborn in a good place, a heavenly realm.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/birth-lumbini.jpg"
+    },
+    {
+      "n": 2,
+      "name": "Awakening at Bodhgayā",
+      "native": "abhisambodhi",
+      "description": "The second inspiring place: 'Here the Realized One became awakened as a supreme fully awakened Buddha.' At the foot of the Bodhi tree his long search ended and he reached the unborn and the deathless, becoming the Buddha, the Awakened One.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/complete-awakening.jpg"
+    },
+    {
+      "n": 3,
+      "name": "First discourse at Isipatana",
+      "native": "dhammacakkappavattana",
+      "description": "The third inspiring place: 'Here the supreme Wheel of Dhamma was rolled forth by the Realized One.' In the Deer Park at Isipatana he taught the five ascetics who had once been his companions, setting the teaching in motion and founding the community.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/turning-the-wheel.jpg"
+    },
+    {
+      "n": 4,
+      "name": "Final Nibbāna at Kusinārā",
+      "native": "parinibbāna",
+      "description": "The fourth inspiring place: 'Here the Realized One was fully quenched in the element of extinguishment with no residue.' At Kusinārā, between two sal trees, he passed into final Nibbāna, the round of birth and death ended for good.",
+      "citation": "DN 16, §28",
+      "image": "img/deeds/parinirvana.jpg"
+    }
+  ],
+  "outro": {
+    "heading": "The power of his name",
+    "body": "The Buddha named these places for recollection, and recollection itself carries his power: simply thinking of the Buddha, hearing his name, or seeing his image 'is in itself a virtuous action' — a complete practice, bound to no posture, place or mood. Jigme Khyentse Rinpoche tells of merchants at sea threatened by a sea monster who called out the Buddha's name — and the moment it heard the name it grew calm and spared them, for the monster had taken refuge in a past life, and the name changed its karma.",
+    "citation": "Jigme Khyentse Rinpoche, oral teaching on the Buddha"
+  }
+}

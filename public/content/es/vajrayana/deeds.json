@@ -1,0 +1,103 @@
+{
+  "title": "Los doce actos",
+  "intro": "El Vajrayāna comparte los doce actos del cuerpo de emanación supremo, y lee cada uno como signo externo de un yoga interno: etapas del camino representadas en el escenario de la historia.",
+  "source": "Kālacakra Tantra; Guhyasamāja Tantra",
+  "deeds": [
+    {
+      "n": 1,
+      "name": "El descenso desde Tuṣita",
+      "description": "El descenso de la consciencia desde su reposo sin forma al maṇḍala de la práctica: la mente del despertar que deja el fundamento de la realidad para adoptar un cuerpo de método por el bien de los seres.",
+      "citation": null,
+      "image": "img/deeds/descent-from-tushita.jpg",
+      "restricted": true
+    },
+    {
+      "n": 2,
+      "name": "La entrada en el seno materno",
+      "description": "La consciencia entra en el cuerpo sutil, en el canal central, cuando la mente del practicante toma residencia dentro de la deidad generada.",
+      "citation": null,
+      "image": "img/deeds/entering-the-womb.jpg",
+      "restricted": true
+    },
+    {
+      "n": 3,
+      "name": "El nacimiento en el bosque de Lumbinī",
+      "description": "La fase de generación que da fruto: la deidad surge plenamente formada, y el practicante nace de nuevo en el cuerpo iluminado, completo con sus marcas.",
+      "citation": null,
+      "image": "img/deeds/birth-lumbini.jpg",
+      "restricted": true
+    },
+    {
+      "n": 4,
+      "name": "El dominio de las artes y las ciencias",
+      "description": "Las ciencias yóguicas dominadas — mantra, mudrā y maṇḍala —, las destrezas del camino asumidas y llevadas a la perfección.",
+      "citation": null,
+      "image": "img/deeds/mastery-of-arts.jpg",
+      "restricted": true
+    },
+    {
+      "n": 5,
+      "name": "La vida entre las consortes del palacio",
+      "description": "Método y sabiduría unidos. Lo que ata al ser mundano se convierte, en el camino, en la unión que da lugar a la gran dicha.",
+      "citation": null,
+      "image": "img/deeds/life-among-the-consorts.jpg",
+      "restricted": true
+    },
+    {
+      "n": 6,
+      "name": "La gran partida",
+      "description": "La renuncia vuelta hacia dentro: los vientos y la atención retirados de los objetos externos, dejando atrás el hogar de la percepción ordinaria.",
+      "citation": null,
+      "image": "img/deeds/great-departure.jpg",
+      "restricted": true
+    },
+    {
+      "n": 7,
+      "name": "Seis años de austeridades",
+      "description": "La larga labor de la fase de culminación: reunir los vientos en el canal central, el trabajo disciplinado que hace madurar la realización.",
+      "citation": null,
+      "image": "img/deeds/6-years-austerities.jpg",
+      "restricted": true
+    },
+    {
+      "n": 8,
+      "name": "La marcha hacia el asiento del despertar",
+      "description": "Los vientos y la mente convergen en el corazón, sobre la gota indestructible: el practicante llega al asiento interno del despertar.",
+      "citation": null,
+      "image": "img/deeds/going-to-the-seat.jpg",
+      "restricted": true
+    },
+    {
+      "n": 9,
+      "name": "La derrota de Māra",
+      "description": "Los cuatro māras vencidos mientras los vientos se disuelven: la disolución semejante a la muerte que ningún miedo ni distracción puede ya perturbar.",
+      "citation": null,
+      "image": "img/deeds/defeat-mara.jpg",
+      "restricted": true
+    },
+    {
+      "n": 10,
+      "name": "El despertar completo",
+      "description": "El amanecer de la luz clara y el surgimiento de su unión con el cuerpo ilusorio: la budeidad actualizada en el interior, en esta misma vida.",
+      "citation": null,
+      "image": "img/deeds/complete-awakening.jpg",
+      "restricted": true
+    },
+    {
+      "n": 11,
+      "name": "El giro de la rueda del Dharma",
+      "description": "De esa unión, actividad sin esfuerzo por los seres: la palabra iluminada que surge por sí misma, el cuerpo ilusorio que enseña sin artificio.",
+      "citation": null,
+      "image": "img/deeds/turning-the-wheel.jpg",
+      "restricted": true
+    },
+    {
+      "n": 12,
+      "name": "El paso al Mahāparinirvāṇa",
+      "description": "No un final sino un reposo: toda apariencia se resuelve de nuevo en el dharmakāya, el fundamento de luz clara del que surgió todo el despliegue.",
+      "citation": null,
+      "image": "img/deeds/parinirvana.jpg",
+      "restricted": true
+    }
+  ]
+}

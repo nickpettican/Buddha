@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-mode="mahayana">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>☸</text></svg>" />
+  <title>Marks &amp; Signs — The Awakened One</title>
+  <meta name="description" content="The 32 major marks and 80 minor signs of a great being, explored on a 3D figure of the Buddha." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Alegreya:wght@700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:wght@600;700&family=Spectral:ital,wght@0,300;0,400;1,300&family=Space+Grotesk:wght@500;700&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/styles/main.css" />
+</head>
+<body class="page-bg">
+  <div class="marks-layout">
+    <aside class="marks-list">
+      <p id="marks-intro" style="font-size:.88rem;color:var(--ink-soft)"></p>
+      <div class="marks-tabs" role="group" aria-label="Mark group">
+        <button type="button" data-group="major" aria-pressed="true">32 major marks</button>
+        <button type="button" data-group="minor" aria-pressed="false">80 minor signs</button>
+      </div>
+      <ol id="marks-list"></ol>
+    </aside>
+    <div class="marks-stage">
+      <div id="mark-detail" class="mark-detail"></div>
+    </div>
+  </div>
+  <script type="module" src="/src/js/marks-page.js"></script>
+</body>
+</html>

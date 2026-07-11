@@ -1,0 +1,536 @@
+{
+  "intro": "The thirty-two marks of a great man (mahāpurisalakkhaṇa) as taught in the Lakkhana Sutta (DN 30), each the result of past kamma. The eighty minor marks follow the Milindaṭīkā.",
+  "source": "Lakkhana Sutta (DN 30); Milindaṭīkā (eighty minor marks)",
+  "major": {
+    "1": {
+      "description": "He sets his foot down evenly, lifts it evenly, and touches the ground evenly with the whole sole.",
+      "meaning": "The fruit of lives steadfast in skilful conduct — good deeds of body, speech and mind, giving, keeping precepts, honouring parents and elders. As a sign it means he cannot be stopped by any foe, within or without."
+    },
+    "2": {
+      "description": "On the soles of his feet are thousand-spoked wheels, complete with rims and hubs.",
+      "meaning": "The fruit of bringing safety and happiness to many, dispelling their fear and giving freely. It portends a great following."
+    },
+    "3": {
+      "description": "His heels are stretched and long.",
+      "meaning": "The fruit of giving up killing, laying down the rod and sword, and living in sympathy for all beings. It portends long life."
+    },
+    "4": {
+      "description": "His fingers are long, soft and tender.",
+      "meaning": "The fruit of cherishing living beings and doing no harm; a sign of long life."
+    },
+    "5": {
+      "description": "His hands and feet are soft and tender.",
+      "meaning": "The fruit of drawing people together through giving, kind words, care and fair treatment. It portends a loyal, united following."
+    },
+    "6": {
+      "description": "His hands and feet are serried, the fingers and toes set close and even.",
+      "meaning": "The fruit of the four ways of being inclusive; a sign of a cohesive, well-managed retinue."
+    },
+    "7": {
+      "description": "The tops of his feet are arched and high.",
+      "meaning": "The fruit of meaningful, principled speech that taught and benefited many. It portends that he becomes foremost among beings."
+    },
+    "8": {
+      "description": "His calves are rounded like those of an antelope.",
+      "meaning": "The fruit of teaching a craft or knowledge thoroughly, so that others learned quickly and without strain. A sign that he swiftly gains what befits him."
+    },
+    "9": {
+      "description": "Standing upright without bending, the palms of both hands reach to his knees.",
+      "meaning": "The fruit of weighing people fairly and giving each their due. It portends great wealth — for a Buddha, the wealth of faith, virtue and wisdom."
+    },
+    "10": {
+      "description": "His private parts are sheathed within a foreskin.",
+      "meaning": "The fruit of reuniting long-separated family, friends and companions. It portends many heroic sons."
+    },
+    "11": {
+      "description": "He is golden-coloured; his skin shines like lustrous gold.",
+      "meaning": "The fruit of an even temper under criticism, and of gifts of fine, soft cloth. It portends the getting of fine garments."
+    },
+    "12": {
+      "description": "His skin is so delicate that dust and dirt do not cling to his body.",
+      "meaning": "The fruit of seeking out the wise and asking what is skilful and unskilful. It portends great wisdom."
+    },
+    "13": {
+      "description": "His body hairs grow singly, one to each pore.",
+      "meaning": "The fruit of truthful, honest speech that never deceived. It portends many close and devoted adherents."
+    },
+    "14": {
+      "description": "His body hairs stand up, blue-black, curling clockwise.",
+      "meaning": "The fruit of meaningful, welfare-bringing speech; a sign that he becomes foremost among beings."
+    },
+    "15": {
+      "description": "His body is tall and straight-limbed, like that of Brahmā.",
+      "meaning": "The fruit of giving up killing and living in kindness; a sign of long life."
+    },
+    "16": {
+      "description": "He has bulging muscles in seven places — both hands, both feet, both shoulders, and the chest.",
+      "meaning": "The fruit of giving delicious food and drink. It portends the getting of fine, tasty food."
+    },
+    "17": {
+      "description": "His chest and the upper part of his body are shaped like a lion's.",
+      "meaning": "The fruit of wishing and working for others' welfare and freedom from decline. It portends that he never declines in any attainment."
+    },
+    "18": {
+      "description": "He is filled out between the shoulders, with no hollow.",
+      "meaning": "The fruit of seeking the flourishing of others; a sign of never declining."
+    },
+    "19": {
+      "description": "His proportions are those of a banyan: his arm-span equals his height.",
+      "meaning": "The fruit of judging each person fairly and giving them their due; a sign of great wealth."
+    },
+    "20": {
+      "description": "His shoulders and torso are evenly rounded.",
+      "meaning": "The fruit of desiring others' welfare and non-decline."
+    },
+    "21": {
+      "description": "His sense of taste is unsurpassed; raised taste-buds in his throat spread the flavour evenly.",
+      "meaning": "The fruit of never harming beings with fist, stone, rod or sword. It portends rare illness and a body fit for meditation."
+    },
+    "22": {
+      "description": "His jaw is like that of a lion.",
+      "meaning": "The fruit of giving up idle chatter and speaking only what is timely, true and beneficial. A sign that no foe can overthrow him."
+    },
+    "23": {
+      "description": "He has forty teeth.",
+      "meaning": "The fruit of giving up divisive speech and reconciling those at odds. It portends a following that cannot be divided."
+    },
+    "24": {
+      "description": "His teeth are even.",
+      "meaning": "The fruit of right livelihood, free of fraud, cheating and violence. It portends a pure retinue."
+    },
+    "25": {
+      "description": "His teeth are set close, without gaps.",
+      "meaning": "The fruit of harmonising the divided; a sign of an indivisible following."
+    },
+    "26": {
+      "description": "His teeth are perfectly white.",
+      "meaning": "The fruit of an honest livelihood; a sign of a pure retinue."
+    },
+    "27": {
+      "description": "His tongue is large, long and slender.",
+      "meaning": "The fruit of gentle, pleasing, heartfelt speech. It portends a compelling, persuasive voice."
+    },
+    "28": {
+      "description": "His voice is like Brahmā's, like the song of the karavīka cuckoo.",
+      "meaning": "The fruit of kindly, agreeable words; a sign that his speech compels and persuades."
+    },
+    "29": {
+      "description": "His eyes are deep blue, the colour of indigo.",
+      "meaning": "The fruit of looking on others directly and kindly, never with a glare or sidelong glance. He is looked upon with love."
+    },
+    "30": {
+      "description": "His eyelashes are like a cow's.",
+      "meaning": "The fruit of a straightforward, kindly gaze; a sign that he is dear and beloved."
+    },
+    "31": {
+      "description": "Between his eyebrows grows a tuft of hair, soft and white like cotton-wool.",
+      "meaning": "The fruit of truthful, honest speech; a sign of many devoted adherents."
+    },
+    "32": {
+      "description": "The crown of his head rises like a turban.",
+      "meaning": "The fruit of leading others in skilful conduct as their forerunner. It portends a great following."
+    }
+  },
+  "minor": {
+    "1": {
+      "name": "Fingers without spaces",
+      "anchor": "hands",
+      "description": "His fingers are set close, without spaces between them."
+    },
+    "2": {
+      "name": "Graduated fingers",
+      "anchor": "hands",
+      "description": "His fingers taper evenly, each graduated to the next."
+    },
+    "3": {
+      "name": "Rounded fingers",
+      "anchor": "hands",
+      "description": "His fingers are rounded."
+    },
+    "4": {
+      "name": "Copper-coloured nails",
+      "anchor": "hands",
+      "description": "His nails are the colour of copper."
+    },
+    "5": {
+      "name": "Prominent nails",
+      "anchor": "hands",
+      "description": "His nails are raised and prominent."
+    },
+    "6": {
+      "name": "Glossy nails",
+      "anchor": "hands",
+      "description": "His nails are glossy."
+    },
+    "7": {
+      "name": "Hidden anklebones",
+      "anchor": "feet",
+      "description": "His anklebones do not protrude."
+    },
+    "8": {
+      "name": "Even feet",
+      "anchor": "feet",
+      "description": "His feet are even."
+    },
+    "9": {
+      "name": "The gait of an elephant",
+      "anchor": "full",
+      "description": "He walks with the gait of an elephant."
+    },
+    "10": {
+      "name": "The gait of a lion",
+      "anchor": "full",
+      "description": "He walks with the gait of a lion."
+    },
+    "11": {
+      "name": "The gait of a goose",
+      "anchor": "full",
+      "description": "He walks with the gait of a goose."
+    },
+    "12": {
+      "name": "The gait of a bull",
+      "anchor": "full",
+      "description": "He walks with the gait of a bull."
+    },
+    "13": {
+      "name": "Limbs inclining to the right",
+      "anchor": "full",
+      "description": "His limbs incline to the right."
+    },
+    "14": {
+      "name": "Kneecaps charming on all sides",
+      "anchor": "legs",
+      "description": "His kneecaps are charming from every side."
+    },
+    "15": {
+      "name": "Full genitals",
+      "anchor": "hips",
+      "description": "His genitals are full and complete."
+    },
+    "16": {
+      "name": "A navel without flaw",
+      "anchor": "torso",
+      "description": "His navel is without flaw."
+    },
+    "17": {
+      "name": "A deep navel",
+      "anchor": "torso",
+      "description": "His navel is deep."
+    },
+    "18": {
+      "name": "A navel turning to the right",
+      "anchor": "torso",
+      "description": "His navel turns to the right."
+    },
+    "19": {
+      "name": "Thighs like a plantain",
+      "anchor": "legs",
+      "description": "His thighs are beautiful, like the stem of a plantain."
+    },
+    "20": {
+      "name": "Arms like Erāvaṇa's trunk",
+      "anchor": "arms",
+      "description": "His arms are shaped like the trunk of Erāvaṇa, the great elephant."
+    },
+    "21": {
+      "name": "Graduated limbs",
+      "anchor": "full",
+      "description": "His limbs taper evenly."
+    },
+    "22": {
+      "name": "Smooth limbs",
+      "anchor": "full",
+      "description": "His limbs are smooth."
+    },
+    "23": {
+      "name": "Pure limbs",
+      "anchor": "full",
+      "description": "His limbs are pure."
+    },
+    "24": {
+      "name": "Well-arranged limbs",
+      "anchor": "full",
+      "description": "His limbs are well arranged."
+    },
+    "25": {
+      "name": "Limbs neither too big nor too small",
+      "anchor": "full",
+      "description": "Every limb is neither too large nor too small."
+    },
+    "26": {
+      "name": "Unsluggish limbs",
+      "anchor": "full",
+      "description": "His limbs are supple and never sluggish."
+    },
+    "27": {
+      "name": "Limbs free of spots",
+      "anchor": "full",
+      "description": "His limbs are free of spots and blemishes."
+    },
+    "28": {
+      "name": "Graduated, pleasant limbs",
+      "anchor": "full",
+      "description": "His limbs are evenly formed and pleasing."
+    },
+    "29": {
+      "name": "Purified limbs",
+      "anchor": "full",
+      "description": "His limbs are wholly purified."
+    },
+    "30": {
+      "name": "Limbs strong as a million elephants",
+      "anchor": "full",
+      "description": "His limbs carry the strength of a million elephants."
+    },
+    "31": {
+      "name": "A prominent nose",
+      "anchor": "face",
+      "description": "His nose is prominent."
+    },
+    "32": {
+      "name": "A well-shaped nose",
+      "anchor": "face",
+      "description": "His nose is well shaped."
+    },
+    "33": {
+      "name": "Red gums",
+      "anchor": "mouth",
+      "description": "His gums are red."
+    },
+    "34": {
+      "name": "Clean teeth",
+      "anchor": "mouth",
+      "description": "His teeth are clean."
+    },
+    "35": {
+      "name": "Purified sense faculties",
+      "anchor": "face",
+      "description": "His sense faculties are wholly purified."
+    },
+    "36": {
+      "name": "Rounded canine teeth",
+      "anchor": "mouth",
+      "description": "His canine teeth are rounded."
+    },
+    "37": {
+      "name": "Lips red like ripe fruit",
+      "anchor": "mouth",
+      "description": "His lips are red like ripe fruit."
+    },
+    "38": {
+      "name": "A long face",
+      "anchor": "face",
+      "description": "His face is long."
+    },
+    "39": {
+      "name": "Deep lines on the hands",
+      "anchor": "hands",
+      "description": "The lines of his hands are deep."
+    },
+    "40": {
+      "name": "Long lines on the hands",
+      "anchor": "hands",
+      "description": "The lines of his hands are long."
+    },
+    "41": {
+      "name": "Straight lines on the hands",
+      "anchor": "hands",
+      "description": "The lines of his hands are straight."
+    },
+    "42": {
+      "name": "Well-shaped lines on the hands",
+      "anchor": "hands",
+      "description": "The lines of his hands are well shaped and pleasing."
+    },
+    "43": {
+      "name": "A proportionate body",
+      "anchor": "full",
+      "description": "His body is well proportioned."
+    },
+    "44": {
+      "name": "Full cheeks",
+      "anchor": "face",
+      "description": "His cheeks are full."
+    },
+    "45": {
+      "name": "Long, large eyes",
+      "anchor": "eyes",
+      "description": "His eyes are long and large."
+    },
+    "46": {
+      "name": "Eyes clear in five ways",
+      "anchor": "eyes",
+      "description": "His eyes are clear in five ways."
+    },
+    "47": {
+      "name": "Eyelashes like reeds",
+      "anchor": "eyes",
+      "description": "His eyelashes are like reeds."
+    },
+    "48": {
+      "name": "A soft, thin, red tongue",
+      "anchor": "mouth",
+      "description": "His tongue is soft, thin and red."
+    },
+    "49": {
+      "name": "A long tongue",
+      "anchor": "mouth",
+      "description": "His tongue is long."
+    },
+    "50": {
+      "name": "Long, shapely ears",
+      "anchor": "ears",
+      "description": "His ears are long and shapely."
+    },
+    "51": {
+      "name": "Veins free of knots",
+      "anchor": "full",
+      "description": "His veins are free of knots."
+    },
+    "52": {
+      "name": "Veins not concealed",
+      "anchor": "full",
+      "description": "His veins do not lie hidden."
+    },
+    "53": {
+      "name": "A head shaped like a parasol",
+      "anchor": "crown",
+      "description": "His head is charming, shaped like a parasol."
+    },
+    "54": {
+      "name": "A broad, radiant forehead",
+      "anchor": "brow",
+      "description": "His forehead is broad and radiant."
+    },
+    "55": {
+      "name": "Well-shaped eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are well shaped."
+    },
+    "56": {
+      "name": "Black eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are black."
+    },
+    "57": {
+      "name": "Smooth eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are smooth."
+    },
+    "58": {
+      "name": "Even eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are even."
+    },
+    "59": {
+      "name": "Large eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are large."
+    },
+    "60": {
+      "name": "Long eyebrows",
+      "anchor": "brow",
+      "description": "His eyebrows are long."
+    },
+    "61": {
+      "name": "Graceful limbs",
+      "anchor": "full",
+      "description": "His limbs are graceful."
+    },
+    "62": {
+      "name": "Radiant limbs",
+      "anchor": "full",
+      "description": "His limbs are radiant."
+    },
+    "63": {
+      "name": "Wholly agreeable limbs",
+      "anchor": "full",
+      "description": "His limbs are wholly agreeable."
+    },
+    "64": {
+      "name": "Very pure limbs",
+      "anchor": "full",
+      "description": "His limbs are very pure."
+    },
+    "65": {
+      "name": "Soft limbs",
+      "anchor": "full",
+      "description": "His limbs are soft."
+    },
+    "66": {
+      "name": "Glossy limbs",
+      "anchor": "full",
+      "description": "His limbs are glossy."
+    },
+    "67": {
+      "name": "A fragrant body",
+      "anchor": "full",
+      "description": "His body is fragrant."
+    },
+    "68": {
+      "name": "Even body-hairs",
+      "anchor": "full",
+      "description": "His body-hairs are even."
+    },
+    "69": {
+      "name": "Very fine breathing",
+      "anchor": "chest",
+      "description": "His breathing, in and out, is very fine."
+    },
+    "70": {
+      "name": "A well-shaped mouth",
+      "anchor": "mouth",
+      "description": "His mouth is well shaped."
+    },
+    "71": {
+      "name": "A slender waist",
+      "anchor": "torso",
+      "description": "His waist is slender and pleasing."
+    },
+    "72": {
+      "name": "A fragrant mouth",
+      "anchor": "mouth",
+      "description": "His mouth is fragrant."
+    },
+    "73": {
+      "name": "A fragrant head",
+      "anchor": "crown",
+      "description": "His head is fragrant."
+    },
+    "74": {
+      "name": "Black hair",
+      "anchor": "crown",
+      "description": "His hair is black."
+    },
+    "75": {
+      "name": "Hair turning to the right",
+      "anchor": "crown",
+      "description": "His hair curls to the right."
+    },
+    "76": {
+      "name": "Well-shaped hair",
+      "anchor": "crown",
+      "description": "His hair is well shaped."
+    },
+    "77": {
+      "name": "Glossy hair",
+      "anchor": "crown",
+      "description": "His hair is glossy."
+    },
+    "78": {
+      "name": "Smooth hair",
+      "anchor": "crown",
+      "description": "His hair is smooth."
+    },
+    "79": {
+      "name": "Untangled hair",
+      "anchor": "crown",
+      "description": "His hair is untangled."
+    },
+    "80": {
+      "name": "A jewelled halo",
+      "anchor": "full",
+      "description": "He bears a beautiful halo, like a jewelled garland of light."
+    }
+  }
+}

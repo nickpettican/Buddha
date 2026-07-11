@@ -1,0 +1,40 @@
+{
+  "title": "Los kāyas",
+  "intro": "Los tantras heredan los tres cuerpos y hablan también de un cuarto — el svābhāvikakāya, su inseparabilidad — y del cuerpo de vajra a través del cual los tres se realizan en una sola vida.",
+  "source": "Guhyasamāja Tantra; Kālacakra Tantra",
+  "kayas": [
+    {
+      "n": 1,
+      "name": "Dharmakāya",
+      "native": "El cuerpo de la verdad",
+      "description": "El cuerpo de la verdad: la mente de luz clara, la realidad misma, vacía y cognoscente. En los tantras es la mente despierta de Vajradhara, el fundamento del que surgen el cuerpo y la palabra, realizado directamente en la fase de culminación como la luz clara innata.",
+      "citation": null
+    },
+    {
+      "n": 2,
+      "name": "Saṃbhogakāya",
+      "native": "El cuerpo de goce",
+      "description": "El cuerpo de goce hecho de luz: el Buda como deidad, adornado con las marcas y los signos, morando en el maṇḍala y enseñando el Dharma a los bodhisattvas. Es la dimensión de la palabra iluminada, el cuerpo sutil de vientos y mantra.",
+      "citation": null
+    },
+    {
+      "n": 3,
+      "name": "Nirmāṇakāya",
+      "native": "El cuerpo de emanación",
+      "description": "El cuerpo de emanación: la forma que aparece en el mundo, la actividad de la deidad que alcanza a los seres ordinarios. Es la dimensión del cuerpo iluminado, la forma manifiesta a través de la cual actúa un Buda.",
+      "citation": null
+    },
+    {
+      "n": 4,
+      "name": "Svābhāvikakāya",
+      "native": "El cuerpo de esencia",
+      "description": "El cuerpo de esencia: no una cuarta cosa junto a las otras, sino su misma inseparabilidad. Cuerpo, palabra y mente — emanación, goce y verdad — realizados como una sola naturaleza despierta e indivisible: esto es lo que el cuerpo de vajra alcanza en una sola vida.",
+      "citation": null
+    }
+  ],
+  "note": {
+    "heading": "Más allá de nuestros sueños más audaces",
+    "body": "Jigme Khyentse Rinpoche sostiene juntas, en un solo aliento, las dos verdades de los kāyas. El Buda es 'la encarnación del despertar, de la talidad'; 'ha realizado el dharmatā, la naturaleza última', y está 'más allá de nuestros sueños más audaces, más allá de nuestra mente, más allá de nuestro intelecto': infinito en cualidades, y el Dharma igualmente infinito. Sin embargo, para el refugio este Buda inconcebible se representa de manera concreta: sentado en un trono de joyas o de madera fina sostenido por 'leones majestuosos', sobre un asiento de loto y luna; tras él, 'pilas de libros, cada uno de los cuales resuena con el sonido del Dharma'; a su alrededor, 'todos los arhats y bodhisattvas'.",
+    "citation": "Jigme Khyentse Rinpoche, enseñanza oral sobre el Buda"
+  }
+}

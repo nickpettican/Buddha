@@ -1,0 +1,101 @@
+{
+  "title": "Los doce hechos",
+  "intro": "En el Mahāyāna, la vida del Buda es un despliegue deliberado: doce hechos que todo Nirmāṇakāya supremo representa en beneficio de los seres.",
+  "source": "Lalitavistara Sūtra; Nāgārjuna, Alabanza de los doce hechos",
+  "prologue": {
+    "heading": "Antes de los doce: los hechos de las vidas pasadas",
+    "body": "Los doce hechos son solo la cresta visible de una historia mucho más larga. La Oración por el futuro del Dharma, pronunciada por el propio Buda, se abre con un homenaje a los siete Budas del pasado (Vipaśyin, Śikhin, Viśvabhū, Krakucchanda, Kanakamuni, Kāśyapa y Śākyamuni Gautama, 'deidad de todas las deidades') y relata lo que él soportó a lo largo de vidas pasadas por el despertar y por los seres: entregar su felicidad, su vida, sus hijos y riquezas, su propia carne y sus miembros; perseverar a través de eones; practicar la disciplina, la diligencia, la paciencia, la concentración y la sabiduría. Cada verso se cierra con la aspiración 'que las enseñanzas resplandezcan mucho tiempo en el futuro'.",
+    "citation": "Oración por el futuro del Dharma, tal como la enseña Do Tulku Rinpoche"
+  },
+  "deeds": [
+    {
+      "n": 1,
+      "name": "El descenso desde Tuṣita",
+      "description": "Tras enseñar a los dioses en el cielo superior, el Bodhisattva vio que había llegado el momento de domar el mundo humano. Como un gran elefante descendió del reino de los dioses, previendo la familia misma en la que nacería.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 2",
+      "image": "img/deeds/descent-from-tushita.jpg"
+    },
+    {
+      "n": 2,
+      "name": "La entrada en el vientre",
+      "description": "Al descender, entró en el vientre de Māyādevī. Fue un descenso realizado con plena conciencia: la última de innumerables vidas, elegida por compasión hacia el mundo que había venido a liberar.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 2; Lalitavistara, 'La entrada en el vientre'",
+      "image": "img/deeds/entering-the-womb.jpg"
+    },
+    {
+      "n": 3,
+      "name": "El nacimiento en el bosquecillo de Lumbinī",
+      "description": "Nacido tras diez meses en el auspicioso bosquecillo de Lumbinī, el príncipe de los Śākyas fue venerado por los propios Brahmā e Indra. Sus marcas supremas eran la prueba de que estaba destinado al despertar.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 3",
+      "image": "img/deeds/birth-lumbini.jpg"
+    },
+    {
+      "n": 4,
+      "name": "El dominio de las artes y las ciencias",
+      "description": "León entre los hombres en su vigor juvenil, mostró su destreza en las competiciones de Aṅga-Magadha, triunfando sobre todo rival orgulloso, de modo que nadie pudo hacerle frente.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 4",
+      "image": "img/deeds/mastery-of-arts.jpg"
+    },
+    {
+      "n": 5,
+      "name": "La vida entre las consortes del palacio",
+      "description": "Para acomodarse a las convenciones mundanas evitando a la vez toda falta, tomó una reina y un séquito de cortesanas, y mediante tales medios hábiles gobernó el reino.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 5",
+      "image": "img/deeds/life-among-the-consorts.jpg"
+    },
+    {
+      "n": 6,
+      "name": "La gran partida",
+      "description": "Viendo que el saṃsāra es del todo fútil, renunció a la vida del cabeza de familia. Viajando por el cielo, se ordenó a sí mismo ante el Stūpa Viśuddha.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 6",
+      "image": "img/deeds/great-departure.jpg"
+    },
+    {
+      "n": 7,
+      "name": "Seis años de austeridades",
+      "description": "Resuelto a perseverar hasta despertar, practicó austeridades durante seis años a orillas del Nairañjanā, llevando la diligencia hasta su perfección misma y alcanzando el samādhi supremo.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 7",
+      "image": "img/deeds/6-years-austerities.jpg"
+    },
+    {
+      "n": 8,
+      "name": "La marcha hacia el asiento del despertar",
+      "description": "Para dar sentido a todos los esfuerzos reunidos a lo largo de un tiempo sin principio, llegó al asiento del despertar y se sentó inmóvil en la postura vajra bajo el árbol de la bodhi, en Magadha.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 8; Lalitavistara, 'La aproximación al asiento del despertar'",
+      "image": "img/deeds/going-to-the-seat.jpg"
+    },
+    {
+      "n": 9,
+      "name": "La derrota de Māra",
+      "description": "El poderoso sabio, victorioso en la batalla, venció a todo adversario de mente malvada: los ejércitos de Māra que lo asaltaron en el asiento del despertar y, más tarde, los seis maestros tīrthikas y Devadatta.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 10; Lalitavistara, 'La victoria sobre Māra'",
+      "image": "img/deeds/defeat-mara.jpg"
+    },
+    {
+      "n": 10,
+      "name": "El despertar completo",
+      "description": "Bajo el árbol de la bodhi despertó a la verdadera budeidad, alcanzando la iluminación perfecta y completa: el fruto de cada esfuerzo realizado a lo largo de un tiempo sin principio.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 8; Lalitavistara, 'El despertar perfecto y completo'",
+      "image": "img/deeds/complete-awakening.jpg"
+    },
+    {
+      "n": 11,
+      "name": "El giro de la rueda del Dharma",
+      "description": "En su compasión contempló a la vez a todos los seres vivos, y luego giró la Rueda del Dharma en lugares sagrados como Vārāṇasī, estableciendo a sus discípulos en los tres vehículos.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, v. 9",
+      "image": "img/deeds/turning-the-wheel.jpg"
+    },
+    {
+      "n": 12,
+      "name": "El paso al Mahāparinirvāṇa",
+      "description": "Para espolear a los perezosos hacia el Dharma, abandonó su cuerpo, inmortal y semejante al vajra como era, y pasó al parinirvāṇa en la morada pura de Kuśinagara, dejando reliquias divididas en ocho porciones para que los seres del futuro pudieran obtener mérito.",
+      "citation": "Nāgārjuna, Alabanza de los doce hechos, vv. 12–13",
+      "image": "img/deeds/parinirvana.jpg"
+    }
+  ],
+  "outro": {
+    "heading": "Los días que merecen señalarse",
+    "body": "Jigme Khyentse Rinpoche nombra las grandes ocasiones de esta vida como los días que un practicante debe señalar: su nacimiento, su despertar, su primera enseñanza y su descenso desde Tuṣita. Y más allá de los doce, el Karmaśataka ('Los cien hechos') reúne cien relatos más de la vida del Buda y de sus estudiantes, traducidos íntegramente en 84000.",
+    "citation": "Jigme Khyentse Rinpoche y Do Tulku Rinpoche, enseñanzas orales"
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "title": "The Tripiṭaka",
+  "intro": "The Mahāyāna does not set the early canon aside. It keeps the three baskets and pours more into each: the discourse basket swells with the great sūtra sections of the Kangyur, and the higher doctrine grows into the śāstras of the Tengyur. Sections are marked by the vehicle that contributed them.",
+  "source": null,
+  "system": {
+    "name": "SuttaCentral (three baskets) · 84000 (Kangyur and Tengyur)",
+    "url": "https://84000.co/collection",
+    "note": "the inherited Tipiṭaka per SuttaCentral, expanded with the Degé Kangyur sections and Tohoku numbers per 84000"
+  },
+  "baskets": [
+    {
+      "name": "Sūtra Piṭaka",
+      "native": "The basket of discourses",
+      "origin": "sravaka",
+      "description": "The discourse basket, inherited whole and vastly expanded: to the early collections the Mahāyāna adds the great sūtra sections of the Kangyur.",
+      "sections": [
+        {
+          "name": "The Nikāyas / Āgamas",
+          "native": "the early discourses",
+          "origin": "sravaka",
+          "description": "The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.",
+          "contents": [
+            "Dīgha Nikāya — long discourses",
+            "Majjhima Nikāya — middle discourses",
+            "Saṃyutta Nikāya — linked discourses",
+            "Aṅguttara Nikāya — numbered discourses",
+            "Khuddaka Nikāya — minor collection"
+          ]
+        },
+        {
+          "name": "Perfection of Wisdom",
+          "native": "Prajñāpāramitā · Toh 8–30",
+          "origin": "mahayana",
+          "description": "The sūtras on the perfection of wisdom, from the vast Hundred Thousand Lines down to the brief Heart Sūtra. These are the core of the second turning: the emptiness of all phenomena, and the bodhisattva who trains in it without grasping.",
+          "contents": []
+        },
+        {
+          "name": "Ornaments of the Buddhas",
+          "native": "Buddhāvataṃsaka · Toh 44",
+          "origin": "mahayana",
+          "description": "The single great Flower Ornament Sūtra, a Buddha's vision of reality in which all worlds interpenetrate and Vairocana pervades every atom. The cosmic scale of Mahāyāna buddhology gathered in one enormous text.",
+          "contents": []
+        },
+        {
+          "name": "Heap of Jewels",
+          "native": "Ratnakūṭa · Toh 45–93",
+          "origin": "mahayana",
+          "description": "A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes — the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind — collected under one heading.",
+          "contents": []
+        },
+        {
+          "name": "General Sūtra Section",
+          "native": "Sūtra · Toh 94–359",
+          "origin": "mahayana",
+          "description": "The largest section: several hundred discourses that fall under no other heading, among them the Play in Full (Lalitavistara), the Golden Light and the Nirvāṇa Sūtra, alongside countless shorter teachings.",
+          "contents": []
+        }
+      ]
+    },
+    {
+      "name": "Vinaya Piṭaka",
+      "native": "The basket of discipline",
+      "origin": "sravaka",
+      "description": "The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages — the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.",
+      "sections": [
+        {
+          "name": "Theravāda Vinaya",
+          "native": "The South Indian recension · Pali",
+          "origin": "sravaka",
+          "description": "The training and communal life of monastics: the precepts for monks and nuns, each with the incident that occasioned it, together with the procedures of ordination, the observance days and the settling of disputes. This South Indian recension, preserved in Pali, governs ordination in Sri Lanka and mainland South-East Asia today.",
+          "contents": [
+            "Bhikkhu Vibhaṅga — monks’ rules",
+            "Bhikkhunī Vibhaṅga — nuns’ rules",
+            "Khandhakas — monastic procedures",
+            "Parivāra — summaries and analyses"
+          ]
+        },
+        {
+          "name": "Mūlasarvāstivāda Vinaya",
+          "native": "The North Indian recension · Toh 1–7",
+          "origin": "sravaka",
+          "description": "The most extensive Vinaya to survive — at eighteen volumes it surpasses even the Theravāda recension. These seven texts open the Kangyur, setting out the vows, ordination and communal life the Buddha laid down for monks and nuns, and they govern ordination in Tibet, the Himalayas and Mongolia.",
+          "contents": []
+        },
+        {
+          "name": "Dharmaguptaka Vinaya",
+          "native": "The North Indian recension · Sifen lü, the ‘Four-Part Vinaya’",
+          "origin": "sravaka",
+          "description": "The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan.",
+          "contents": []
+        }
+      ]
+    },
+    {
+      "name": "Abhidharma Piṭaka & Śāstras",
+      "native": "The basket of higher doctrine",
+      "origin": "sravaka",
+      "description": "The analytic basket, grown outward: to the seven early books the Mahāyāna adds the whole treatise literature of the Indian masters.",
+      "sections": [
+        {
+          "name": "The Seven Books",
+          "native": "Theravāda Abhidhamma",
+          "origin": "sravaka",
+          "description": "A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.",
+          "contents": [
+            "Dhammasaṅgaṇī",
+            "Vibhaṅga",
+            "Dhātukathā",
+            "Puggalapaññatti",
+            "Kathāvatthu",
+            "Yamaka",
+            "Paṭṭhāna"
+          ]
+        },
+        {
+          "name": "The Śāstras",
+          "native": "Tengyur — the translated treatises",
+          "origin": "mahayana",
+          "description": "The treatises and commentaries of the great Indian masters — Nāgārjuna, Asaṅga, Vasubandhu and their heirs — which Tibet gathered as the Tengyur, the \"translated treatises\". Here the higher doctrine grows into the Madhyamaka and Yogācāra corpora.",
+          "contents": []
+        }
+      ]
+    }
+  ],
+  "next": {
+    "mode": "vajrayana",
+    "label": "A fourth basket — the Vidyādhara Piṭaka, the tantric word of the Buddha — is revealed in Vajrayāna mode."
+  }
+}

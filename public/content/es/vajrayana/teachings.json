@@ -1,0 +1,33 @@
+{
+  "title": "Lo que el Buda enseñó",
+  "intro": "El Vajrayāna recibe la enseñanza del Buda como tantra en cuatro clases, distinguidas por su equilibrio entre ritual externo y yoga interno: la clasificación de las escuelas Sarma.",
+  "source": "Los tantras",
+  "system": {
+    "name": "Las cuatro clases de tantra",
+    "url": "https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-theory/the-differences-among-the-four-classes-of-tantra",
+    "note": "Clasificación cuádruple Sarma, tal como la presenta Study Buddhism"
+  },
+  "sections": [
+    {
+      "heading": "Tantra de acción",
+      "native": "kriyā",
+      "body": "La primera clase pone el acento en la acción externa: pureza ritual, limpieza, ayuno, mudrās, mantras y ofrendas. El practicante se relaciona con la deidad como un sirviente con su señor, recibiendo el logro de un ser visualizado como superior a uno mismo. La conducta externa lleva aquí la mayor parte del peso, con el yoga interno aún poco desarrollado."
+    },
+    {
+      "heading": "Tantra de conducta",
+      "native": "caryā",
+      "body": "Llamada también tantra de ejecución, esta clase mantiene el ritual externo y el yoga interno en igual equilibrio. El practicante se encuentra con la deidad no como un sirviente, sino como un compañero, casi un igual. Su texto más célebre es el Mahāvairocana Sūtra, que une un ritual elaborado con la meditación en surgir como la deidad."
+    },
+    {
+      "heading": "Tantra de yoga",
+      "native": "yoga — incl. Tattvasaṃgraha, Sarvadurgatipariśodhana",
+      "body": "Aquí el yoga interno pesa más que el ritual externo. El practicante medita en ser la deidad, uniendo método y sabiduría mediante los cuatro sellos. Su texto raíz es el Compendio de la verdad de todos los Tathāgatas (Tattvasaṃgraha); la Purificación de todos los malos renacimientos (Sarvadurgatipariśodhana) también pertenece aquí, volcando el mismo yoga al bienestar de los difuntos. Estos tantras de yoga son además el corazón del budismo esotérico de Asia Oriental: recibidos a través de la China Tang y llevados a Japón por Kūkai, la escuela Shingon los mantiene allí hasta hoy."
+    },
+    {
+      "heading": "Tantra de yoga insuperable",
+      "native": "anuttarayoga — incl. Guhyasamāja, Kālacakra, Saṃvarodaya",
+      "body": "La clase más alta trabaja casi por entero en el interior. Mediante la fase de generación el practicante surge como la deidad; mediante la fase de culminación trabaja directamente con el cuerpo sutil — sus canales, vientos y gotas — para actualizar la mente innata de luz clara. Los tantras Guhyasamāja, Cakrasaṃvara (Saṃvarodaya) y Kālacakra pertenecen aquí.",
+      "restricted": true
+    }
+  ]
+}

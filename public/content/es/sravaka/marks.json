@@ -1,0 +1,536 @@
+{
+  "intro": "Las treinta y dos marcas de un gran hombre (mahāpurisalakkhaṇa) tal como se enseñan en el Lakkhaṇa Sutta (DN 30), cada una fruto del kamma pasado. Las ochenta señales menores siguen la Milindaṭīkā.",
+  "source": "Lakkhaṇa Sutta (DN 30); Milindaṭīkā (ochenta señales menores)",
+  "major": {
+    "1": {
+      "description": "Apoya el pie con firmeza y uniformidad, lo levanta de manera uniforme y toca el suelo por igual con toda la planta.",
+      "meaning": "El fruto de vidas constantes en la conducta hábil: buenas acciones de cuerpo, palabra y mente, generosidad, observancia de los preceptos, honra a los padres y a los mayores. Como señal significa que ningún enemigo, interno o externo, puede detenerlo."
+    },
+    "2": {
+      "description": "En las plantas de sus pies hay ruedas de mil radios, completas con llantas y cubos.",
+      "meaning": "El fruto de haber traído seguridad y felicidad a muchos, disipando su miedo y dando con liberalidad. Presagia un gran séquito."
+    },
+    "3": {
+      "description": "Sus talones son alargados y largos.",
+      "meaning": "El fruto de renunciar a matar, deponer la vara y la espada, y vivir con compasión hacia todos los seres. Presagia larga vida."
+    },
+    "4": {
+      "description": "Sus dedos son largos, suaves y delicados.",
+      "meaning": "El fruto de cuidar a los seres vivos y no causar daño; señal de larga vida."
+    },
+    "5": {
+      "description": "Sus manos y pies son suaves y delicados.",
+      "meaning": "El fruto de unir a las personas mediante la generosidad, las palabras amables, el cuidado y el trato justo. Presagia un séquito leal y unido."
+    },
+    "6": {
+      "description": "Sus manos y pies son compactos, con los dedos de manos y pies juntos y parejos.",
+      "meaning": "El fruto de las cuatro maneras de acoger a los demás; señal de un séquito cohesionado y bien gobernado."
+    },
+    "7": {
+      "description": "Los empeines de sus pies son arqueados y altos.",
+      "meaning": "El fruto de un habla con sentido y con principios que enseñó y benefició a muchos. Presagia que llega a ser el primero entre los seres."
+    },
+    "8": {
+      "description": "Sus pantorrillas son redondeadas como las de un antílope.",
+      "meaning": "El fruto de enseñar un oficio o un saber a fondo, de modo que otros aprendieran deprisa y sin esfuerzo. Señal de que obtiene con rapidez lo que le corresponde."
+    },
+    "9": {
+      "description": "De pie y sin inclinarse, las palmas de ambas manos le llegan a las rodillas.",
+      "meaning": "El fruto de valorar a las personas con justicia y dar a cada una lo suyo. Presagia gran riqueza; para un Buda, la riqueza de la fe, la virtud y la sabiduría."
+    },
+    "10": {
+      "description": "Sus partes íntimas están recogidas dentro de un prepucio.",
+      "meaning": "El fruto de reunir a familiares, amigos y compañeros largamente separados. Presagia muchos hijos heroicos."
+    },
+    "11": {
+      "description": "Es de color dorado; su piel brilla como el oro lustroso.",
+      "meaning": "El fruto de un temple sereno ante la crítica, y de regalos de telas finas y suaves. Presagia la obtención de vestiduras finas."
+    },
+    "12": {
+      "description": "Su piel es tan delicada que el polvo y la suciedad no se adhieren a su cuerpo.",
+      "meaning": "El fruto de buscar a los sabios y preguntar qué es hábil y qué no lo es. Presagia gran sabiduría."
+    },
+    "13": {
+      "description": "Los vellos de su cuerpo crecen de uno en uno, uno por cada poro.",
+      "meaning": "El fruto de un habla veraz y honesta que nunca engañó. Presagia muchos seguidores cercanos y devotos."
+    },
+    "14": {
+      "description": "Los vellos de su cuerpo se yerguen, de color negro azulado, rizándose en el sentido de las agujas del reloj.",
+      "meaning": "El fruto de un habla con sentido y portadora de bienestar; señal de que llega a ser el primero entre los seres."
+    },
+    "15": {
+      "description": "Su cuerpo es alto y de miembros rectos, como el de Brahmā.",
+      "meaning": "El fruto de renunciar a matar y vivir con bondad; señal de larga vida."
+    },
+    "16": {
+      "description": "Tiene músculos prominentes en siete lugares: ambas manos, ambos pies, ambos hombros y el pecho.",
+      "meaning": "El fruto de dar comida y bebida deliciosas. Presagia la obtención de alimentos finos y sabrosos."
+    },
+    "17": {
+      "description": "Su pecho y la parte superior de su cuerpo tienen la forma de los de un león.",
+      "meaning": "El fruto de desear y procurar el bienestar de los demás y su libertad frente al declive. Presagia que nunca decae en ningún logro."
+    },
+    "18": {
+      "description": "Está lleno entre los hombros, sin hueco alguno.",
+      "meaning": "El fruto de buscar la prosperidad de los demás; señal de no decaer jamás."
+    },
+    "19": {
+      "description": "Sus proporciones son las de un baniano: la envergadura de sus brazos iguala su estatura.",
+      "meaning": "El fruto de juzgar a cada persona con justicia y darle lo suyo; señal de gran riqueza."
+    },
+    "20": {
+      "description": "Sus hombros y su torso son uniformemente redondeados.",
+      "meaning": "El fruto de desear el bienestar de los demás y su libertad frente al declive."
+    },
+    "21": {
+      "description": "Su sentido del gusto es insuperable; papilas gustativas elevadas en su garganta distribuyen el sabor por igual.",
+      "meaning": "El fruto de no haber dañado nunca a los seres con puño, piedra, vara ni espada. Presagia enfermedades escasas y un cuerpo apto para la meditación."
+    },
+    "22": {
+      "description": "Su mandíbula es como la de un león.",
+      "meaning": "El fruto de renunciar a la charla ociosa y decir solo lo oportuno, verdadero y beneficioso. Señal de que ningún enemigo puede derrocarlo."
+    },
+    "23": {
+      "description": "Tiene cuarenta dientes.",
+      "meaning": "El fruto de renunciar al habla divisiva y reconciliar a los enfrentados. Presagia un séquito que no puede dividirse."
+    },
+    "24": {
+      "description": "Sus dientes son parejos.",
+      "meaning": "El fruto del modo de vida recto, libre de fraude, engaño y violencia. Presagia un séquito puro."
+    },
+    "25": {
+      "description": "Sus dientes están juntos, sin espacios.",
+      "meaning": "El fruto de armonizar a los divididos; señal de un séquito indivisible."
+    },
+    "26": {
+      "description": "Sus dientes son perfectamente blancos.",
+      "meaning": "El fruto de un modo de vida honesto; señal de un séquito puro."
+    },
+    "27": {
+      "description": "Su lengua es grande, larga y esbelta.",
+      "meaning": "El fruto de un habla amable, grata y sincera. Presagia una voz convincente y persuasiva."
+    },
+    "28": {
+      "description": "Su voz es como la de Brahmā, como el canto del cuco karavīka.",
+      "meaning": "El fruto de palabras bondadosas y agradables; señal de que su habla convence y persuade."
+    },
+    "29": {
+      "description": "Sus ojos son de un azul profundo, del color del índigo.",
+      "meaning": "El fruto de mirar a los demás de frente y con bondad, nunca con enojo ni de soslayo. Es mirado con amor."
+    },
+    "30": {
+      "description": "Sus pestañas son como las de una vaca.",
+      "meaning": "El fruto de una mirada franca y bondadosa; señal de que es querido y amado."
+    },
+    "31": {
+      "description": "Entre sus cejas crece un mechón de vello, suave y blanco como el algodón.",
+      "meaning": "El fruto de un habla veraz y honesta; señal de muchos seguidores devotos."
+    },
+    "32": {
+      "description": "La coronilla de su cabeza se eleva como un turbante.",
+      "meaning": "El fruto de guiar a los demás en la conducta hábil como su precursor. Presagia un gran séquito."
+    }
+  },
+  "minor": {
+    "1": {
+      "name": "Dedos sin espacios",
+      "anchor": "hands",
+      "description": "Sus dedos están juntos, sin espacios entre ellos."
+    },
+    "2": {
+      "name": "Dedos graduados",
+      "anchor": "hands",
+      "description": "Sus dedos se afinan de manera uniforme, cada uno graduado respecto al siguiente."
+    },
+    "3": {
+      "name": "Dedos redondeados",
+      "anchor": "hands",
+      "description": "Sus dedos son redondeados."
+    },
+    "4": {
+      "name": "Uñas de color cobre",
+      "anchor": "hands",
+      "description": "Sus uñas son del color del cobre."
+    },
+    "5": {
+      "name": "Uñas prominentes",
+      "anchor": "hands",
+      "description": "Sus uñas son elevadas y prominentes."
+    },
+    "6": {
+      "name": "Uñas lustrosas",
+      "anchor": "hands",
+      "description": "Sus uñas son lustrosas."
+    },
+    "7": {
+      "name": "Tobillos ocultos",
+      "anchor": "feet",
+      "description": "Los huesos de sus tobillos no sobresalen."
+    },
+    "8": {
+      "name": "Pies parejos",
+      "anchor": "feet",
+      "description": "Sus pies son parejos."
+    },
+    "9": {
+      "name": "El andar de un elefante",
+      "anchor": "full",
+      "description": "Camina con el andar de un elefante."
+    },
+    "10": {
+      "name": "El andar de un león",
+      "anchor": "full",
+      "description": "Camina con el andar de un león."
+    },
+    "11": {
+      "name": "El andar de un ganso",
+      "anchor": "full",
+      "description": "Camina con el andar de un ganso."
+    },
+    "12": {
+      "name": "El andar de un toro",
+      "anchor": "full",
+      "description": "Camina con el andar de un toro."
+    },
+    "13": {
+      "name": "Miembros que se inclinan a la derecha",
+      "anchor": "full",
+      "description": "Sus miembros se inclinan a la derecha."
+    },
+    "14": {
+      "name": "Rótulas encantadoras por todos lados",
+      "anchor": "legs",
+      "description": "Sus rótulas son encantadoras desde cualquier lado."
+    },
+    "15": {
+      "name": "Genitales completos",
+      "anchor": "hips",
+      "description": "Sus genitales son plenos y completos."
+    },
+    "16": {
+      "name": "Un ombligo sin defecto",
+      "anchor": "torso",
+      "description": "Su ombligo no tiene defecto."
+    },
+    "17": {
+      "name": "Un ombligo profundo",
+      "anchor": "torso",
+      "description": "Su ombligo es profundo."
+    },
+    "18": {
+      "name": "Un ombligo que gira a la derecha",
+      "anchor": "torso",
+      "description": "Su ombligo gira a la derecha."
+    },
+    "19": {
+      "name": "Muslos como un plátano",
+      "anchor": "legs",
+      "description": "Sus muslos son hermosos, como el tallo de un plátano."
+    },
+    "20": {
+      "name": "Brazos como la trompa de Erāvaṇa",
+      "anchor": "arms",
+      "description": "Sus brazos tienen la forma de la trompa de Erāvaṇa, el gran elefante."
+    },
+    "21": {
+      "name": "Miembros graduados",
+      "anchor": "full",
+      "description": "Sus miembros se afinan de manera uniforme."
+    },
+    "22": {
+      "name": "Miembros lisos",
+      "anchor": "full",
+      "description": "Sus miembros son lisos."
+    },
+    "23": {
+      "name": "Miembros puros",
+      "anchor": "full",
+      "description": "Sus miembros son puros."
+    },
+    "24": {
+      "name": "Miembros bien dispuestos",
+      "anchor": "full",
+      "description": "Sus miembros están bien dispuestos."
+    },
+    "25": {
+      "name": "Miembros ni demasiado grandes ni demasiado pequeños",
+      "anchor": "full",
+      "description": "Ningún miembro es demasiado grande ni demasiado pequeño."
+    },
+    "26": {
+      "name": "Miembros nada torpes",
+      "anchor": "full",
+      "description": "Sus miembros son ágiles y nunca torpes."
+    },
+    "27": {
+      "name": "Miembros sin manchas",
+      "anchor": "full",
+      "description": "Sus miembros están libres de manchas e imperfecciones."
+    },
+    "28": {
+      "name": "Miembros graduados y agradables",
+      "anchor": "full",
+      "description": "Sus miembros son de formas uniformes y agradables."
+    },
+    "29": {
+      "name": "Miembros purificados",
+      "anchor": "full",
+      "description": "Sus miembros están completamente purificados."
+    },
+    "30": {
+      "name": "Miembros fuertes como un millón de elefantes",
+      "anchor": "full",
+      "description": "Sus miembros poseen la fuerza de un millón de elefantes."
+    },
+    "31": {
+      "name": "Una nariz prominente",
+      "anchor": "face",
+      "description": "Su nariz es prominente."
+    },
+    "32": {
+      "name": "Una nariz bien formada",
+      "anchor": "face",
+      "description": "Su nariz está bien formada."
+    },
+    "33": {
+      "name": "Encías rojas",
+      "anchor": "mouth",
+      "description": "Sus encías son rojas."
+    },
+    "34": {
+      "name": "Dientes limpios",
+      "anchor": "mouth",
+      "description": "Sus dientes están limpios."
+    },
+    "35": {
+      "name": "Facultades sensoriales purificadas",
+      "anchor": "face",
+      "description": "Sus facultades sensoriales están completamente purificadas."
+    },
+    "36": {
+      "name": "Caninos redondeados",
+      "anchor": "mouth",
+      "description": "Sus dientes caninos son redondeados."
+    },
+    "37": {
+      "name": "Labios rojos como fruta madura",
+      "anchor": "mouth",
+      "description": "Sus labios son rojos como la fruta madura."
+    },
+    "38": {
+      "name": "Un rostro alargado",
+      "anchor": "face",
+      "description": "Su rostro es alargado."
+    },
+    "39": {
+      "name": "Líneas profundas en las manos",
+      "anchor": "hands",
+      "description": "Las líneas de sus manos son profundas."
+    },
+    "40": {
+      "name": "Líneas largas en las manos",
+      "anchor": "hands",
+      "description": "Las líneas de sus manos son largas."
+    },
+    "41": {
+      "name": "Líneas rectas en las manos",
+      "anchor": "hands",
+      "description": "Las líneas de sus manos son rectas."
+    },
+    "42": {
+      "name": "Líneas bien formadas en las manos",
+      "anchor": "hands",
+      "description": "Las líneas de sus manos son bien formadas y agradables."
+    },
+    "43": {
+      "name": "Un cuerpo proporcionado",
+      "anchor": "full",
+      "description": "Su cuerpo está bien proporcionado."
+    },
+    "44": {
+      "name": "Mejillas llenas",
+      "anchor": "face",
+      "description": "Sus mejillas son llenas."
+    },
+    "45": {
+      "name": "Ojos largos y grandes",
+      "anchor": "eyes",
+      "description": "Sus ojos son largos y grandes."
+    },
+    "46": {
+      "name": "Ojos claros de cinco maneras",
+      "anchor": "eyes",
+      "description": "Sus ojos son claros de cinco maneras."
+    },
+    "47": {
+      "name": "Pestañas como juncos",
+      "anchor": "eyes",
+      "description": "Sus pestañas son como juncos."
+    },
+    "48": {
+      "name": "Una lengua suave, fina y roja",
+      "anchor": "mouth",
+      "description": "Su lengua es suave, fina y roja."
+    },
+    "49": {
+      "name": "Una lengua larga",
+      "anchor": "mouth",
+      "description": "Su lengua es larga."
+    },
+    "50": {
+      "name": "Orejas largas y bien formadas",
+      "anchor": "ears",
+      "description": "Sus orejas son largas y bien formadas."
+    },
+    "51": {
+      "name": "Venas sin nudos",
+      "anchor": "full",
+      "description": "Sus venas están libres de nudos."
+    },
+    "52": {
+      "name": "Venas no ocultas",
+      "anchor": "full",
+      "description": "Sus venas no permanecen ocultas."
+    },
+    "53": {
+      "name": "Una cabeza con forma de parasol",
+      "anchor": "crown",
+      "description": "Su cabeza es encantadora, con forma de parasol."
+    },
+    "54": {
+      "name": "Una frente amplia y radiante",
+      "anchor": "brow",
+      "description": "Su frente es amplia y radiante."
+    },
+    "55": {
+      "name": "Cejas bien formadas",
+      "anchor": "brow",
+      "description": "Sus cejas están bien formadas."
+    },
+    "56": {
+      "name": "Cejas negras",
+      "anchor": "brow",
+      "description": "Sus cejas son negras."
+    },
+    "57": {
+      "name": "Cejas suaves",
+      "anchor": "brow",
+      "description": "Sus cejas son suaves."
+    },
+    "58": {
+      "name": "Cejas parejas",
+      "anchor": "brow",
+      "description": "Sus cejas son parejas."
+    },
+    "59": {
+      "name": "Cejas grandes",
+      "anchor": "brow",
+      "description": "Sus cejas son grandes."
+    },
+    "60": {
+      "name": "Cejas largas",
+      "anchor": "brow",
+      "description": "Sus cejas son largas."
+    },
+    "61": {
+      "name": "Miembros gráciles",
+      "anchor": "full",
+      "description": "Sus miembros son gráciles."
+    },
+    "62": {
+      "name": "Miembros radiantes",
+      "anchor": "full",
+      "description": "Sus miembros son radiantes."
+    },
+    "63": {
+      "name": "Miembros del todo agradables",
+      "anchor": "full",
+      "description": "Sus miembros son del todo agradables."
+    },
+    "64": {
+      "name": "Miembros muy puros",
+      "anchor": "full",
+      "description": "Sus miembros son muy puros."
+    },
+    "65": {
+      "name": "Miembros suaves",
+      "anchor": "full",
+      "description": "Sus miembros son suaves."
+    },
+    "66": {
+      "name": "Miembros lustrosos",
+      "anchor": "full",
+      "description": "Sus miembros son lustrosos."
+    },
+    "67": {
+      "name": "Un cuerpo fragante",
+      "anchor": "full",
+      "description": "Su cuerpo es fragante."
+    },
+    "68": {
+      "name": "Vello corporal parejo",
+      "anchor": "full",
+      "description": "El vello de su cuerpo es parejo."
+    },
+    "69": {
+      "name": "Una respiración muy sutil",
+      "anchor": "chest",
+      "description": "Su respiración, al inhalar y al exhalar, es muy sutil."
+    },
+    "70": {
+      "name": "Una boca bien formada",
+      "anchor": "mouth",
+      "description": "Su boca está bien formada."
+    },
+    "71": {
+      "name": "Una cintura esbelta",
+      "anchor": "torso",
+      "description": "Su cintura es esbelta y agradable."
+    },
+    "72": {
+      "name": "Una boca fragante",
+      "anchor": "mouth",
+      "description": "Su boca es fragante."
+    },
+    "73": {
+      "name": "Una cabeza fragante",
+      "anchor": "crown",
+      "description": "Su cabeza es fragante."
+    },
+    "74": {
+      "name": "Cabello negro",
+      "anchor": "crown",
+      "description": "Su cabello es negro."
+    },
+    "75": {
+      "name": "Cabello que gira a la derecha",
+      "anchor": "crown",
+      "description": "Su cabello se riza hacia la derecha."
+    },
+    "76": {
+      "name": "Cabello bien formado",
+      "anchor": "crown",
+      "description": "Su cabello está bien formado."
+    },
+    "77": {
+      "name": "Cabello lustroso",
+      "anchor": "crown",
+      "description": "Su cabello es lustroso."
+    },
+    "78": {
+      "name": "Cabello suave",
+      "anchor": "crown",
+      "description": "Su cabello es suave."
+    },
+    "79": {
+      "name": "Cabello sin enredos",
+      "anchor": "crown",
+      "description": "Su cabello está libre de enredos."
+    },
+    "80": {
+      "name": "Un halo enjoyado",
+      "anchor": "full",
+      "description": "Porta un hermoso halo, como una guirnalda de luz enjoyada."
+    }
+  }
+}

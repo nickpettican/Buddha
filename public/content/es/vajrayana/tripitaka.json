@@ -1,0 +1,166 @@
+{
+  "title": "Las cuatro cestas",
+  "intro": "El Vajrayāna lleva consigo todo lo que reunieron los vehículos anteriores — las tres cestas, ampliadas por el Mahāyāna — y añade una cesta propia: la palabra tántrica del Buda, el Vidyādhara Piṭaka. Las secciones están marcadas según el vehículo que las aportó.",
+  "source": null,
+  "system": {
+    "name": "84000 (secciones del Kangyur) · Study Buddhism (clasificación cuádruple)",
+    "url": "https://84000.co/collections/kangyur",
+    "note": "secciones tántricas del Kangyur de Degé según 84000; cuatro clases según studybuddhism.com"
+  },
+  "baskets": [
+    {
+      "name": "Sūtra Piṭaka",
+      "native": "La cesta de los discursos",
+      "origin": "sravaka",
+      "description": "La cesta de los discursos, heredada íntegra y enormemente ampliada: a las colecciones tempranas el Mahāyāna añade las grandes secciones de sūtras del Kangyur.",
+      "sections": [
+        {
+          "name": "Los Nikāyas / Āgamas",
+          "native": "los discursos tempranos",
+          "origin": "sravaka",
+          "description": "Los discursos del Buda y de sus discípulos cercanos, reunidos en cinco nikāyas por longitud, tema, materia y número. Llevan la enseñanza en diálogo, símil y verso. SuttaCentral sitúa cada discurso junto a sus paralelos en los āgamas chinos y otras colecciones tempranas, de modo que el lector puede comparar cómo una misma enseñanza descendió por distintas líneas de transmisión.",
+          "contents": [
+            "Dīgha Nikāya — discursos largos",
+            "Majjhima Nikāya — discursos medios",
+            "Saṃyutta Nikāya — discursos enlazados",
+            "Aṅguttara Nikāya — discursos numerados",
+            "Khuddaka Nikāya — colección menor"
+          ]
+        },
+        {
+          "name": "La perfección de la sabiduría",
+          "native": "Prajñāpāramitā · Toh 8–30",
+          "origin": "mahayana",
+          "description": "Los sūtras sobre la perfección de la sabiduría, desde el vasto Cien mil líneas hasta el breve Sūtra del corazón. Son el núcleo del segundo giro: la vacuidad de todos los fenómenos, y el bodhisattva que se entrena en ella sin aferramiento.",
+          "contents": []
+        },
+        {
+          "name": "Los ornamentos de los Budas",
+          "native": "Buddhāvataṃsaka · Toh 44",
+          "origin": "mahayana",
+          "description": "El único y gran Sūtra del ornamento floral, la visión de la realidad propia de un Buda en la que todos los mundos se interpenetran y Vairocana impregna cada átomo. La escala cósmica de la budología mahāyāna reunida en un solo texto enorme.",
+          "contents": []
+        },
+        {
+          "name": "El montón de joyas",
+          "native": "Ratnakūṭa · Toh 45–93",
+          "origin": "mahayana",
+          "description": "Una reunión tradicional de cuarenta y nueve sūtras sobre diversos temas mahāyāna — la conducta del bodhisattva, los medios hábiles, las tierras puras y la naturaleza de la mente — recogidos bajo un solo encabezamiento.",
+          "contents": []
+        },
+        {
+          "name": "Sección general de sūtras",
+          "native": "Sūtra · Toh 94–359",
+          "origin": "mahayana",
+          "description": "La sección más extensa: varios cientos de discursos que no caen bajo ningún otro encabezamiento, entre ellos El juego completo (Lalitavistara), La luz dorada y el Sūtra del nirvāṇa, junto a innumerables enseñanzas más breves.",
+          "contents": []
+        }
+      ]
+    },
+    {
+      "name": "Vinaya Piṭaka",
+      "native": "La cesta de la disciplina",
+      "origin": "sravaka",
+      "description": "La cesta de la disciplina: la misma ley monástica, llevada por cada tradición en su propia recensión. De las muchas escuelas de Vinaya del budismo temprano, solo tres sobreviven como linajes vivos de ordenación: la Theravāda, la Mūlasarvāstivāda y la Dharmaguptaka.",
+      "sections": [
+        {
+          "name": "Theravāda Vinaya",
+          "native": "La recensión del sur de la India · Pali",
+          "origin": "sravaka",
+          "description": "La formación y la vida comunitaria de los monásticos: los preceptos para monjes y monjas, cada uno con el incidente que lo ocasionó, junto con los procedimientos de ordenación, los días de observancia y la resolución de disputas. Esta recensión del sur de la India, conservada en pali, rige hoy la ordenación en Sri Lanka y en el Sudeste Asiático continental.",
+          "contents": [
+            "Bhikkhu Vibhaṅga — reglas de los monjes",
+            "Bhikkhunī Vibhaṅga — reglas de las monjas",
+            "Khandhakas — procedimientos monásticos",
+            "Parivāra — resúmenes y análisis"
+          ]
+        },
+        {
+          "name": "Mūlasarvāstivāda Vinaya",
+          "native": "La recensión del norte de la India · Toh 1–7",
+          "origin": "sravaka",
+          "description": "El Vinaya más extenso que sobrevive: con dieciocho volúmenes supera incluso a la recensión theravāda. Estos siete textos abren el Kangyur, exponiendo los votos, la ordenación y la vida comunitaria que el Buda estableció para monjes y monjas, y rigen la ordenación en el Tíbet, los Himalayas y Mongolia.",
+          "contents": []
+        },
+        {
+          "name": "Dharmaguptaka Vinaya",
+          "native": "La recensión del norte de la India · Sifen lü, el ‘Vinaya en cuatro partes’",
+          "origin": "sravaka",
+          "description": "El tercer Vinaya superviviente, también originario del norte de la India y también extenso, llevado a la traducción china como el Vinaya en cuatro partes. Rige hasta hoy la ordenación monástica en toda Asia Oriental — en China, Corea y Vietnam y entre las comunidades chinas del Sudeste Asiático, e históricamente en Japón.",
+          "contents": []
+        }
+      ]
+    },
+    {
+      "name": "Abhidharma Piṭaka & Śāstras",
+      "native": "La cesta de la doctrina superior",
+      "origin": "sravaka",
+      "description": "La cesta analítica, crecida hacia fuera: a los siete libros tempranos el Mahāyāna añade toda la literatura de tratados de los maestros indios.",
+      "sections": [
+        {
+          "name": "Los siete libros",
+          "native": "Theravāda Abhidhamma",
+          "origin": "sravaka",
+          "description": "Un análisis sistemático que subyace a los discursos, descomponiendo la experiencia en sus fenómenos constituyentes (dhammas) y trazando sus relaciones condicionadas. Cada escuela temprana formuló el suyo; el Abhidhamma theravāda es el que se conserva completo en pali, posterior a los suttas en su forma y desarrollando lo que estos enseñan.",
+          "contents": [
+            "Dhammasaṅgaṇī",
+            "Vibhaṅga",
+            "Dhātukathā",
+            "Puggalapaññatti",
+            "Kathāvatthu",
+            "Yamaka",
+            "Paṭṭhāna"
+          ]
+        },
+        {
+          "name": "Los Śāstras",
+          "native": "Tengyur — los tratados traducidos",
+          "origin": "mahayana",
+          "description": "Los tratados y comentarios de los grandes maestros indios — Nāgārjuna, Asaṅga, Vasubandhu y sus herederos —, que el Tíbet reunió como el Tengyur, los \"tratados traducidos\". Aquí la doctrina superior crece hasta formar los corpus del Madhyamaka y el Yogācāra.",
+          "contents": []
+        }
+      ]
+    },
+    {
+      "name": "Vidyādhara Piṭaka",
+      "native": "La cesta de los vidyādharas — rig 'dzin sde snod",
+      "origin": "vajrayana",
+      "description": "La palabra tántrica del Buda, mantenida como cesta propia: la colección que el peregrino Yijing ya refería como el Vidyādhara Piṭaka. Sus divisiones siguen las secciones tántricas del Kangyur de Degé. Y el canon tántrico no es solo tibetano: la transmisión esotérica de Asia Oriental, llevada de la China Tang a Japón por Kūkai y mantenida por la escuela Shingon, conserva hasta hoy los ciclos del Mahāvairocana y el Tattvasaṃgraha.",
+      "sections": [
+        {
+          "name": "Colección de tantras",
+          "native": "rgyud 'bum",
+          "origin": "vajrayana",
+          "description": "El cuerpo principal de los tantras del Kangyur. Las escuelas Sarma los ordenan en cuatro clases ascendentes — acción, conducta, yoga y yoga insuperable —, graduadas según cuánto avanza cada una del ritual externo hacia el yoga interno.",
+          "contents": [
+            "Tantra de acción (kriyā)",
+            "Tantra de conducta (caryā)",
+            "Tantra de yoga (incl. Tattvasaṃgraha, Sarvadurgatipariśodhana)",
+            "Tantra de yoga insuperable (incl. Guhyasamāja, Saṃvarodaya)"
+          ]
+        },
+        {
+          "name": "Kālacakra",
+          "native": "Rueda del Tiempo",
+          "origin": "vajrayana",
+          "description": "El tantra de la Rueda del Tiempo, tan vasto y singular que a menudo se sitúa aparte. Hace corresponder el yoga del cuerpo sutil con un mapa del cosmos externo y del calendario, con las ruedas interna y externa girando como una sola.",
+          "contents": []
+        },
+        {
+          "name": "Tantras antiguos",
+          "native": "rnying rgyud",
+          "origin": "vajrayana",
+          "description": "Los tantras de la tradición antigua (Nyingma), traducidos en la difusión temprana y reunidos aparte. Llevan la Gran Perfección (Dzogchen) y su propia ordenación de los vehículos.",
+          "contents": []
+        },
+        {
+          "name": "Encantamientos",
+          "native": "dhāraṇī",
+          "origin": "vajrayana",
+          "description": "Encantamientos mnemónicos que condensan una enseñanza o una protección en una fórmula para la recitación. Compartidos con la tradición del sūtra, se reúnen aquí como el filo compacto y hablado de la palabra tántrica.",
+          "contents": []
+        }
+      ]
+    }
+  ]
+}

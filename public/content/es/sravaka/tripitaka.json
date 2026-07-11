@@ -1,0 +1,53 @@
+{
+  "title": "El Tipiṭaka",
+  "intro": "Las tres cestas del Canon Pali, preservadas por la escuela Theravāda. Las divisiones que siguen se ajustan a SuttaCentral, la referencia académica estándar para los textos tempranos.",
+  "source": "El Tipiṭaka pali, preservado por la escuela Theravāda",
+  "system": {
+    "name": "SuttaCentral",
+    "url": "https://suttacentral.net",
+    "note": "divisiones y ordenación tal como SuttaCentral presenta el Tipiṭaka"
+  },
+  "baskets": [
+    {
+      "name": "Sutta Piṭaka",
+      "native": "La cesta de los discursos",
+      "description": "Los discursos del Buda y de sus discípulos cercanos, reunidos en cinco nikāyas según su longitud, tema, materia y número. Estos llevan la enseñanza en diálogo, símil y verso. SuttaCentral sitúa cada discurso junto a sus paralelos en los āgamas chinos y otras colecciones tempranas, de modo que el lector puede comparar cómo una misma enseñanza descendió por distintas líneas de transmisión.",
+      "contents": [
+        "Dīgha Nikāya — discursos largos",
+        "Majjhima Nikāya — discursos medios",
+        "Saṃyutta Nikāya — discursos conectados",
+        "Aṅguttara Nikāya — discursos numerados",
+        "Khuddaka Nikāya — colección menor"
+      ]
+    },
+    {
+      "name": "Vinaya Piṭaka",
+      "native": "La cesta de la disciplina",
+      "description": "La formación y la vida comunitaria de los monásticos: los preceptos para monjes y monjas, cada uno con el incidente que lo ocasionó, junto con los procedimientos de ordenación, los días de observancia y la resolución de disputas. De las muchas escuelas de Vinaya del budismo temprano, solo tres sobreviven como linajes vivos de ordenación: esta recensión Theravāda del sur de la India, y las recensiones Mūlasarvāstivāda y Dharmaguptaka del norte de la India, conservadas por las tradiciones septentrionales.",
+      "contents": [
+        "Bhikkhu Vibhaṅga — reglas de los monjes",
+        "Bhikkhunī Vibhaṅga — reglas de las monjas",
+        "Khandhakas — procedimientos monásticos",
+        "Parivāra — resúmenes y análisis"
+      ]
+    },
+    {
+      "name": "Abhidhamma Piṭaka",
+      "native": "La cesta de la doctrina superior",
+      "description": "Un análisis sistemático subyacente a los discursos, que descompone la experiencia en sus fenómenos constituyentes (dhammas) y traza el mapa de sus relaciones condicionadas. Cada escuela temprana formuló el suyo; el Abhidhamma Theravāda es el que se conserva completo en pali, posterior a los suttas en su forma y desarrollando lo que estos enseñan.",
+      "contents": [
+        "Dhammasaṅgaṇī",
+        "Vibhaṅga",
+        "Dhātukathā",
+        "Puggalapaññatti",
+        "Kathāvatthu",
+        "Yamaka",
+        "Paṭṭhāna"
+      ]
+    }
+  ],
+  "next": {
+    "mode": "mahayana",
+    "label": "El Mahāyāna hereda estas tres cestas y amplía cada una de ellas — cambia al modo Mahāyāna para ver crecer el canon."
+  }
+}

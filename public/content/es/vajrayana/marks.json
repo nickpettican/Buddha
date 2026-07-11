@@ -1,0 +1,376 @@
+{
+  "intro": "El Vajrayāna hereda las treinta y dos marcas y los ochenta signos exactamente tal como los describe el Lalitavistara; los tantras los entienden como las perfecciones del cuerpo de vajra, aunque nuestras fuentes no atestiguan una lectura tántrica marca por marca.",
+  "source": "Lalitavistara Sūtra (Toh 95)",
+  "major": {
+    "1": {
+      "description": "Sus pies son parejos y bien asentados, y descansan planos y uniformes sobre el suelo.",
+      "meaning": null
+    },
+    "2": {
+      "description": "En las palmas de sus manos de largos dedos y en las plantas de sus pies de largos dedos hay hermosas ruedas de mil radios, cada una con centro y llanta.",
+      "meaning": null
+    },
+    "3": {
+      "description": "Sus talones son anchos y llenos.",
+      "meaning": null
+    },
+    "4": {
+      "description": "Los dedos de sus manos y de sus pies son largos.",
+      "meaning": null
+    },
+    "5": {
+      "description": "Las palmas de sus manos y las plantas de sus pies son suaves.",
+      "meaning": null
+    },
+    "6": {
+      "description": "Los dedos de sus manos y de sus pies están unidos por una fina membrana.",
+      "meaning": null
+    },
+    "7": {
+      "description": "Sus empeines son altos.",
+      "meaning": null
+    },
+    "8": {
+      "description": "Sus pantorrillas son como las del antílope negro, el rey de los ciervos.",
+      "meaning": null
+    },
+    "9": {
+      "description": "Cuando está de pie, erguido, sus manos le llegan a las rodillas.",
+      "meaning": null
+    },
+    "10": {
+      "description": "Sus partes íntimas están bien recogidas en su vaina.",
+      "meaning": null
+    },
+    "11": {
+      "description": "Su piel es tersa y dorada.",
+      "meaning": null
+    },
+    "12": {
+      "description": "Su piel es tan extraordinariamente fina que ninguna impureza se adhiere a ella.",
+      "meaning": null
+    },
+    "13": {
+      "description": "Cada uno de los vellos de su cuerpo crece por separado, con la punta rizada hacia la derecha y hacia arriba.",
+      "meaning": null
+    },
+    "14": {
+      "description": "Su cabello es de un azul profundo, como el cuello de un pavo real, y se riza hacia la derecha.",
+      "meaning": null
+    },
+    "15": {
+      "description": "Su cuerpo es erguido y recto, como el de Brahmā.",
+      "meaning": null
+    },
+    "16": {
+      "description": "Siete partes de su cuerpo son bien redondeadas y llenas.",
+      "meaning": null
+    },
+    "17": {
+      "description": "La parte superior de su cuerpo es como la de un león.",
+      "meaning": null
+    },
+    "18": {
+      "description": "Su pecho es ancho y lleno.",
+      "meaning": null
+    },
+    "19": {
+      "description": "La envergadura de sus brazos y su estatura son iguales, como el árbol de baniano.",
+      "meaning": null
+    },
+    "20": {
+      "description": "Sus hombros son bien redondeados.",
+      "meaning": null
+    },
+    "21": {
+      "description": "Su sentido del gusto es insuperable.",
+      "meaning": null
+    },
+    "22": {
+      "description": "Su mandíbula es como la de un león.",
+      "meaning": null
+    },
+    "23": {
+      "description": "Tiene cuarenta dientes.",
+      "meaning": null
+    },
+    "24": {
+      "description": "Sus dientes son parejos.",
+      "meaning": null
+    },
+    "25": {
+      "description": "Sus dientes no tienen huecos entre sí.",
+      "meaning": null
+    },
+    "26": {
+      "description": "Sus dientes son perfectamente blancos.",
+      "meaning": null
+    },
+    "27": {
+      "description": "Su lengua es muy larga y delgada.",
+      "meaning": null
+    },
+    "28": {
+      "description": "Tiene la voz de Brahmā.",
+      "meaning": null
+    },
+    "29": {
+      "description": "Sus ojos son de un color azul profundo.",
+      "meaning": null
+    },
+    "30": {
+      "description": "Sus pestañas son como las de un toro.",
+      "meaning": null
+    },
+    "31": {
+      "description": "Entre sus cejas hay un rizo de vello del color de la nieve o de la plata.",
+      "meaning": null
+    },
+    "32": {
+      "description": "La coronilla de su cabeza se eleva en una protuberancia.",
+      "meaning": null
+    }
+  },
+  "minor": {
+    "1": {
+      "description": "Sus uñas son redondeadas."
+    },
+    "2": {
+      "description": "Sus uñas son de color cobrizo."
+    },
+    "3": {
+      "description": "Sus uñas son brillantes."
+    },
+    "4": {
+      "description": "Los dedos de sus manos y de sus pies son redondeados."
+    },
+    "5": {
+      "description": "Los dedos de sus manos y de sus pies son largos."
+    },
+    "6": {
+      "description": "Los dedos de sus manos y de sus pies son bien proporcionados."
+    },
+    "7": {
+      "description": "Sus venas no sobresalen."
+    },
+    "8": {
+      "description": "Los huesos de sus tobillos no sobresalen."
+    },
+    "9": {
+      "description": "Sus articulaciones no son visibles."
+    },
+    "10": {
+      "description": "Sus pies son parejos."
+    },
+    "11": {
+      "description": "Sus talones son anchos."
+    },
+    "12": {
+      "description": "Las líneas de sus manos son parejas."
+    },
+    "13": {
+      "description": "Las líneas de sus manos son nítidas."
+    },
+    "14": {
+      "description": "Las líneas de sus manos son profundas."
+    },
+    "15": {
+      "description": "Las líneas de sus manos son rectas."
+    },
+    "16": {
+      "description": "Las líneas de sus manos están bien dispuestas."
+    },
+    "17": {
+      "description": "Sus labios son rojos como el fruto del bimba."
+    },
+    "18": {
+      "description": "Su voz no es estridente."
+    },
+    "19": {
+      "description": "Su lengua es flexible, suave y cobriza."
+    },
+    "20": {
+      "description": "Su voz es melodiosa, como el barrito de un elefante o el retumbar del trueno."
+    },
+    "21": {
+      "description": "Sus brazos son largos."
+    },
+    "22": {
+      "description": "Su cuerpo es de una limpieza excelente."
+    },
+    "23": {
+      "description": "Su cuerpo es suave."
+    },
+    "24": {
+      "description": "Su cuerpo no muestra miedo ni vacilación."
+    },
+    "25": {
+      "description": "Su cuerpo es bien proporcionado."
+    },
+    "26": {
+      "description": "Su cuerpo es heroico."
+    },
+    "27": {
+      "description": "Su cuerpo es hermoso."
+    },
+    "28": {
+      "description": "Su cuerpo es de porte sereno."
+    },
+    "29": {
+      "description": "Sus rótulas son anchas, grandes y bien desarrolladas."
+    },
+    "30": {
+      "description": "Su cuerpo es redondeado."
+    },
+    "31": {
+      "description": "Su cuerpo es muy terso."
+    },
+    "32": {
+      "description": "Su cuerpo es recto."
+    },
+    "33": {
+      "description": "Su cuerpo es de buena estructura."
+    },
+    "34": {
+      "description": "Su ombligo es profundo."
+    },
+    "35": {
+      "description": "Su ombligo no es torcido."
+    },
+    "36": {
+      "description": "Su ombligo se estrecha en espiral."
+    },
+    "37": {
+      "description": "Como un sabio, su conducta es muy pura."
+    },
+    "38": {
+      "description": "Es extraordinariamente atractivo."
+    },
+    "39": {
+      "description": "Su aspecto es puro."
+    },
+    "40": {
+      "description": "Resplandece con una luz que disipa la oscuridad."
+    },
+    "41": {
+      "description": "Se mueve con el andar sereno de un elefante."
+    },
+    "42": {
+      "description": "Se mueve con el paso de un león."
+    },
+    "43": {
+      "description": "Se mueve con el paso de un gran toro."
+    },
+    "44": {
+      "description": "Se mueve con el deslizarse de un cisne."
+    },
+    "45": {
+      "description": "Sus pasos siempre giran hacia la derecha."
+    },
+    "46": {
+      "description": "Sus costados son redondeados."
+    },
+    "47": {
+      "description": "Sus costados son bien proporcionados."
+    },
+    "48": {
+      "description": "Sus costados son rectos."
+    },
+    "49": {
+      "description": "Su cintura es esbelta, como la curva de un arco."
+    },
+    "50": {
+      "description": "Su cuerpo está libre de manchas y de lunares oscuros."
+    },
+    "51": {
+      "description": "Sus caninos son redondeados."
+    },
+    "52": {
+      "description": "Sus caninos son afilados y bien espaciados."
+    },
+    "53": {
+      "description": "Su nariz es elegantemente alta."
+    },
+    "54": {
+      "description": "Sus ojos son claros."
+    },
+    "55": {
+      "description": "Sus ojos son inmaculados."
+    },
+    "56": {
+      "description": "Sus ojos son cálidos."
+    },
+    "57": {
+      "description": "Sus ojos son alargados."
+    },
+    "58": {
+      "description": "Sus ojos son grandes."
+    },
+    "59": {
+      "description": "Sus ojos se asemejan a lotos azules."
+    },
+    "60": {
+      "description": "Sus cejas son parejas."
+    },
+    "61": {
+      "description": "Sus cejas son espesas."
+    },
+    "62": {
+      "description": "Sus cejas son oscuras."
+    },
+    "63": {
+      "description": "Sus cejas son continuas."
+    },
+    "64": {
+      "description": "Sus cejas se afinan en las puntas."
+    },
+    "65": {
+      "description": "Sus mejillas son llenas."
+    },
+    "66": {
+      "description": "Sus mejillas son parejas."
+    },
+    "67": {
+      "description": "Sus mejillas son sin tacha."
+    },
+    "68": {
+      "description": "Sus mejillas están libres de todo rubor de agresividad."
+    },
+    "69": {
+      "description": "Sus órganos de los sentidos están claramente formados."
+    },
+    "70": {
+      "description": "Entre sus cejas hay un mechón de vello perfecto."
+    },
+    "71": {
+      "description": "Su rostro y su frente son bien proporcionados."
+    },
+    "72": {
+      "description": "Su cabeza es grande."
+    },
+    "73": {
+      "description": "Su cabello es negro."
+    },
+    "74": {
+      "description": "Su cabello es parejo."
+    },
+    "75": {
+      "description": "Su cabello es fragante."
+    },
+    "76": {
+      "description": "Su cabello es suave."
+    },
+    "77": {
+      "description": "Su cabello está bien cuidado."
+    },
+    "78": {
+      "description": "Su cabello está bien dispuesto."
+    },
+    "79": {
+      "description": "Su cabello es rizado."
+    },
+    "80": {
+      "description": "Su cabello se riza formando emblemas auspiciosos: el nudo infinito, el śrīvatsa, la svastika y el nandyāvarta."
+    }
+  }
+}

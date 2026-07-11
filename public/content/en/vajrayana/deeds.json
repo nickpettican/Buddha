@@ -1,0 +1,103 @@
+{
+  "title": "The Twelve Deeds",
+  "intro": "Vajrayāna shares the twelve deeds of the supreme emanation body, and reads each one as an outer sign of an inner yoga — stages of the path enacted on the stage of history.",
+  "source": "Kālacakra Tantra; Guhyasamāja Tantra",
+  "deeds": [
+    {
+      "n": 1,
+      "name": "Descent from Tuṣita",
+      "description": "The descent of awareness from its formless rest into the maṇḍala of practice — the awakening mind leaving the ground of reality to take up a body of method for the sake of beings.",
+      "citation": null,
+      "image": "img/deeds/descent-from-tushita.jpg",
+      "restricted": true
+    },
+    {
+      "n": 2,
+      "name": "Entering the womb",
+      "description": "Awareness enters the subtle body, the central channel, as the practitioner's mind takes up residence within the generated deity.",
+      "citation": null,
+      "image": "img/deeds/entering-the-womb.jpg",
+      "restricted": true
+    },
+    {
+      "n": 3,
+      "name": "Birth in the Lumbinī grove",
+      "description": "The generation stage bearing fruit: the deity arises fully formed, the practitioner born anew in the enlightened body, complete with its marks.",
+      "citation": null,
+      "image": "img/deeds/birth-lumbini.jpg",
+      "restricted": true
+    },
+    {
+      "n": 4,
+      "name": "Mastery of the arts and sciences",
+      "description": "The yogic sciences mastered — mantra, mudrā and maṇḍala — the skills of the path taken up and brought to perfection.",
+      "citation": null,
+      "image": "img/deeds/mastery-of-arts.jpg",
+      "restricted": true
+    },
+    {
+      "n": 5,
+      "name": "Life among the palace consorts",
+      "description": "Method and wisdom joined. What binds the worldling is turned, on the path, into the union that gives rise to great bliss.",
+      "citation": null,
+      "image": "img/deeds/life-among-the-consorts.jpg",
+      "restricted": true
+    },
+    {
+      "n": 6,
+      "name": "The great departure",
+      "description": "Renunciation turned inward: the winds and the attention withdrawn from outer objects, leaving behind the household of ordinary perception.",
+      "citation": null,
+      "image": "img/deeds/great-departure.jpg",
+      "restricted": true
+    },
+    {
+      "n": 7,
+      "name": "Six years of austerities",
+      "description": "The long labour of the completion stage — gathering the winds into the central channel, the disciplined work that ripens realisation.",
+      "citation": null,
+      "image": "img/deeds/6-years-austerities.jpg",
+      "restricted": true
+    },
+    {
+      "n": 8,
+      "name": "Proceeding to the seat of awakening",
+      "description": "Winds and mind converge at the heart, upon the indestructible drop: the practitioner arrives at the inner seat of awakening.",
+      "citation": null,
+      "image": "img/deeds/going-to-the-seat.jpg",
+      "restricted": true
+    },
+    {
+      "n": 9,
+      "name": "Defeating Māra",
+      "description": "The four māras overcome as the winds dissolve — the death-like dissolution that no fear or distraction can any longer disturb.",
+      "citation": null,
+      "image": "img/deeds/defeat-mara.jpg",
+      "restricted": true
+    },
+    {
+      "n": 10,
+      "name": "Complete awakening",
+      "description": "The dawning of the clear light, and the arising of its union with the illusory body: buddhahood actualised within, in this very life.",
+      "citation": null,
+      "image": "img/deeds/complete-awakening.jpg",
+      "restricted": true
+    },
+    {
+      "n": 11,
+      "name": "Turning the wheel of Dharma",
+      "description": "From that union, effortless activity for beings — enlightened speech arising of itself, the illusory body teaching without contrivance.",
+      "citation": null,
+      "image": "img/deeds/turning-the-wheel.jpg",
+      "restricted": true
+    },
+    {
+      "n": 12,
+      "name": "Passing into Mahāparinirvāṇa",
+      "description": "Not an ending but a settling: all appearance resolves back into the dharmakāya, the ground of clear light from which the whole display arose.",
+      "citation": null,
+      "image": "img/deeds/parinirvana.jpg",
+      "restricted": true
+    }
+  ]
+}
