@@ -53,7 +53,7 @@
           "name": "Heap of Jewels",
           "native": "Ratnakūṭa · Toh 45–93 · T 310–373",
           "origin": "mahayana",
-          "description": "A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes — the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind — collected under one heading.",
+          "description": "A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes—the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind—collected under one heading.",
           "contents": [
             "The Array of Amitābha (the longer Sukhāvatīvyūha) — Toh 49 · T 360"
           ]
@@ -81,7 +81,7 @@
       "native": "The basket of discipline",
       "art": "basket-vinaya",
       "origin": "sravaka",
-      "description": "The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages — the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.",
+      "description": "The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages—the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.",
       "sections": [
         {
           "name": "Theravāda Vinaya",
@@ -140,7 +140,7 @@
           "name": "Dharmaguptaka Vinaya",
           "native": "The North Indian recension · Sifen lü 四分律, the ‘Four-Part Vinaya’ · T 1428",
           "origin": "sravaka",
-          "description": "The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.",
+          "description": "The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day—in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.",
           "contents": [],
           "links": [
             {
@@ -255,6 +255,6 @@
   ],
   "next": {
     "mode": "vajrayana",
-    "label": "A fourth basket — the Vidyādhara Piṭaka, the tantric word of the Buddha — is revealed in Vajrayāna mode."
+    "label": "A fourth basket—the Vidyādhara Piṭaka, the tantric word of the Buddha—is revealed in Vajrayāna mode."
   }
 }

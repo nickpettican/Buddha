@@ -1,6 +1,6 @@
 {
   "title": "The Four Baskets",
-  "intro": "The Vajrayāna carries everything the earlier vehicles gathered — the three baskets, expanded by the Mahāyāna — and adds a basket of its own: the tantric word of the Buddha, the Vidyādhara Piṭaka. The Tibetan and Chinese canons hold much of the same literature in a different order, so their catalogue numbers are given side by side: Toh for the Tibetan, T for the Chinese. Sections are marked by the vehicle that contributed them.",
+  "intro": "The Vajrayāna carries everything the earlier vehicles gathered—the three baskets, expanded by the Mahāyāna—and adds a basket of its own: the tantric word of the Buddha, the Vidyādhara Piṭaka. The Tibetan and Chinese canons hold much of the same literature in a different order, so their catalogue numbers are given side by side: Toh for the Tibetan, T for the Chinese. Sections are marked by the vehicle that contributed them.",
   "source": null,
   "system": {
     "name": "84000 (Kangyur sections) · CBETA (Chinese canon) · Study Buddhism (fourfold classification)",
@@ -53,7 +53,7 @@
           "name": "Heap of Jewels",
           "native": "Ratnakūṭa · Toh 45–93 · T 310–373",
           "origin": "mahayana",
-          "description": "A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes — the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind — collected under one heading.",
+          "description": "A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes—the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind—collected under one heading.",
           "contents": [
             "The Array of Amitābha (the longer Sukhāvatīvyūha) — Toh 49 · T 360"
           ]
@@ -81,7 +81,7 @@
       "native": "The basket of discipline",
       "art": "basket-vinaya",
       "origin": "sravaka",
-      "description": "The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages — the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.",
+      "description": "The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages—the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.",
       "sections": [
         {
           "name": "Theravāda Vinaya",
@@ -140,7 +140,7 @@
           "name": "Dharmaguptaka Vinaya",
           "native": "The North Indian recension · Sifen lü 四分律, the ‘Four-Part Vinaya’ · T 1428",
           "origin": "sravaka",
-          "description": "The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.",
+          "description": "The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day—in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.",
           "contents": [],
           "links": [
             {
@@ -264,13 +264,13 @@
       "native": "The basket of the awareness-holders — rig 'dzin sde snod",
       "art": "basket-vidyadhara",
       "origin": "vajrayana",
-      "description": "The tantric word of the Buddha, held as a basket of its own — the collection the pilgrim Yijing already reported as the Vidyādhara Piṭaka. Its divisions follow the tantric sections of the Degé Kangyur. Nor is the tantric canon only Tibetan: the East Asian esoteric transmission, carried from Tang China to Japan by Kūkai and maintained by the Shingon school, preserves the Mahāvairocana and Tattvasaṃgraha cycles to this day.",
+      "description": "The tantric word of the Buddha, held as a basket of its own—the collection the pilgrim Yijing already reported as the Vidyādhara Piṭaka. Its divisions follow the tantric sections of the Degé Kangyur. Nor is the tantric canon only Tibetan: the East Asian esoteric transmission, carried from Tang China to Japan by Kūkai and maintained by the Shingon school, preserves the Mahāvairocana and Tattvasaṃgraha cycles to this day.",
       "sections": [
         {
           "name": "Tantra Collection",
           "native": "rgyud 'bum",
           "origin": "vajrayana",
-          "description": "The main body of the Kangyur's tantras. The Sarma schools sort them into four ascending classes — action, conduct, yoga and unexcelled yoga — graded by how far each moves from outer ritual towards inner yoga.",
+          "description": "The main body of the Kangyur's tantras. The Sarma schools sort them into four ascending classes—action, conduct, yoga and unexcelled yoga—graded by how far each moves from outer ritual towards inner yoga.",
           "contents": [
             "Action tantra (kriyā), incl. the Golden Light (Suvarṇaprabhāsa) — Toh 555–557 · T 663–665",
             "Conduct tantra (caryā), incl. the Mahāvairocana — Toh 494 · T 848",

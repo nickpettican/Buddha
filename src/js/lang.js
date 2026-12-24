@@ -34,7 +34,7 @@ const STRINGS = {
     'restrictedTag': '☸ Restricted — tap to read the notice',
     'restrictedAria': 'Restricted tantric content — activate to read the notice',
     'tantraTitle': 'A note before reading',
-    'tantraP1': 'Some passages on this site touch on subjects that the Vajrayāna tradition holds to be secret — the inner workings of tantric practice. Traditionally such material is received through empowerment and studied under the guidance of a qualified teacher, and reading it is understood to carry commitments.',
+    'tantraP1': 'Some passages on this site touch on subjects that the Vajrayāna tradition holds to be secret—the inner workings of tantric practice. Traditionally such material is received through empowerment and studied under the guidance of a qualified teacher, and reading it is understood to carry commitments.',
     'tantraP2': 'If you practise within a lineage and are unsure whether this material is for you, ask its holders before reading further. Choosing to reveal it, and to share it, is a responsibility that rests with you alone.',
     'returnHome': 'Return to the Buddha',
     'tantraDecline': 'Leave concealed',
