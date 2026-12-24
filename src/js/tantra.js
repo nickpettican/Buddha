@@ -10,7 +10,7 @@ export const tantraAccepted = () => localStorage.getItem(KEY) === '1';
 // Wrap already-rendered HTML in a veil when a content item is restricted.
 export function veil(html, restricted) {
   if (!restricted || tantraAccepted()) return html;
-  return `<div class="tantra-veil" role="button" tabindex="0"
+  return `<div class="tantra-veil" role="button" tabindex="0" data-nosnippet
       aria-label="${t('restrictedAria')}">
     <div class="tantra-inner" aria-hidden="true">${html}</div>
     <span class="tantra-tag">${t('restrictedTag')}</span>

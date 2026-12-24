@@ -7,7 +7,7 @@ const cache = new Map();
 // missing or partial translation never blanks a page.
 function fetchJson(rel) {
   if (!cache.has(rel)) {
-    cache.set(rel, fetch(`content/${rel}.json`).then((r) => {
+    cache.set(rel, fetch(`/content/${rel}.json`).then((r) => {
       if (!r.ok) throw new Error(`content ${rel}: ${r.status}`);
       return r.json();
     }));
@@ -31,7 +31,7 @@ export function loadShared(name) {
 }
 
 // Render helper: a line drawing, e.g. 'drawings.svg#wheel'.
-export const drawing = (href) => `<svg class="outline" aria-hidden="true"><use href="${href}"/></svg>`;
+export const drawing = (href) => `<svg class="outline" aria-hidden="true"><use href="/${href}"/></svg>`;
 
 // Render helper: one paragraph, or an array of them. Descriptions still pending
 // extraction render as a quiet note.

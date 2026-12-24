@@ -92,8 +92,8 @@ export async function createViewer(container, { withTree = false } = {}) {
 
   const loader = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   const [buddhaGltf, treeGltf] = await Promise.all([
-    loader.loadAsync('models/buddha.glb'),
-    withTree ? loader.loadAsync('models/bodhi_tree.glb') : null,
+    loader.loadAsync('/models/buddha.glb'),
+    withTree ? loader.loadAsync('/models/bodhi_tree.glb') : null,
   ]);
 
   const buddha = buddhaGltf.scene;

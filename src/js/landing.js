@@ -9,12 +9,11 @@ initChrome();
 
 const wrap = document.getElementById('scene-wrap');
 const narrative = document.getElementById('narrative');
-const viewer = await createViewer(wrap, { withTree: true });
+let viewer = null; // arrives after the text, or never (no WebGL, as for search engines)
 
 // Slow idle orbit drift so the statue never feels frozen.
 let drift = 0;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (!reducedMotion) viewer.onFrame(() => { drift = (drift + 0.00012) % (2 * Math.PI); });
 
 // Scroll-driven camera: one pose per section, interpolate between them.
 let poses = [];
@@ -36,7 +35,6 @@ function applyScroll() {
   viewer.setPose(_p.applyAxisAngle(new THREE.Vector3(0, 1, 0), turn), _t);
 }
 addEventListener('scroll', applyScroll, { passive: true });
-viewer.onFrame(applyScroll);
 
 // A tall panel can never reach a fixed 35% visibility, so scale the
 // threshold down for panels taller than the viewport (one observer each).
@@ -115,6 +113,7 @@ function sectionBody(s) {
 
 // Hero looks at the whole figure, then one pose per narrative section.
 function computePoses() {
+  if (!viewer) return;
   const azimuths = [0, 0.5, -0.45, 0.3, -0.3, 0.55, 0.1];
   poses = [viewer.poseFor('full', 0)];
   // Hero: slide camera and target left so the statue sits right of the title.
@@ -131,3 +130,12 @@ addEventListener('resize', computePoses);
 
 window.addEventListener('modechange', render);
 await render();
+
+try {
+  viewer = await createViewer(wrap, { withTree: true });
+  if (!reducedMotion) viewer.onFrame(() => { drift = (drift + 0.00012) % (2 * Math.PI); });
+  viewer.onFrame(applyScroll);
+  computePoses();
+} catch (e) {
+  console.warn('No 3D scene; the text stands alone.', e);
+}

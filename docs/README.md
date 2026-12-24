@@ -13,7 +13,7 @@ in the repo root is the one-page orientation; these files are the depth behind i
 ## The shape of the thing
 
 One site, **three modes** — Śrāvakayāna, Mahāyāna, Vajrayāna. The active mode is
-a single value in `localStorage.yana` mirrored to `data-mode` on `<html>`. It
+in the address (`/sravaka/…`), or else in `localStorage.yana`, and mirrored to `data-mode` on `<html>`. It
 drives three things at once:
 
 1. **Theme** — each mode is a `[data-mode="…"]` block of CSS custom properties in `src/styles/main.css`.
@@ -22,7 +22,7 @@ drives three things at once:
 
 Switching mode never navigates or reloads: `setMode()` writes the value, fires a
 `modechange` CustomEvent, and every page re-renders from the new mode's JSON.
-Switching **language** does reload (`setLang()` → `location.reload()`), because
+Switching **language** does load a page (the picker is plain links), because
 the injected header and page content are built once at load.
 
 ## Ground rules

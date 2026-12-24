@@ -1,8 +1,9 @@
 import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
+import seo from './tools/seo.mjs';
 
 export default defineConfig({
-  base: './', // relative paths so it serves from any GitHub Pages subpath
+  plugins: [seo()],
   build: {
     rollupOptions: {
       input: {

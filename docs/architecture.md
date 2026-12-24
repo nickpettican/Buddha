@@ -37,7 +37,7 @@ and dispatches to `RENDERERS[page]`.
 
 ```
 mode.js  ── header chrome, getMode/setMode, initChrome        (imported first, every page)
- └─ lang.js  ── getLang/setLang/t(), STRINGS, LANGS, LANG_NAMES
+ └─ lang.js  ── getLang/inPath/t(), STRINGS, LANGS, LANG_NAMES
 content.js ── loadContent/loadShared/text (lang-aware fetch)   → uses mode.js + lang.js
 tantra.js  ── veil()/initTantraGate() restricted-content gate  → uses lang.js
 consent.js ── initConsent() cookie notice + Google Analytics  → uses lang.js, called by initChrome()
@@ -48,9 +48,9 @@ landing.js, marks-page.js, pages.js  ── page controllers       → use all o
 ## The mode (yana) system — `src/js/mode.js`
 
 - `MODES` — the three modes with `label` (full Sanskrit) and `short` names.
-- `getMode()` reads `localStorage.yana`, defaulting to `mahayana` if unset/invalid.
+- `getMode()` reads the address (`/sravaka/…`), then `localStorage.yana`, defaulting to `mahayana` if unset/invalid.
 - `setMode(mode)` runs the transition: shows the `.mode-veil` overlay, writes
-  `localStorage.yana`, sets `data-mode` on `<html>`, re-syncs the header, then
+  `localStorage.yana`, sets `data-mode` on `<html>`, updates the address and title, re-syncs the header, then
   dispatches a `modechange` CustomEvent. Pages listen for it and re-render. **No navigation, no reload.**
 - `syncHeader()` reflects the active mode onto the yana-wheel buttons
   (`aria-pressed`) and hides the Kāyas nav link in Śrāvaka mode (that doctrine is
@@ -76,13 +76,27 @@ at load, a language change has to reload to rebuild it.
 The three controllers share one shape:
 
 1. `initChrome()`.
-2. Build the initial scene / load shared data.
+2. Load shared data. The 3D scene, where there is one, loads after the text and is optional.
 3. Define `render()` (or `loadOverlay()` for marks) that fetches the current
    mode's JSON via `loadContent(page)` and writes `innerHTML`.
 4. `window.addEventListener('modechange', render)` then `await render()` once.
 
 After any render that may contain restricted passages, call
 `initTantraGate(root)` to wire the veils (see [content-schema.md](content-schema.md)).
+
+## Addresses and search engines — `tools/seo.mjs`
+
+Search engines read addresses and HTML, not localStorage, and have no WebGL. A Vite
+plugin therefore writes each page out once per language and mode, 42 files in all:
+`/deeds.html`, `/es/deeds.html`, `/sravaka/deeds.html`, `/es/sravaka/deeds.html`…
+Each has its own title, description, canonical, `hreflang` and sharing tags, plus the
+page's text in a `<noscript>` (restricted passages give their name only). It also writes
+`sitemap.xml` and `robots.txt`. The Śrāvaka kāyas page is `noindex` and left out of the
+sitemap, since it only says that the doctrine is not taught there.
+
+`address()` and `pageTitle()` in `mode.js` are shared by the browser and the build. The
+site's domain is the `SITE` constant in `tools/seo.mjs`. After a build,
+`node tools/check-seo.mjs` checks the lot.
 
 ## Cross-page navigation buttons
 

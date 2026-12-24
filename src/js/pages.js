@@ -60,7 +60,7 @@ const RENDERERS = {
           <h3>${deed.name}</h3>
           ${deed.native ? `<p class="native" style="color:var(--accent);font-style:italic">${deed.native}</p>` : ''}
           <div class="deed-body">
-            ${deed.image ? `<figure class="deed-img"><img src="${deed.image}" alt="${deed.name}" loading="lazy" /></figure>` : ''}
+            ${deed.image ? `<figure class="deed-img"><img src="/${deed.image}" alt="${deed.name}" loading="lazy" /></figure>` : ''}
             <div>
               ${veil(text(deed.description), deed.restricted)}
               ${deed.citation ? `<p class="citation" style="font-size:.8rem;color:var(--ink-soft);font-style:italic">${deed.citation}</p>` : ''}

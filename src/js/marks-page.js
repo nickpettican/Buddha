@@ -13,8 +13,9 @@ const detailEl = document.getElementById('mark-detail');
 tabsEl.querySelector('button[data-group="major"]').textContent = t('majorTab');
 tabsEl.querySelector('button[data-group="minor"]').textContent = t('minorTab');
 
-const viewer = await createViewer(stage);
-viewer.focus('full', { duration: 0 });
+document.getElementById('marks-title').textContent = t('title.marks');
+
+let viewer = null; // arrives after the text, or never (no WebGL, as for search engines)
 
 let base = await loadShared('marks-base');
 let overlay = null;
@@ -60,7 +61,7 @@ function show(i, { fly = true } = {}) {
   if (fly) {
     // Alternate the approach angle so consecutive marks orbit the figure.
     const azimuth = (current % 2 ? -1 : 1) * (0.2 + (current % 5) * 0.12);
-    viewer.focus(m.anchor || 'full', { azimuth });
+    viewer?.focus(m.anchor || 'full', { azimuth });
   }
 }
 
@@ -126,4 +127,11 @@ async function loadOverlay() {
 
 window.addEventListener('modechange', loadOverlay);
 await loadOverlay();
-show(0);
+
+try {
+  viewer = await createViewer(stage);
+  viewer.focus('full', { duration: 0 });
+  show(current);
+} catch (e) {
+  console.warn('No 3D figure; the text stands alone.', e);
+}

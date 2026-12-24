@@ -8,6 +8,15 @@ export const LANG_NAMES = { en: 'English', es: 'Español' };
 const STRINGS = {
   en: {
     'siteTitle': 'The Awakened One',
+    'siteDescription': 'An interactive, source-based exploration of the Buddha through three traditions: Śrāvakayāna, Mahāyāna and Vajrayāna.',
+    'ogImageAlt': 'Painting of the Buddha by Prasad Medakubura',
+    'title.index': 'an interactive life of the Buddha',
+    'title.marks': 'The 32 Marks and 80 Signs of the Buddha',
+    'title.deeds': 'Deeds of the Buddha',
+    'title.teachings': 'What the Buddha Taught',
+    'title.tripitaka': 'The Buddhist Canon',
+    'title.travels': 'Where the Buddha’s Teaching Travelled',
+    'title.kayas': 'The Kāyas, Bodies of the Buddha',
     'nav.index': 'Buddha',
     'nav.marks': 'Marks & Signs',
     'nav.deeds': 'Deeds',
@@ -47,6 +56,15 @@ const STRINGS = {
   },
   es: {
     'siteTitle': 'El Despierto',
+    'siteDescription': 'Una exploración interactiva del Buda, basada en las fuentes, a través de tres tradiciones: Śrāvakayāna, Mahāyāna y Vajrayāna.',
+    'ogImageAlt': 'Pintura del Buda, de Prasad Medakubura',
+    'title.index': 'una vida interactiva del Buda',
+    'title.marks': 'Las 32 marcas y 80 señales del Buda',
+    'title.deeds': 'Los hechos del Buda',
+    'title.teachings': 'Lo que el Buda enseñó',
+    'title.tripitaka': 'El canon budista',
+    'title.travels': 'Adónde viajó la enseñanza del Buda',
+    'title.kayas': 'Los kāyas, cuerpos del Buda',
     'nav.index': 'El Buda',
     'nav.marks': 'Marcas y señales',
     'nav.deeds': 'Hechos',
@@ -86,21 +104,17 @@ const STRINGS = {
   },
 };
 
+// Languages and vehicles are directories in the address (/es/sravaka/deeds.html).
+// What the address says wins over the choice saved in localStorage.
+export const inPath = (options) => location.pathname.split('/').find((s) => options.includes(s));
+
 export function getLang() {
-  const l = localStorage.getItem('lang');
+  const l = inPath(LANGS) ?? localStorage.getItem('lang');
   return LANGS.includes(l) ? l : 'en';
 }
 
-// Language changes are rare; a reload is the simplest way to re-render
-// every injected string and re-fetch content.
-export function setLang(lang) {
-  if (!LANGS.includes(lang) || lang === getLang()) return;
-  localStorage.setItem('lang', lang);
-  location.reload();
-}
-
-export function t(key, vars) {
-  let s = STRINGS[getLang()][key] ?? STRINGS.en[key] ?? key;
+export function t(key, vars, lang = getLang()) {
+  let s = STRINGS[lang][key] ?? STRINGS.en[key] ?? key;
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, v);
   return s;
 }
