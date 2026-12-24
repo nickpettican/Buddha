@@ -120,9 +120,11 @@ def extract_epub(filepath: Path, output_dir: Path) -> Path:
         Extract text from a (block) tag without injecting newlines between inline
         elements like <em>, which BS4's get_text(separator=...) does.
         """
-        text = " ".join(tag.stripped_strings)
+        # get_text() with no separator keeps the document's own spacing, so
+        # inline <span>s don't grow spaces before punctuation ("Monks ,").
+        text = tag.get_text()
         text = normalise_unicode(text)
-        return _collapse_spaces(text)
+        return _collapse_spaces(re.sub(r"\s+", " ", text))
 
     def _html_to_blocks(body) -> list[str]:
         """
@@ -136,6 +138,10 @@ def extract_epub(filepath: Path, output_dir: Path) -> Path:
             junk.decompose()
 
         blocks: list[str] = []
+
+        def _classes(tag) -> set[str]:
+            c = tag.get("class") or []
+            return set(c) if isinstance(c, list) else set(c.split())
 
         # Prefer semantic block elements when present.
         block_names = {
@@ -153,14 +159,28 @@ def extract_epub(filepath: Path, output_dir: Path) -> Path:
             "dd",
         }
 
+        # Milestone markers (84000 epubs: <div class="gtr">14.10</div>) become a
+        # bracketed prefix on the next block, giving stable citation anchors.
+        pending_milestone = ""
+
+        def _is_verse_group(tag) -> bool:
+            return getattr(tag, "name", None) == "div" and "line-group" in _classes(tag)
+
         for el in body.descendants:
-            if getattr(el, "name", None) not in block_names:
+            name = getattr(el, "name", None)
+            if name == "div" and "gtr" in _classes(el):
+                t = _block_text(el)
+                if t:
+                    pending_milestone = f"[{t}] "
+                continue
+            is_verse = _is_verse_group(el)
+            if name not in block_names and not is_verse:
                 continue
 
             # Skip nested blocks if an ancestor is also a block (avoid duplicates)
             parent = el.parent
             while parent is not None and getattr(parent, "name", None) != "body":
-                if getattr(parent, "name", None) in block_names:
+                if getattr(parent, "name", None) in block_names or _is_verse_group(parent):
                     break
                 parent = parent.parent
             else:
@@ -170,9 +190,21 @@ def extract_epub(filepath: Path, output_dir: Path) -> Path:
             if parent is not None:
                 continue
 
+            if is_verse:
+                # One block per stanza, one line per <div class="line">.
+                lines = [_block_text(d) for d in el.find_all("div", class_="line")]
+                lines = [ln for ln in lines if ln]
+                if lines:
+                    blocks.append(pending_milestone + "\n".join(lines))
+                    pending_milestone = ""
+                continue
+
             t = _block_text(el)
             if not t:
                 continue
+            if not (name and name.startswith("h") and len(name) == 2):
+                t = pending_milestone + t
+                pending_milestone = ""
 
             if el.name and el.name.startswith("h") and len(el.name) == 2:
                 level = int(el.name[1])

@@ -28,6 +28,9 @@ A named map of points on the body, each `{ y, dist, side? }`:
 - `dist` — multiplies the model's max dimension to set how close the camera sits.
 - `side` — optional lateral offset (for ears, arms).
 
+`whole` is the landing page's closing scene: pulled back and face on, with room for the links around him. The idle drift
+unwinds on the way in, so he always ends facing the visitor.
+
 Content refers to anchors by name: landing sections via `data-camera`, marks via
 each mark's `anchor` field. `poseFor(name, azimuth)` turns an anchor into a
 `{ pos, target }`; `focus(name, {azimuth, duration})` tweens the live camera there;

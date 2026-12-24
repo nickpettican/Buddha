@@ -11,7 +11,7 @@ const browser = await puppeteer.launch({
 });
 const page = await browser.newPage();
 await page.setViewport({ width: 1440, height: 900 });
-await page.evaluateOnNewDocument((m) => localStorage.setItem('yana', m), process.env.SNAP_MODE || 'mahayana');
+await page.evaluateOnNewDocument((m) => { localStorage.setItem('yana', m); localStorage.setItem('cookies', 'no'); }, process.env.SNAP_MODE || 'mahayana');
 await page.goto('http://localhost:5199/marks.html', { waitUntil: 'networkidle0', timeout: 60000 });
 await new Promise((r) => setTimeout(r, 2000));
 await page.click(`#marks-list button[data-i="${markIndex}"]`);

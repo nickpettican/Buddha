@@ -313,6 +313,48 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
   color: var(--ink-soft);
   font-style: italic;
 }
+/* A doorway from a panel to the page that says more */
+.door { display: flex; align-items: center; gap: .9rem; margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .92rem; }
+.door .outline { width: 2.9rem; height: 2.9rem; stroke-width: 2px; }
+
+/* Closing scene: every page of the site in a halo around the Buddha */
+.narrative .closing {
+  flex-direction: column; justify-content: flex-end;
+  padding: 6rem 1rem 1.5rem;
+  background: linear-gradient(180deg, transparent 75%, color-mix(in srgb, var(--bg-deep) 75%, transparent));
+}
+.closing h2 { margin: 0 0 1rem; font-size: 2rem; text-shadow: var(--glow); }
+.halo { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .7rem; width: 100%; max-width: 48rem; margin: 0; padding: 0; list-style: none; }
+.halo a {
+  display: flex; align-items: center; gap: .9rem; height: 100%; padding: .8rem 1rem;
+  background: var(--panel-bg); border: 1px solid var(--line); border-radius: var(--radius);
+  color: var(--ink-soft); font-size: .84rem; line-height: 1.4; text-decoration: none;
+  transition: border-color .25s ease, box-shadow .25s ease;
+}
+.halo a:hover, .halo a:focus-visible { border-color: var(--accent); box-shadow: var(--glow); }
+.halo strong { display: block; color: var(--ink); font-family: var(--display-font); font-size: 1.1rem; }
+.halo .outline { width: 3.4rem; height: 3.4rem; stroke-width: 1.7px; }
+.halo li { opacity: 0; transition: opacity .7s ease calc(var(--i) * 90ms), transform .7s ease calc(var(--i) * 90ms); }
+.halo.visible li { opacity: 1; }
+@media (max-width: 600px) { /* two columns, picture above the name */
+  .halo { grid-template-columns: 1fr 1fr; }
+  .halo a { flex-direction: column; gap: .3rem; padding: .7rem .6rem; text-align: center; }
+  .halo li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+}
+@media (min-width: 1100px) and (min-height: 740px) {
+  .narrative .closing { min-height: calc(100vh - 8.75rem); position: relative; } /* less the footer, which shares the last screen */
+  .halo { position: absolute; inset: 0; display: block; max-width: none; pointer-events: none; }
+  .halo li {
+    /* n places over 210 degrees, the middle of the arc straight above his head */
+    --a: calc((var(--i) - (var(--n) - 1) / 2) * 210deg / (var(--n) - 1));
+    position: absolute; width: 15.5rem; pointer-events: auto;
+    left: calc(50% + sin(var(--a)) * min(36vw, 32rem));
+    top: calc(62% - cos(var(--a)) * 34vh);
+    transform: translate(-50%, -50%) scale(.85);
+  }
+  .halo.visible li { transform: translate(-50%, -50%); }
+}
+
 .hero {
   min-height: 100vh;
   display: flex;
@@ -352,7 +394,11 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
   padding-left: .8rem;
   margin: 1rem 0 2.5rem;
 }
-.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(17rem, 1fr)); gap: 1.2rem; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 24rem), 1fr)); gap: 1.2rem; }
+.card-grid > .card:last-child:nth-child(odd) { grid-column: 1 / -1; } /* no orphan beside a gap */
+[data-page="teachings"] .card-grid,
+[data-page="tripitaka"] .card-grid,
+[data-page="travels"] .card-grid { grid-template-columns: 1fr; } /* long cards: one per row */
 .card {
   background: var(--surface);
   border: 1px solid var(--line);
@@ -362,6 +408,24 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
 .card h3 { margin: 0 0 .4rem; font-size: 1.25rem; }
 .card .native { color: var(--accent); font-style: italic; font-size: .9rem; }
 .card p { margin: .5rem 0 0; font-size: .95rem; }
+.card ul, .card ol { margin: .8rem 0 0; padding-left: 1.2rem; font-size: .92rem; }
+.card li { margin-bottom: .3rem; }
+.card .chapters { margin-top: .9rem; }
+.card .chapters summary { cursor: pointer; font-family: var(--utility-font); font-size: .8rem; color: var(--accent); }
+.card .citation { font-size: .8rem; color: var(--ink-soft); font-style: italic; }
+.card .links { display: flex; flex-wrap: wrap; gap: .3rem 1.2rem; font-family: var(--utility-font); font-size: .8rem; }
+/* Line drawing and name on the left, text on the right */
+.row-card { display: grid; grid-template-columns: 18rem minmax(0, 1fr); gap: 1rem 2rem; }
+[data-page="travels"] .row-card { grid-template-columns: 15rem minmax(0, 1fr); }
+.row-card, .basket { scroll-margin-top: 6rem; } /* clear of the sticky header when linked to */
+.row-card header, .basket-head { display: flex; gap: 1rem; align-items: flex-start; }
+.row-card header > div { min-width: 0; }
+.row-card .native { margin: 0; }
+.row-card header + div > :first-child { margin-top: 0; }
+.outline {
+  flex: none; width: 4.5rem; height: 4.5rem; overflow: visible;
+  fill: none; color: var(--accent); stroke: currentColor; stroke-width: 1.2px; stroke-linejoin: round;
+}
 .pending { color: var(--ink-soft); font-style: italic; opacity: .75; }
 
 /* Origin badges — which vehicle contributed a section */
@@ -550,9 +614,12 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
 }
 
 /* ---------- Responsive ---------- */
-@media (max-width: 1180px) {
+@media (max-width: 1320px) { /* seven nav items: tighten before they wrap */
   .yana-full { display: none; }
   .yana-short { display: inline; }
+  .site-header { gap: .9rem; }
+  .site-nav { gap: 0; }
+  .site-nav a { font-size: .8rem; padding: .25rem .45rem; }
 }
 
 @media (max-width: 900px) {
@@ -609,7 +676,7 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .panel, body { transition: none; }
+  .panel, body, .halo li { transition: none; }
   .scroll-hint { animation: none; }
 }
 
@@ -727,6 +794,26 @@ h1, h2, h3 { font-family: var(--display-font); font-weight: var(--display-weight
   font-weight: 600;
 }
 .tantra-actions .tantra-accept:hover { background: var(--accent); color: var(--bg-deep); }
+
+/* ---------- Cookie notice (shares the tantra dialog's look, sits in a corner) ---------- */
+.cookie-dialog {
+  position: fixed; inset: auto auto 1.2rem 1.2rem; z-index: 70;
+  max-width: 25rem; margin: 0; padding: 1.2rem 1.4rem;
+  background: var(--surface);
+  outline: none;
+}
+.cookie-dialog h2 { margin-bottom: .4rem; font-size: 1.15rem; }
+.cookie-dialog p { margin: 0; font-size: .88rem; }
+.cookie-dialog .tantra-actions { margin-top: 1rem; }
+.cookie-settings {
+  display: block; margin-top: 1rem; padding: 0; border: 0; background: none;
+  color: var(--ink-soft); font: .8rem var(--utility-font); text-decoration: underline; cursor: pointer;
+}
+.cookie-settings:hover { color: var(--accent); }
+@media (max-width: 800px) { .row-card, [data-page="travels"] .row-card { grid-template-columns: 1fr; } }
+@media (max-width: 768px) { /* above the floating yana wheel */
+  .cookie-dialog { inset: auto .8rem calc(4.2rem + env(safe-area-inset-bottom, 0px)); max-width: none; width: auto; }
+}
 
 /* ---------- Deeds prologue / outro ---------- */
 .deeds-note { max-width: 46rem; margin: 2.2rem 0; }

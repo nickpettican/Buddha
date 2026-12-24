@@ -1,57 +1,99 @@
 {
   "title": "Gotama el Buda",
-  "subtitle": "Un ser humano que, por su propio esfuerzo, encontró la salida del sufrimiento — y la enseñó durante cuarenta y cinco años.",
+  "subtitle": "Un ser humano que, por su propio esfuerzo, encontró la salida del sufrimiento y la enseñó durante cuarenta y cinco años.",
   "sections": [
     {
       "type": "recollection",
       "eyebrow": "Buddhānussati",
       "heading": "El recuerdo del Buda",
       "native": "Itipi so bhagavā arahaṁ sammāsambuddho, vijjācaraṇasampanno sugato lokavidū, anuttaro purisadammasārathi satthā devamanussānaṁ buddho bhagavā'ti.",
-      "lead": "Ese es el Bienaventurado: es el digno, el completa y perfectamente despierto, dotado de conocimiento y conducta, el afortunado, el conocedor de los mundos, el incomparable guía de aquellos que pueden ser domados, el maestro de dioses y humanos, el despierto, el bienaventurado.",
+      "lead": "Ese es el Bienaventurado: es el digno, el completa y perfectamente despierto, consumado en conocimiento y conducta, el afortunado, el conocedor de los mundos, el incomparable guía de quienes pueden ser domados, el maestro de dioses y humanos, el despierto, el bienaventurado.",
       "citation": "La fórmula itipi so, recitada a lo largo del canon pali como buddhānussati, el recuerdo del Buda",
       "camera": "face"
     },
     {
       "eyebrow": "La búsqueda noble",
       "heading": "Un buscador de lo inmortal",
-      "body": "Antes de su despertar, el bodhisatta vio que él mismo estaba sujeto al nacimiento, la vejez, la enfermedad y la muerte, y que aun así seguía persiguiendo cosas ligadas a la misma decadencia. Llamó a esto la búsqueda innoble, y le opuso la noble: buscar, en lugar de lo que perece, 'el reposo no nacido e insuperable del yugo' — lo inmortal. Ese único propósito, la libertad de la rueda del nacimiento y la muerte, puso en marcha toda su vida.",
+      "body": "Antes de su despertar, el bodhisatta vio que él mismo estaba sujeto al nacimiento, la vejez, la enfermedad y la muerte, y que aun así seguía persiguiendo cosas ligadas a la misma decadencia. Llamó a esto la búsqueda innoble, y le opuso la noble: buscar, en lugar de lo que perece, «el descanso no nacido e insuperable frente al yugo»: lo inmortal. Ese único propósito, la liberación de la rueda del nacimiento y la muerte, puso en marcha toda su vida.",
       "citation": "Ariyapariyesanā Sutta (MN 26)",
       "camera": "face"
     },
     {
       "eyebrow": "La lucha",
       "heading": "Renuncia y esfuerzo",
-      "body": "Siendo aún joven, un hombre de cabello negro en la flor de la vida, se afeitó el cabello y la barba, se puso el hábito ocre y partió a la vida sin hogar — mientras sus padres lloraban al verle marchar. Aprendió todo lo que Āḷāra Kālāma y Uddaka Rāmaputta podían enseñar, dominando sus logros sin forma, pero descubrió que solo conducían al renacimiento en esos estados, 'no al desencanto, al desapasionamiento, a la cesación, a la Liberación.' Insatisfecho, se marchó a esforzarse solo en Uruvelā.",
+      "body": "Siendo aún joven, un hombre de cabello negro en la flor de la vida, se afeitó el cabello y la barba, se puso el hábito ocre y partió a la vida sin hogar, mientras sus padres lloraban al verlo marchar. Aprendió todo lo que Āḷāra Kālāma y Uddaka Rāmaputta podían enseñar, dominando sus logros meditativos sin forma, pero descubrió que solo conducían al renacimiento en esos estados, «no al desencanto, al desapasionamiento, a la cesación, a la Liberación». Insatisfecho, se marchó a esforzarse solo en Uruvelā.",
       "citation": "Ariyapariyesanā Sutta (MN 26)",
       "camera": "torso"
     },
     {
       "eyebrow": "El despertar",
       "heading": "Bajo el árbol Bodhi",
-      "body": "En Uruvelā encontró un paraje delicioso junto a un río de aguas claras y se sentó, resuelto. Estando él mismo sujeto al nacimiento, buscó y alcanzó lo no nacido; sujeto a la muerte, alcanzó lo inmortal. 'El conocimiento y la visión surgieron en mí: mi liberación es inquebrantable, este es mi último nacimiento, ya no hay más devenir.' Lo que había encontrado era profundo, difícil de ver, apacible y sutil, más allá del alcance del mero razonamiento, para ser conocido por los sabios por sí mismos.",
+      "body": "En Uruvelā encontró un hermoso paraje junto a un río de aguas claras y se sentó, resuelto. Estando él mismo sujeto al nacimiento, buscó y alcanzó lo no nacido; sujeto a la muerte, alcanzó lo inmortal. «El conocimiento y la visión surgieron en mí: mi liberación es inquebrantable, este es mi último nacimiento, ya no hay más devenir». Lo que había encontrado era profundo, difícil de ver, apacible y sutil, más allá del alcance del mero razonamiento, que los sabios han de conocer por sí mismos.",
       "citation": "Ariyapariyesanā Sutta (MN 26)",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "deeds.html",
+        "art": "leaf",
+        "label": "Los cuatro grandes acontecimientos de su vida"
+      }
     },
     {
       "eyebrow": "El maestro",
       "heading": "Poner la rueda en movimiento",
-      "body": "Puso a rodar la suprema Rueda del Dhamma en Isipatana y enseñó durante el resto de una larga vida, sin guardarse nada: 'He enseñado el Dhamma sin hacer distinción alguna entre enseñanzas secretas y públicas; el Realizado no tiene el puño cerrado del tutor.' No nombró sucesor. En su lugar dejó a sus seguidores la enseñanza misma: 'Vivid como vuestra propia isla, vuestro propio refugio, con la enseñanza como refugio, y ningún otro.'",
+      "body": "Puso a rodar la suprema Rueda del Dhamma en Isipatana y enseñó durante el resto de una larga vida, sin guardarse nada: «He enseñado el Dhamma sin hacer distinción alguna entre enseñanzas secretas y públicas; el Realizado no tiene el puño cerrado de un maestro». No nombró sucesor. En su lugar, dejó a sus seguidores la enseñanza misma: «Vivid como vuestra propia isla, vuestro propio refugio, con la enseñanza como refugio, y ningún otro».",
       "citation": "Mahāparinibbāna Sutta (DN 16)",
-      "camera": "hands"
+      "camera": "hands",
+      "door": {
+        "href": "teachings.html",
+        "art": "wheel",
+        "label": "Lo que enseñó, en siete conjuntos"
+      }
     },
     {
       "eyebrow": "El Nibbāna final",
       "heading": "Todas las cosas condicionadas son impermanentes",
-      "body": "En Kusinārā, tendido entre dos árboles sala, pronunció sus últimas palabras: 'Venid ahora, mendicantes, os digo: las condiciones se deshacen; perseverad con diligencia.' Después, ascendiendo y descendiendo por las absorciones meditativas, quedó plenamente extinguido. Mientras la tierra temblaba, Sakka pronunció la verdad que el Buda había vivido y enseñado: 'Las condiciones son impermanentes, su naturaleza es surgir y desaparecer; habiendo surgido, cesan — su apaciguamiento es dichoso.'",
+      "body": "En Kusinārā, tendido entre dos árboles sala, pronunció sus últimas palabras: «Venid ahora, mendicantes, os digo: las condiciones se deshacen; perseverad con diligencia». Después, ascendiendo y descendiendo por las absorciones meditativas, quedó plenamente extinguido. Mientras la tierra temblaba, Sakka pronunció la verdad que el Buda había vivido y enseñado: «Las condiciones son impermanentes, su naturaleza es surgir y desaparecer; habiendo surgido, cesan; su apaciguamiento es dichoso».",
       "citation": "Mahāparinibbāna Sutta (DN 16)",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "tripitaka.html",
+        "art": "basket-sutra",
+        "label": "Las tres cestas que guardan sus palabras"
+      }
     },
     {
       "eyebrow": "Su recuerdo",
       "heading": "Mira al Buda mirándote",
-      "body": "El Buda 'apareció como un ser humano en esta tierra' — habló y enseñó en lenguas humanas, y su recuerdo sigue siendo una práctica abierta a cualquiera: el mero hecho de 'oír la palabra Buda, recordar el nombre Buda… supera con mucho cualquier cosa mundana que uno pueda llegar a hacer.' La instrucción se da con la imagen misma ante ti — Śākyamuni 'sentado bajo el árbol Bodhi, sobre un asiento de hierba kuśa, con la mano derecha tocando la tierra, la mano izquierda en el mudrā de la meditación, los ojos fijos en ti, una leve sonrisa en los labios.' Después, simplemente 'mira al Buda mirándote.'",
+      "body": "El Buda «apareció como un ser humano en esta tierra»: habló y enseñó en lenguas humanas, y su recuerdo sigue siendo una práctica abierta a cualquiera; el mero hecho de «oír la palabra Buda, recordar el nombre Buda… supera con mucho cualquier cosa mundana que uno pueda llegar a hacer». La instrucción se da con la imagen misma ante ti: Śākyamuni «sentado bajo el árbol Bodhi, sobre un asiento de hierba kuśa, con la mano derecha tocando la tierra, la mano izquierda en el mudrā de la meditación, los ojos fijos en ti, una leve sonrisa en los labios». Después, simplemente «mira al Buda mirándote».",
       "citation": "Do Tulku Rinpoche, enseñanza oral sobre el recuerdo del Buda",
       "camera": "eyes"
+    }
+  ],
+  "explore": [
+    {
+      "page": "marks",
+      "art": "footprint",
+      "line": "Treinta y dos marcas de un gran ser, y ochenta menores"
+    },
+    {
+      "page": "deeds",
+      "art": "leaf",
+      "line": "Cuatro grandes acontecimientos, de Lumbinī a Kusinārā"
+    },
+    {
+      "page": "teachings",
+      "art": "wheel",
+      "line": "Treinta y siete alas del despertar, en siete conjuntos"
+    },
+    {
+      "page": "tripitaka",
+      "art": "basket-sutra",
+      "line": "Las tres cestas del canon pali"
+    },
+    {
+      "page": "travels",
+      "art": "route",
+      "line": "Nueve lugares, de Sri Lanka a China"
     }
   ]
 }

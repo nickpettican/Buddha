@@ -1,12 +1,12 @@
 {
-  "intro": "Las treinta y dos marcas y las ochenta señales menores adornan el cuerpo de forma (rūpakāya) de todo Buda; cada una surge de océanos de mérito acumulados durante incontables eones, tal como se relata en el Lalitavistara.",
+  "intro": "Las treinta y dos marcas y las ochenta señales menores adornan el cuerpo de forma (rūpakāya) de todo buda; cada una surge de océanos de mérito acumulados durante incontables eones, tal como se relata en el Lalitavistara.",
   "source": "Lalitavistara Sūtra (Toh 95)",
   "major": {
     "1": {
       "description": "Sus pies son uniformes y están bien asentados, apoyándose planos y por igual sobre el suelo."
     },
     "2": {
-      "description": "En las palmas de sus manos de largos dedos y en las plantas de sus pies de largos dedos hay hermosas ruedas de mil radios, cada una con centro y llanta."
+      "description": "En las palmas de sus manos y en las plantas de sus pies, de dedos largos, hay hermosas ruedas de mil radios, cada una con centro y llanta."
     },
     "3": {
       "description": "Sus talones son anchos y llenos."
@@ -48,7 +48,7 @@
       "description": "Su cuerpo es erguido y recto, como el de Brahmā."
     },
     "16": {
-      "description": "Siete partes de su cuerpo son bien redondeadas y llenas."
+      "description": "Siete partes de su cuerpo están bien redondeadas y son plenas."
     },
     "17": {
       "description": "La parte superior de su cuerpo es como la de un león."
@@ -57,10 +57,10 @@
       "description": "Su pecho es ancho y pleno."
     },
     "19": {
-      "description": "La envergadura de sus brazos y su estatura son iguales, como el árbol de banyán."
+      "description": "La envergadura de sus brazos y su estatura son iguales, como el baniano."
     },
     "20": {
-      "description": "Sus hombros son bien redondeados."
+      "description": "Sus hombros están bien redondeados."
     },
     "21": {
       "description": "Su sentido del gusto es insuperable."
@@ -164,7 +164,7 @@
       "description": "Sus brazos son largos."
     },
     "22": {
-      "description": "Su cuerpo es de una limpieza excelente."
+      "description": "Su cuerpo es sumamente limpio."
     },
     "23": {
       "description": "Su cuerpo es suave."
@@ -257,7 +257,7 @@
       "description": "Sus caninos son afilados y están bien espaciados."
     },
     "53": {
-      "description": "Su nariz es elegantemente alta."
+      "description": "Su nariz es alta y elegante."
     },
     "54": {
       "description": "Sus ojos son claros."
@@ -293,7 +293,7 @@
       "description": "Sus cejas se afinan hacia los extremos."
     },
     "65": {
-      "description": "Sus mejillas son llenas."
+      "description": "Tiene las mejillas llenas."
     },
     "66": {
       "description": "Sus mejillas son uniformes."
@@ -338,7 +338,7 @@
       "description": "Su cabello es rizado."
     },
     "80": {
-      "description": "Su cabello se riza formando emblemas auspiciosos: el nudo infinito, el śrīvatsa, la svástica y el nandyāvarta."
+      "description": "Su cabello se riza formando emblemas auspiciosos: el nudo infinito, el śrīvatsa, la svastika y el nandyāvarta."
     }
   }
 }

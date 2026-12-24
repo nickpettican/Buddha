@@ -11,6 +11,7 @@ export default defineConfig({
         deeds: resolve(__dirname, 'deeds.html'),
         teachings: resolve(__dirname, 'teachings.html'),
         tripitaka: resolve(__dirname, 'tripitaka.html'),
+        travels: resolve(__dirname, 'travels.html'),
         kayas: resolve(__dirname, 'kayas.html'),
       },
     },

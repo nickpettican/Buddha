@@ -1,6 +1,6 @@
 {
-  "title": "Los doce actos",
-  "intro": "El Vajrayāna comparte los doce actos del cuerpo de emanación supremo, y lee cada uno como signo externo de un yoga interno: etapas del camino representadas en el escenario de la historia.",
+  "title": "Los doce hechos",
+  "intro": "El Vajrayāna comparte los doce hechos del cuerpo de emanación supremo y lee cada uno como signo externo de un yoga interno: etapas del camino representadas en el escenario de la historia.",
   "source": "Kālacakra Tantra; Guhyasamāja Tantra",
   "deeds": [
     {
@@ -13,15 +13,15 @@
     },
     {
       "n": 2,
-      "name": "La entrada en el seno materno",
-      "description": "La consciencia entra en el cuerpo sutil, en el canal central, cuando la mente del practicante toma residencia dentro de la deidad generada.",
+      "name": "La entrada en el vientre",
+      "description": "La consciencia entra en el cuerpo sutil, en el canal central, cuando la mente del practicante fija su morada dentro de la deidad generada.",
       "citation": null,
       "image": "img/deeds/entering-the-womb.jpg",
       "restricted": true
     },
     {
       "n": 3,
-      "name": "El nacimiento en el bosque de Lumbinī",
+      "name": "El nacimiento en el bosquecillo de Lumbinī",
       "description": "La fase de generación que da fruto: la deidad surge plenamente formada, y el practicante nace de nuevo en el cuerpo iluminado, completo con sus marcas.",
       "citation": null,
       "image": "img/deeds/birth-lumbini.jpg",
@@ -30,7 +30,7 @@
     {
       "n": 4,
       "name": "El dominio de las artes y las ciencias",
-      "description": "Las ciencias yóguicas dominadas — mantra, mudrā y maṇḍala —, las destrezas del camino asumidas y llevadas a la perfección.",
+      "description": "Las ciencias yóguicas dominadas —mantra, mudrā y maṇḍala—, las destrezas del camino asumidas y llevadas a la perfección.",
       "citation": null,
       "image": "img/deeds/mastery-of-arts.jpg",
       "restricted": true
@@ -94,7 +94,7 @@
     {
       "n": 12,
       "name": "El paso al Mahāparinirvāṇa",
-      "description": "No un final sino un reposo: toda apariencia se resuelve de nuevo en el dharmakāya, el fundamento de luz clara del que surgió todo el despliegue.",
+      "description": "No un final, sino un reposo: toda apariencia se resuelve de nuevo en el dharmakāya, el fundamento de luz clara del que surgió todo el despliegue.",
       "citation": null,
       "image": "img/deeds/parinirvana.jpg",
       "restricted": true

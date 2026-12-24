@@ -1,5 +1,6 @@
 // Mode (yana) state + injected header. Every page imports this first.
 import { getLang, setLang, t, LANGS, LANG_NAMES } from './lang.js';
+import { initConsent } from './consent.js';
 
 export const MODES = {
   sravaka: { label: 'Śrāvakayāna', short: 'Śrāvaka' },
@@ -13,6 +14,7 @@ const NAV = [
   ['deeds.html', 'nav.deeds'],
   ['teachings.html', 'nav.teachings'],
   ['tripitaka.html', 'nav.tripitaka'],
+  ['travels.html', 'nav.travels'],
   ['kayas.html', 'nav.kayas'],
 ];
 
@@ -39,7 +41,7 @@ function syncHeader() {
   document.querySelectorAll('.yana-wheel button').forEach((b) => {
     b.setAttribute('aria-pressed', String(b.dataset.mode === mode));
   });
-  // Three Kāyas is a Mahāyāna/Vajrayāna doctrine; hide it in Śrāvaka mode.
+  // The kāyas are a Mahāyāna/Vajrayāna doctrine; hide the page in Śrāvaka mode.
   const kayasLink = document.querySelector('.site-nav a[href="kayas.html"]');
   if (kayasLink) kayasLink.classList.toggle('nav-hidden', mode === 'sravaka');
 }
@@ -125,4 +127,5 @@ export function initChrome() {
 
   document.body.prepend(header, veil);
   syncHeader();
+  initConsent();
 }

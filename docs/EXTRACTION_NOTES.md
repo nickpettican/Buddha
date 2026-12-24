@@ -85,6 +85,80 @@ Every field is traceable to a named source unless flagged **editorial** below.
 classify the teachings, and why this site organises by vehicle instead. Compiled from pages
 fetched live (see its Sources list).
 
+## Canon, teachings and travels expansion (December 2026)
+
+**Editorial decisions by the site author**
+- *Lower* ('og ma) and *higher* (gong ma) Abhidharma are used as blanket terms for all Śrāvakayāna and
+  all Mahāyāna treatises, Madhyamaka included. Some academic sources use them more narrowly (lower =
+  Sarvāstivāda, higher = Yogācāra), e.g. the *Journal of Tibetan Literature* paper consulted here.
+- The whole Tengyur is presented under Abhidharma. The copy does not comment on when treatises or
+  Abhidharma books were composed.
+- Chinese material broadens the existing pages. It is not a fourth mode, and gets no `origin` of its own.
+
+**Corrections**
+- Mūlasarvāstivāda Vinaya: "eighteen volumes" replaced. The code is Toh 1–7; Toh 1 has seventeen chapters
+  (the old figure was those plus the Prātimokṣa Sūtra). It fills vols 1–13 of the Degé Kangyur.
+- Golden Light: moved out of the General Sūtra Section. 84000 lists Toh 555–557 under Action Tantras;
+  the Taishō has it at T 663–665. Toh 555 was made mainly from Yijing's Chinese (84000 introduction).
+
+**Sources**
+- Toh numbers and titles: 84000. Taishō numbers, titles and translators: CBETA catalogue. **Pairing a
+  Toh with a T number is by title**: they are versions of the same work, not always of the same recension.
+- Vinaya chapters: 84000, Toh 1-1 to 1-17, 6, 7, 7a. Yijing's Chinese: T 1442–1459.
+- Seven Sarvāstivāda books, Huayan, Chan: Stanford Encyclopedia of Philosophy. Tiantai, Pure Land:
+  *Encyclopedia of Buddhism* (encyclopedia.com). Kośa as the college textbook since the fifteenth century:
+  *Journal of Tibetan Literature* (2026).
+- Triple platform ordination: Orsborn, *Pacific World* 4th ser. 2 (2021). Daoxuan's "partially in accord
+  with the greater vehicle" is Newhall's translation.
+- Three vows: Luke Wagner's summary of Sakya Paṇḍita. 84000 notes that *trisaṃvara* means other things elsewhere.
+- Pilgrims: Faxian (Legge), Xuanzang (BDK translation), Yijing (Takakusu; Lahiri), from the
+  `journey-to-the-west` project. Xuanzang reports Sri Lanka by hearsay.
+- Sri Lanka and Amoghavajra: `raw/markdown/sri-lanka-vajrasekhara-transmission-vajrabodhi-amoghavajra.md`.
+  Vajrabodhi's own stay is not claimed as a transmission, and Sundberg's pāṃśukūlika hypothesis is left out.
+- Tibet: Śāntarakṣita from the Stanford Encyclopedia of Philosophy; Śākyaśrībhadra from Himalayan Art
+  Resources; the three Mūlasarvāstivāda ordination lines and the early period from Alexander Berzin (Study
+  Buddhism). "More than four centuries" runs from Śāntarakṣita's first visit (763) to Śākyaśrībhadra's last
+  summer (1213). The two waves and their schools follow the site author's outline. "Shang" is Shangpa, as in the
+  author's article *Redefining Tibetan Buddhism* (middlewaymusings.com), also used for Sri Lanka, Afghanistan and Angkor.
+- Phimai and Angkor: Conti. Borobudur: Ānandajoti Bhikkhu. Atiśa: Study Buddhism.
+- Bamiyan: the statues are treated as Mahāyāna images among monks of a Lokottaravāda Vinaya. The larger is "usually"
+  Vairocana (Map Academy also gives Dīpaṅkara); the smaller is Śākyamuni.
+- Valabhī, Maharashtra, Odisha, Bengal, Xinjiang: Xuanzang, Faxian and Yijing as mapped in `journey-to-the-west`.
+  Valabhī charters: Schmiedchen (2023, abstract). Odisha maṇḍalas: Mishra in *The Creative South* (abstract and opening).
+  Whether Ajanta's second phase is Mahāyāna is disputed (Schopen, Schlingloff, in Sahapedia); the card says so.
+- Vikramaśīla is in present-day Bihar, so its card is "Bengal and Bihar", after the Pāla kings who built it.
+- Line maps: borders from Natural Earth and geoBoundaries (both public domain), site positions from Wikipedia.
+  Tibet is drawn as Ü-Tsang, Kham and Amdo (the Tibet Autonomous Region plus the Tibetan prefectures of Qinghai,
+  Sichuan, Gansu and Yunnan). Kucha and Khotan are dots on an outline of Xinjiang.
+
+**Teachings cards (December 2026)**
+- Śrāvaka: Bhikkhu Sujato's translations on SuttaCentral, quoted verbatim, plus Ñāṇamoli's *Visuddhimagga* (IV.45–49, XXII.37)
+  for balancing the faculties and for the line between faculties and powers. DN 16's *kappa* follows Sujato ("the proper
+  lifespan"); the card notes that it is often translated "aeon".
+- The three turnings: 84000's translation of the Saṃdhinirmocana (Toh 106), 7.30. That passage does not name Vulture Peak or
+  buddha-nature, so the cards give both as the tradition's reading. Which turning is definitive is given as disputed.
+- Chan phrases, Huineng and the two entrances: Stanford Encyclopedia, quoted without its bracketed Chinese glosses. The card says
+  that historians regard much of the lineage as a later construction.
+- "A ship, a dyke, and a bridge": L. D. Barnett, *The Path of Light* (1909, public domain).
+- Korea and Japan (Mahāyāna travels). The 1872 Meiji law on clerical marriage permitted it and ordered nobody to marry: the
+  text is quoted from Jaffe (JJRS 25, 1998, p. 54), and a Home Ministry directive of 1878 says it "only serves to abolish the
+  state law" (p. 60). Some summaries, Wikipedia's Jogye article among them, say monks were forced; the cards do not. For Korea
+  in 1926, Mun (2011, p. 189) says the colonial government pushed the change and Song (cited by Nathan, 2022) that it approved
+  it reluctantly, so the card says only that it approved it. The 1945 figures are Kim Kwangsik's estimate, via Hur (2010, p. 89).
+- Unexcelled Yoga Tantra stays `restricted` and describes texts, not practices. The Kālacakra commentary in `raw/` asks that
+  only initiates read it, so nothing is taken from it.
+- Drawings: original line art, generated by `tools/drawings.py`.
+
+**Weaker spots, worth replacing with better sources**
+- On the teachings cards, Wikipedia is the source for Zhiyi's five periods, the Brahmā's Net, the Pure Land masters, the history of the
+  Mahāvairocana, the Two Realms maṇḍalas, the schools' views on the turnings, and the Nyingma and father/mother/non-dual classes.
+- Much of the added detail on the travels cards rests on Wikipedia, named in each citation: above all Japan, Thailand
+  (Chaiya, Ligor), Cambodia (Mahāyāna card), Champa's later history, Kizil, Mes Aynak, Muaro Jambi, Ajanta, Ellora and the Pāla monasteries.
+- The gold-leaf Perfection of Wisdom from Anurādhapura rests on the author's article alone; no second source was found.
+- So do most details on the Tibetan schools' founders (Treasury of Lives refused automated access).
+- Myanmar is left out: nothing solid was found.
+- Spanish text and Spanish renderings of quotations are Claude's translations, pending native review.
+
 ## Verification sample (10 filled fields re-checked against sources — all faithful)
 
 | # | Field | Source checked | Result |

@@ -44,14 +44,24 @@
       "heading": "The five awakenings of Sarvārthasiddhi",
       "body": "In the Compendium of Truth, the bodhisattva Sarvārthasiddhi — Śākyamuni on the verge of buddhahood — is roused from meditation by all the Tathāgatas and awakened through five stages: he penetrates his own mind and sees it as a moon disc, naturally luminous; he generates the awakening mind within it; he beholds a vajra there and makes it firm, until the body, speech and mind of all Buddhas enter him and he is consecrated 'Vajradhātu' — Vairocana himself.",
       "citation": "Sarvatathāgata-tattvasaṃgraha",
-      "camera": "face"
+      "camera": "face",
+      "door": {
+        "href": "teachings.html#moon-vajra",
+        "art": "moon-vajra",
+        "label": "Yoga Tantra, the class this story belongs to"
+      }
     },
     {
       "eyebrow": "Guhyasamāja",
       "heading": "Vajradhara, holder of the vajra",
       "body": "In the Guhyasamāja the one who teaches is no longer the man of history but Vajradhara, 'Holder of the Vajra', the Lord of the Body, Speech and Mind of all the Tathāgatas. He is the Buddha in his secret form, the single awakened nature from which every Buddha issues. To accomplish this tantra's yoga is to become like Vajradhara — awakened body, speech and mind made indivisible.",
       "citation": "Guhyasamāja Tantra",
-      "camera": "hands"
+      "camera": "hands",
+      "door": {
+        "href": "tripitaka.html#basket-vidyadhara",
+        "art": "basket-vidyadhara",
+        "label": "The fourth basket, where the tantras are kept"
+      }
     },
     {
       "eyebrow": "Kālacakra",
@@ -66,7 +76,12 @@
       "heading": "Buddhahood in this very body",
       "body": "What all this promises is speed. Where the sūtra path measures awakening in incalculable aeons, the Vajrayāna takes the fruit as the path — training in the body, speech and mind of a Buddha here and now — and so holds out buddhahood in this very body, within a single lifetime. Beneath the man, an emanation; beneath the emanation, the primordial Buddha who was never apart from the nature of mind.",
       "citation": null,
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "kayas.html",
+        "art": "moon-water",
+        "label": "The four bodies of a Buddha"
+      }
     },
     {
       "eyebrow": "Presence",
@@ -102,6 +117,38 @@
       "note": "Names reproduced verbatim from Dale Todaro's annotated translation of the Sarvatathāgata-tattvasaṃgraha (section 4, 'Method of Consecration'); some spellings reflect that printed edition.",
       "citation": "Sarvatathāgata-tattvasaṃgraha, §4",
       "camera": "full"
+    }
+  ],
+  "explore": [
+    {
+      "page": "marks",
+      "art": "footprint",
+      "line": "Thirty-two marks of a great being, and eighty minor ones"
+    },
+    {
+      "page": "deeds",
+      "art": "leaf",
+      "line": "Twelve deeds, one intention"
+    },
+    {
+      "page": "teachings",
+      "art": "mandala",
+      "line": "Four classes of tantra, and the three vows"
+    },
+    {
+      "page": "tripitaka",
+      "art": "basket-vidyadhara",
+      "line": "Four baskets, the fourth for the tantras"
+    },
+    {
+      "page": "travels",
+      "art": "route",
+      "line": "Thirteen places, from Swat to Japan"
+    },
+    {
+      "page": "kayas",
+      "art": "moon-water",
+      "line": "The four bodies of a Buddha"
     }
   ]
 }

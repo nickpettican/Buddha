@@ -1,10 +1,10 @@
 {
   "title": "El Despierto",
-  "subtitle": "Un despliegue del despertar representado por el bien de todos los seres: el Nirmāṇakāya, el cuerpo de emanación de un Buda cuya vida es inconmensurable.",
+  "subtitle": "Un despliegue del despertar representado por el bien de todos los seres: el Nirmāṇakāya, el cuerpo de emanación de un buda cuya vida es inconmensurable.",
   "sections": [
     {
       "type": "recollection",
-      "eyebrow": "Recordando al Buda",
+      "eyebrow": "El recuerdo del Buda",
       "heading": "Las cualidades superiores de los Tathāgatas",
       "lead": "De este modo, el bhagavan buddha es el tathagata, el arhat, el buddha completamente perfecto, el dotado de conocimiento y conducta, el sugata, el conocedor del mundo, el insuperable, el auriga que doma a los seres, el maestro de dioses y humanos, el bhagavan buddha.",
       "lines": [
@@ -20,7 +20,7 @@
         "Su sabiduría prístina es inconmensurable. Su confianza es inconcebible.",
         "Su palabra es completamente pura. Es melodiosa.",
         "Uno nunca se sacia de contemplarlo. Su cuerpo no tiene igual.",
-        "No está manchado por el deseo. Está por completo sin mancha de la forma. No está mezclado con los estados sin forma.",
+        "No está manchado por el deseo. No tiene mancha alguna de la forma. No está mezclado con los estados sin forma.",
         "Está completamente liberado de los skandhas. Carece de los dhatus.",
         "Sus ayatanas están refrenados. Ha cortado por completo los nudos.",
         "Está totalmente liberado de toda aflicción. Está liberado del ansia.",
@@ -35,21 +35,26 @@
     {
       "eyebrow": "El juego en su plenitud",
       "heading": "Un descenso elegido por compasión",
-      "body": "El título del sūtra, Lalitavistara, significa 'el despliegue completo' o 'el juego en su plenitud': la vida del Buda narrada no como un accidente, sino como una representación libremente asumida. Morando en el cielo de Tuṣita, el Bodhisattva examinó la época, el continente y la familia en la que nacería y, exhortado por los dioses y movido por la compasión, eligió descender al mundo para despertar y enseñar.",
+      "body": "El título del sūtra, Lalitavistara, significa «el despliegue completo» o «el juego en su plenitud»: la vida del Buda narrada no como un accidente, sino como una representación libremente asumida. Morando en el cielo de Tuṣita, el Bodhisattva examinó la época, el continente y la familia en la que nacería y, exhortado por los dioses y movido por la compasión, eligió descender al mundo para despertar y enseñar.",
       "citation": "Lalitavistara Sūtra",
       "camera": "face"
     },
     {
       "eyebrow": "El despliegue",
       "heading": "Doce hechos, una sola intención",
-      "body": "Todo lo que sigue es despliegue. El nacimiento, el dominio de las artes, la vida en el palacio, la gran partida, los años de esfuerzo, el despertar y la primera enseñanza se despliegan como doce hechos: una única demostración deliberada. Un ser que hacía mucho que había perfeccionado el camino representa cada etapa para que otros puedan ver la vía y recorrerla. El esfuerzo es real, y también se muestra, por el bien de quienes contemplan.",
+      "body": "Todo lo que sigue es despliegue. El nacimiento, el dominio de las artes, la vida en el palacio, la gran partida, los años de esfuerzo, el despertar y la primera enseñanza se despliegan como doce hechos: una única demostración deliberada. Un ser que hacía mucho que había perfeccionado el camino representa cada etapa para que otros puedan ver la vía y recorrerla. El esfuerzo es real y, al mismo tiempo, se muestra por el bien de quienes lo contemplan.",
       "citation": "Lalitavistara Sūtra",
-      "camera": "torso"
+      "camera": "torso",
+      "door": {
+        "href": "deeds.html",
+        "art": "leaf",
+        "label": "Sigue los doce hechos"
+      }
     },
     {
       "eyebrow": "La Luz Dorada",
       "heading": "La duración de la vida del Tathāgata no puede medirse",
-      "body": "En el Sūtra de la Luz Dorada, el bodhisattva Ruciraketu se pregunta cómo un Buda de cualidades ilimitadas pudo vivir apenas ochenta años. Los Budas de las cuatro direcciones aparecen y responden: ningún dios, ningún māra, nadie en el mundo puede calcular el fin de la vida del Tathāgata. Solo en apariencia fallece; en verdad sigue enseñando. La breve vida humana fue un despliegue hábil para una época degenerada.",
+      "body": "En el Sūtra de la Luz Dorada, el bodhisattva Ruciraketu se pregunta cómo un buda de cualidades ilimitadas pudo vivir apenas ochenta años. Los budas de las cuatro direcciones aparecen y responden: ningún dios, ningún māra, nadie en el mundo puede calcular el fin de la vida del Tathāgata. Solo en apariencia fallece; en verdad sigue enseñando. La breve vida humana fue un despliegue hábil para una época degenerada.",
       "citation": "Suvarṇaprabhāsottama Sūtra",
       "camera": "chest"
     },
@@ -58,28 +63,70 @@
       "heading": "Vairocana, que impregna todos los mundos",
       "body": "En el Sūtra del Ornamento Floral el Buda es Vairocana, cuyo cuerpo llena el cosmos. Su cuerpo impregna todas las tierras en las diez direcciones; en cada átomo establece un asiento del despertar, y dentro de cada átomo se contienen océanos enteros de mundos. Este es el Buda visto sin límite: no una figura de la historia, sino el fundamento de todos los mundos, presente por entero en la mota de polvo más pequeña.",
       "citation": "Avataṃsaka Sūtra",
-      "camera": "crown"
+      "camera": "crown",
+      "door": {
+        "href": "travels.html#afghanistan",
+        "art": "route",
+        "label": "A Bamiyán, donde Vairocana se alzaba en el acantilado"
+      }
     },
     {
       "eyebrow": "El voto",
       "heading": "Mientras dure el espacio",
-      "body": "El sūtra culmina en el voto de Samantabhadra, el bodhisattva de la práctica del bien universal. Su aspiración de honrar a los Budas y liberar a todos los seres es tan ilimitada e inagotable como el propio espacio. Mientras queden mundos y seres (y nunca llegan a su fin), su práctica no cesa. Esta es la intención del Mahāyāna en su máximo alcance: el despertar emprendido por todos, sin límite en el espacio ni en el tiempo.",
+      "body": "El sūtra culmina en el voto de Samantabhadra, el bodhisattva de la práctica del bien universal. Su aspiración de honrar a los budas y liberar a todos los seres es tan ilimitada e inagotable como el propio espacio. Mientras queden mundos y seres (y nunca llegan a su fin), su práctica no cesa. Esta es la intención del Mahāyāna en su máximo alcance: el despertar emprendido por todos, sin límite en el espacio ni en el tiempo.",
       "citation": "Avataṃsaka Sūtra",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "teachings.html#boat",
+        "art": "boat",
+        "label": "El camino del bodhisattva"
+      }
     },
     {
       "eyebrow": "Su compasión",
       "heading": "Donde comenzó su compasión",
-      "body": "En una vida pasada, torturado en un reino infernal y uncido junto a un compañero, el futuro Buda tuvo un solo pensamiento: que lo soporte yo solo, y que mi compañero quede libre. 'Eso es lo que hizo del Buda el Buda.' Mientras otros Budas aspiraban a reinos hermosos poblados por seres de buen carácter, Śākyamuni eligió un mundo duro, 'lleno de espinas y piedras', para ser 'el guía, el protector, al servicio de los seres sensibles como nosotros': 'Este mundo, tal como lo percibes, es donde alcancé la iluminación.' Y su compasión 'no está condicionada ni es condicional': a Ānanda le dijo que en los peores tiempos, cuando la enseñanza esté casi extinguida, quienes tomen refugio 'son como mi hijo'.",
+      "body": "En una vida pasada, torturado en un reino infernal y uncido junto a un compañero, el futuro Buda tuvo un solo pensamiento: que lo soporte yo solo, y que mi compañero quede libre. «Eso es lo que hizo del Buda el Buda». Mientras otros budas aspiraban a reinos hermosos poblados por seres de buen carácter, Śākyamuni eligió un mundo duro, «lleno de espinas y piedras», para ser «el guía, el protector, al servicio de los seres sintientes como nosotros»: «Este mundo, tal como lo percibes, es donde alcancé la iluminación». Y su compasión «no está condicionada ni es condicional»: a Ānanda le dijo que en los peores tiempos, cuando la enseñanza esté casi extinguida, quienes tomen refugio «son como mi hijo».",
       "citation": "Jigme Khyentse Rinpoche, enseñanza oral sobre el Buda",
       "camera": "chest"
     },
     {
-      "eyebrow": "Recordándolo",
-      "heading": "Contempla al Buda que te contempla",
-      "body": "El Buda 'apareció como un ser humano en esta tierra': habló y enseñó en lenguas humanas, y recordarlo sigue siendo una práctica abierta a cualquiera; el mero hecho de 'oír la palabra Buda, recordar el nombre Buda… supera con mucho todo lo mundano que uno pueda hacer jamás'. La instrucción se da con la imagen misma ante ti: Śākyamuni 'sentado bajo el árbol de la Bodhi, sobre un asiento de hierba kuśa, con la mano derecha tocando el suelo, la izquierda en el mudrā de la meditación, los ojos fijos en ti, una leve sonrisa en los labios'. Después, simplemente 'contempla al Buda que te contempla'.",
+      "eyebrow": "Su recuerdo",
+      "heading": "Mira al Buda mirándote",
+      "body": "El Buda «apareció como un ser humano en esta tierra»: habló y enseñó en lenguas humanas, y su recuerdo sigue siendo una práctica abierta a cualquiera; el mero hecho de «oír la palabra Buda, recordar el nombre Buda… supera con mucho cualquier cosa mundana que uno pueda llegar a hacer». La instrucción se da con la imagen misma ante ti: Śākyamuni «sentado bajo el árbol Bodhi, sobre un asiento de hierba kuśa, con la mano derecha tocando la tierra, la mano izquierda en el mudrā de la meditación, los ojos fijos en ti, una leve sonrisa en los labios». Después, simplemente «mira al Buda mirándote».",
       "citation": "Do Tulku Rinpoche, enseñanza oral sobre el recuerdo del Buda",
       "camera": "eyes"
+    }
+  ],
+  "explore": [
+    {
+      "page": "marks",
+      "art": "footprint",
+      "line": "Treinta y dos marcas de un gran ser, y ochenta menores"
+    },
+    {
+      "page": "deeds",
+      "art": "leaf",
+      "line": "Doce hechos, una sola intención"
+    },
+    {
+      "page": "teachings",
+      "art": "deer-wheel",
+      "line": "Tres giros de la rueda, el camino y sus votos"
+    },
+    {
+      "page": "tripitaka",
+      "art": "basket-sutra",
+      "line": "Tres cestas, en los cánones tibetano y chino"
+    },
+    {
+      "page": "travels",
+      "art": "route",
+      "line": "Quince lugares, de Afganistán a Japón"
+    },
+    {
+      "page": "kayas",
+      "art": "moon-water",
+      "line": "Los tres cuerpos de un buda"
     }
   ]
 }

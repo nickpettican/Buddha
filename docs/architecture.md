@@ -21,14 +21,15 @@ Each HTML page loads exactly one JS module (a `<script type="module" src=…>`):
 
 | Page | Module | Role |
 |------|--------|------|
-| `index.html` | `src/js/landing.js` | 3D Buddha under the Bodhi tree; scroll drives the camera through narrative panels |
+| `index.html` | `src/js/landing.js` | 3D Buddha under the Bodhi tree; scroll drives the camera through narrative panels, some ending in a link to another page; closes with every page in an arc around him |
 | `marks.html` | `src/js/marks-page.js` | 32 major marks / 80 minor signs; the camera flies to each on the model |
 | `deeds.html` | `src/js/pages.js` | the twelve deeds (timeline) |
-| `teachings.html` | `src/js/pages.js` | doctrine, with inherited-foundation layers |
-| `tripitaka.html` | `src/js/pages.js` | the canon, stacked baskets |
+| `teachings.html` | `src/js/pages.js` | doctrine, with inherited-foundation layers; line drawings from `public/drawings.svg` (made by `tools/drawings.py`) |
+| `tripitaka.html` | `src/js/pages.js` | the canon, stacked baskets; basket drawings from the same file |
+| `travels.html` | `src/js/pages.js` | where the teaching travelled, by place; line maps from `public/outlines.svg` (made by `tools/outlines.py`) |
 | `kayas.html` | `src/js/pages.js` | the kāya bodies |
 
-`pages.js` is one shared renderer for the four flat content pages. It reads
+`pages.js` is one shared renderer for the five flat content pages. It reads
 `main.dataset.page` (set as `data-page="deeds"` etc. on the page's `<main class="page">`)
 and dispatches to `RENDERERS[page]`.
 
@@ -39,6 +40,7 @@ mode.js  ── header chrome, getMode/setMode, initChrome        (imported firs
  └─ lang.js  ── getLang/setLang/t(), STRINGS, LANGS, LANG_NAMES
 content.js ── loadContent/loadShared/text (lang-aware fetch)   → uses mode.js + lang.js
 tantra.js  ── veil()/initTantraGate() restricted-content gate  → uses lang.js
+consent.js ── initConsent() cookie notice + Google Analytics  → uses lang.js, called by initChrome()
 viewer.js  ── createViewer() three.js scene + camera           → uses mode.js
 landing.js, marks-page.js, pages.js  ── page controllers       → use all of the above
 ```

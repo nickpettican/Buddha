@@ -25,11 +25,12 @@ Each `.html` is a Vite input (see `vite.config.js`) and loads exactly one JS mod
 |------|--------|-------|
 | `index.html` | `src/js/landing.js` | 3D Buddha + scroll-driven camera & narrative panels |
 | `marks.html` | `src/js/marks-page.js` | 32 major / 80 minor marks; camera flies to each (click / arrows / wheel / swipe) |
-| `deeds.html` `teachings.html` `tripitaka.html` `kayas.html` | `src/js/pages.js` | shared renderer; dispatches on `main.dataset.page` |
+| `deeds.html` `teachings.html` `tripitaka.html` `travels.html` `kayas.html` | `src/js/pages.js` | shared renderer; dispatches on `main.dataset.page` |
 
 Shared modules: `mode.js` (yana state + injected header — imported first by every
 page), `lang.js` (i18n strings + `t()`), `content.js` (lang-aware JSON fetch),
-`tantra.js` (restricted-content gate), `viewer.js` (three.js scene + camera).
+`tantra.js` (restricted-content gate), `consent.js` (cookie notice; loads Google Analytics
+only after "Accept", localStorage `cookies`), `viewer.js` (three.js scene + camera).
 
 ## Mode / theme system (`src/js/mode.js`)
 
@@ -46,7 +47,7 @@ page), `lang.js` (i18n strings + `t()`), `content.js` (lang-aware JSON fetch),
 
 ## Content (`public/content/{en,es}/{mode}/*.json`)
 
-- Per mode: `landing deeds teachings tripitaka kayas marks .json`, plus
+- Per mode: `landing deeds teachings tripitaka travels kayas marks .json`, plus
   `{lang}/shared/marks-base.json` (mark names + camera anchors, mode-independent —
   the per-mode `marks.json` is an overlay merged over it).
 - Fetch via `loadContent(page)` / `loadShared(name)` in `content.js`. Spanish

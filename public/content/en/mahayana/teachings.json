@@ -1,6 +1,6 @@
 {
   "title": "What the Buddha Taught",
-  "intro": "The Mahāyāna orders the Buddha's teaching career as three turnings of the wheel of Dharma — the framework of the Saṃdhinirmocana Sūtra, used throughout the tradition and by 84000's translations.",
+  "intro": "The Mahāyāna orders the Buddha's teaching career as three turnings of the wheel of Dharma — the framework of the Saṃdhinirmocana Sūtra, used throughout the tradition and by 84000's translations. After the turnings come the path itself, its vows, and some of the ways China has ordered and practised the teaching.",
   "source": "Saṃdhinirmocana Sūtra (framework)",
   "system": {
     "name": "The Three Turnings of the Wheel of Dharma",
@@ -8,9 +8,203 @@
     "note": "the Saṃdhinirmocana Sūtra's account of the Buddha's three teaching cycles"
   },
   "sections": [
-    { "heading": "First Turning: the Four Truths", "native": "at Vārāṇasī", "body": "At the Deer Park in Vārāṇasī the Buddha turned the wheel of the four noble truths for those who would become hearers — suffering, its origin, its cessation and the path. The Saṃdhinirmocana counts this the first turning: true and marvellous, yet given as a beginning, a teaching that the later turnings would deepen rather than discard." },
-    { "heading": "Second Turning: the Perfection of Wisdom", "native": "prajñāpāramitā — at Vulture Peak", "body": "On Vulture Peak the Buddha turned the wheel a second time, teaching the perfection of wisdom to bodhisattvas: that all phenomena are empty of any nature of their own, unarisen and unceasing, beyond grasping. The weight here falls on emptiness (śūnyatā) — not a blank nothingness, but the absence of the fixed, independent existence the mind projects onto things." },
-    { "heading": "Third Turning: fine distinctions", "native": "buddha-nature and the nature of mind", "body": "The third turning draws fine distinctions where the second could be misheard as denial. It teaches the three natures of phenomena and the luminous nature of mind, the buddha-nature (tathāgatagarbha) present in every being. The Saṃdhinirmocana calls this the turning 'possessing good differentiation', of definitive meaning: emptiness and the mind's radiant potential held together without contradiction." },
-    { "heading": "The Bodhisattva's Path", "native": "bodhicitta and the six pāramitās", "body": "What the turnings are for is the bodhisattva's path. It begins with bodhicitta, the awakening mind that vows to become a Buddha for the sake of all beings, and is walked through the six perfections: generosity, ethics, patience, effort, meditation and wisdom. Its goal is not one's own release alone but the awakening of everyone, for as long as space endures." }
+    {
+      "heading": "First Turning: the Four Truths",
+      "native": "at Vārāṇasī",
+      "art": "deer-wheel",
+      "body": [
+        "‘In the deer park of Ṛṣivadana in Vārāṇasī, the Blessed One first set in motion the wonderful wheel of Dharma by teaching the four noble truths to those who were engaged in the hearers’ vehicle.’ That is how the Saṃdhinirmocana Sūtra describes the first turning. No god or human, it adds, had ever turned such a wheel before.",
+        "The same passage calls this turning ‘surpassable and adapted to the circumstances’. Its meaning is provisional, and so it became a topic of dispute. The later turnings deepen it rather than discard it, and the four truths remain the ground of the path.",
+        "The hearers in the deer park were five ascetics. The Buddha taught them a middle way between indulgence and self-mortification, and then the four truths, each with something to be done about it:"
+      ],
+      "contents": [
+        "Suffering, to be completely understood",
+        "Its origin, craving, to be given up",
+        "Its cessation, to be realised",
+        "The path that leads there, to be developed"
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), 7.30, trans. 84000; SN 56.11",
+      "links": [
+        {
+          "label": "Unraveling the Intent, Toh 106 →",
+          "url": "https://84000.co/translation/toh106"
+        },
+        {
+          "label": "The first discourse, SN 56.11 →",
+          "url": "https://suttacentral.net/sn56.11/en/sujato"
+        }
+      ]
+    },
+    {
+      "heading": "Second Turning: the Perfection of Wisdom",
+      "native": "prajñāpāramitā — at Vulture Peak",
+      "art": "book",
+      "body": [
+        "The second wheel, ‘even more wonderful’, was turned for those engaged in the Great Vehicle. The Saṃdhinirmocana gives its message in one line: ‘All phenomena are without an essence, unborn, unceasing, primordially in the state of peace, and naturally in the state of nirvāṇa.’ Tradition finds it in the Perfection of Wisdom sūtras, taught on Vulture Peak near Rājagṛha.",
+        "The Heart Sūtra puts it most briefly. Śāriputra asks Avalokiteśvara how to train in the perfection of wisdom, and is told: ‘Form is empty. Emptiness is form. Emptiness is not other than form, and form is also not other than emptiness.’ The same holds for feeling, perception, formation and consciousness. Emptiness (śūnyatā) is not a blank nothingness. It is the absence of the fixed, independent existence that the mind projects onto things.",
+        "Nāgārjuna gave this teaching its philosophical form, and the school that grew from his verses is Madhyamaka, the Middle Way. The Saṃdhinirmocana counts the second turning as provisional too, but not everyone agrees. For Tsongkhapa and the Gelug school, the sūtras that teach emptiness are the definitive ones."
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), 7.30, and The Heart Sūtra (Toh 21), trans. 84000; Stanford Encyclopedia of Philosophy, ‘Madhyamaka’",
+      "links": [
+        {
+          "label": "The Heart Sūtra, Toh 21 →",
+          "url": "https://84000.co/translation/toh21"
+        },
+        {
+          "label": "Madhyamaka →",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
+    },
+    {
+      "heading": "Third Turning: fine distinctions",
+      "native": "buddha-nature and the nature of mind",
+      "art": "lotus-jewel",
+      "body": [
+        "The third wheel was turned for those engaged in ‘all vehicles’. The Saṃdhinirmocana calls it the wheel ‘of excellent discernment’, ‘unsurpassable and not limited to the circumstances’, and definitive in meaning. It repeats that all phenomena are without essence, then spells out in what sense, so that emptiness is not misheard as denial.",
+        "Tibetan authors also place the sūtras on buddha-nature (tathāgatagarbha) here: the potential for awakening, present in every being. Dölpopa (1292–1361) and Jamgön Kongtrül (1813–99) each list ten of them. The Saṃdhinirmocana passage itself does not mention buddha-nature. Which turning has the last word is still debated: the Jonang school says the third, the Gelug the second, and Nyingma authors tend to say both.",
+        "The sūtra’s own tool is the three natures, which it explains with a clear crystal. Beside something blue the crystal looks like a sapphire, beside something red like a ruby, and people are deceived."
+      ],
+      "contents": [
+        "Imaginary (parikalpita): what names and habits project, like the sapphire that is not there",
+        "Other-dependent (paratantra): what arises from causes and conditions, like the crystal itself",
+        "Actual, or perfected (pariniṣpanna): the lasting absence of the first in the second"
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), chs. 6–7, trans. 84000; introduction to The Teaching on the Great Compassion of the Tathāgata (Toh 147), 84000; Wikipedia, ‘Three Turnings of the Wheel of Dharma’",
+      "links": [
+        {
+          "label": "Unraveling the Intent, Toh 106 →",
+          "url": "https://84000.co/translation/toh106"
+        },
+        {
+          "label": "The Great Compassion of the Tathāgata, Toh 147 →",
+          "url": "https://84000.co/translation/toh147"
+        }
+      ]
+    },
+    {
+      "heading": "The Bodhisattva’s Path",
+      "native": "bodhicitta and the six pāramitās",
+      "art": "boat",
+      "body": [
+        "What the turnings are for is the bodhisattva’s path. It begins with bodhicitta, the awakening mind that vows to become a Buddha for the sake of all beings. Śāntideva, the eighth-century master whose poem on it is famous, asks to be ‘a ship, a dyke, and a bridge for them who seek the further Shore’.",
+        "The path is measured in ten grounds (bhūmi), described in the Ten Bhūmis chapter of the Avataṃsaka Sūtra. It rises from Perfect Joy to the Cloud of Dharma. The names in between tell a story of their own: Stainless, Shining, Brilliance, Difficult to Conquer, Manifested, Gone Far, Unwavering, Perfect Understanding.",
+        "The goal is the awakening of everyone, not one’s own release alone. ‘As long as space abides and as long as the world abides, so long may I abide, destroying the sufferings of the world.’ Day by day the path is walked through six perfections:"
+      ],
+      "contents": [
+        "Generosity (dāna): giving things, protection and the teaching",
+        "Ethics (śīla): keeping from harm",
+        "Patience (kṣānti): meeting injury and hardship without anger",
+        "Effort (vīrya): perseverance in what is good",
+        "Meditation (dhyāna): steadying the mind",
+        "Wisdom (prajñā): seeing that all things are empty"
+      ],
+      "citation": "Śāntideva, Bodhicaryāvatāra III.17, trans. L. D. Barnett (1909), and X.55, as quoted in the Stanford Encyclopedia of Philosophy; The Ten Bhūmis (Toh 44-31), trans. 84000",
+      "links": [
+        {
+          "label": "Śāntideva →",
+          "url": "https://plato.stanford.edu/entries/shantideva/"
+        },
+        {
+          "label": "The Ten Bhūmis, Toh 44-31 →",
+          "url": "https://84000.co/translation/toh44-31"
+        }
+      ]
+    },
+    {
+      "heading": "The Bodhisattva Vows",
+      "native": "bodhisattva-saṃvara · 菩薩戒",
+      "art": "net",
+      "body": [
+        "Bodhicitta is sealed with vows, open to laypeople and monastics alike. They are taken for every life until awakening, not only for this one.",
+        "Tibetans commonly count eighteen root downfalls and forty-six lesser faults. The root list derives from the Ākāśagarbha Sūtra (Toh 260), as cited by Śāntideva. Atiśa received this version from his teacher Dharmakīrti of Suvarṇadvīpa, in Sumatra, and passed it on to Tibet. The first downfall is to praise oneself and belittle others. The last is to give up bodhicitta.",
+        "In China the usual source is the Brahmā’s Net Sūtra (T 1484), with ten major and forty-eight minor precepts. Its name comes from the jewelled net in Brahmā’s palace. The worlds are as many as the openings of that net, the sūtra says, each one different, and the Buddhas’ ways of teaching are just as varied. Several scholars think the text was composed in East Asia in the fifth century.",
+        "There the vows are also joined to monastic ordination. In the ‘triple platform’ (三壇大戒) a candidate takes the novice precepts, then full ordination (upasampadā) under the Dharmaguptaka Vinaya, then the bodhisattva precepts: three distinct rites, received as one sequence. The monastic code itself is unchanged, yet the bodhisattva’s intention runs through all three."
+      ],
+      "citation": "Orsborn, ‘Śrāvaka Ordination in a Mahāyāna Embrace’, Pacific World, 4th ser., 2 (2021); Study Buddhism, after Tsongkhapa; Wikipedia, ‘Brahmajāla Sūtra (Mahāyāna)’",
+      "links": [
+        {
+          "label": "The triple platform ordination →",
+          "url": "https://www.shin-ibs.edu/documents/pwj4/2/4-2-12-Orsborn.pdf"
+        },
+        {
+          "label": "The root vows in Tibet →",
+          "url": "https://studybuddhism.com/en/advanced-studies/lam-rim/bodhichitta/root-bodhisattva-vows"
+        },
+        {
+          "label": "The Ākāśagarbha Sūtra, Toh 260 →",
+          "url": "https://84000.co/translation/toh260"
+        }
+      ]
+    },
+    {
+      "heading": "How China Ordered the Teachings",
+      "native": "panjiao 判教",
+      "art": "pagoda",
+      "body": [
+        "The three turnings are one way to arrange everything the Buddha taught. Chinese masters, receiving sūtras of every kind at once, worked out others. The aim was the same: to find a place for each teaching, so that none had to be thrown away.",
+        "Fazang (643–712), of the Huayan school, followed his teacher Zhiyan in counting five tiers. The Abhidharma comes first, then the elementary, advanced, sudden and round teachings, with the Avataṃsaka at the summit. An image often used in Huayan comes from the same sūtra: Indra’s net, in which every jewel reflects every other.",
+        "Zhiyi (538–597), the great master of Tiantai, read all the teachings as one truth fitted to different listeners, with the Lotus Sūtra as its fullest statement. The Buddha teaches, that sūtra says, ‘only through the single buddha vehicle. There is no other, neither a second nor a third.’ Zhiyi compared the course of the teaching to the sun crossing the sky, and to milk refined by stages into ghee. Later masters, Zhanran above all, built this into the full system of ‘Five Periods and Eight Teachings’."
+      ],
+      "contents": [
+        "The Avataṃsaka: first light on the mountain peaks; fresh milk",
+        "The foundational discourses, with the four truths: sun in the valleys; cream",
+        "The Vaipulya sūtras: sun on the plains; curds",
+        "The Perfection of Wisdom: bright midday sun; butter",
+        "The Lotus and Nirvāṇa sūtras: sun at its zenith, casting no shadow; ghee"
+      ],
+      "citation": "Stanford Encyclopedia of Philosophy, ‘Huayan Buddhism’; Encyclopedia of Buddhism, ‘Tiantai School’; Wikipedia, ‘Zhiyi’; The Lotus Sutra, trans. Kubo and Yuyama (BDK)",
+      "links": [
+        {
+          "label": "Huayan Buddhism →",
+          "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+        },
+        {
+          "label": "Tiantai Buddhism →",
+          "url": "https://plato.stanford.edu/entries/buddhism-tiantai/"
+        }
+      ]
+    },
+    {
+      "heading": "Chan: Seeing One’s Nature",
+      "native": "禪 · dhyāna — Sŏn, Zen, Thiền",
+      "art": "flower",
+      "body": [
+        "Chan is the Chinese form of the word dhyāna, meditation. Four phrases of the Song dynasty describe it: ‘a special transmission outside the scriptures; not established upon words and letters; directly pointing to the human heartmind; seeing nature and becoming a Buddha’.",
+        "The tradition begins its line on Vulture Peak, where the Buddha held up a single flower and Mahākāśyapa smiled. It continues with Bodhidharma, the Indian monk said to have come to China by sea, his disciple Huike (487–593), and the sixth patriarch, Huineng (638–713). Historians regard much of this lineage as a later construction. What it conveys is that awakening passes face to face, from teacher to student.",
+        "Early texts give Bodhidharma two ways in. One is principle: realising that all beings have the same true nature. The other is practice: making good on wrongs done, going along with conditions, seeking nothing, and acting from that same realisation. In the Platform Sūtra (T 2008), Huineng refuses to separate the two sides of the path: ‘meditation is the embodiment (ti) of wisdom, and wisdom is the functioning (yong) of meditation’.",
+        "After the persecution of 841–846 ruined the great city schools, Chan communities in the countryside flourished, and ‘five houses’ took shape: Linji, Caodong, Fayan, Yunmen and Guiyang. The recorded exchanges of their masters became the ‘public cases’ (gong’an, kōan in Japanese) used in training. Chan clergy keep the same Vinaya and precepts as other Chinese monastics, and add the Rules of Purity attributed to Baizhang (749–814)."
+      ],
+      "citation": "Stanford Encyclopedia of Philosophy, ‘Chan Buddhism’; The Platform Sūtra, T 2008",
+      "links": [
+        {
+          "label": "Chan Buddhism →",
+          "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+        }
+      ]
+    },
+    {
+      "heading": "Pure Land: Keeping the Buddha in Mind",
+      "native": "淨土 · nianfo 念佛 · buddhānusmṛti",
+      "art": "sunset",
+      "body": [
+        "Three sūtras turn the mind towards the Buddha Amitābha and his field, Sukhāvatī. The practice is nianfo, keeping the Buddha in mind and reciting his name. The word renders buddhānusmṛti, the same recollection of the Buddha with which this site opens.",
+        "Huiyuan (334–416) founded a society for it on Mount Lu in 402. Tanluan (476–542) taught that in a dark age one should rely on ‘other power’, the power of the Buddha’s vows. Daochuo (562–645) and Shandao (613–681) carried this further, and it was Shandao who put reciting the name aloud at the centre.",
+        "It never stayed within one school. Tiantai and Chan masters took it up as well, and it is found throughout Chinese Buddhism.",
+        "Each of the three sūtras adds something of its own:"
+      ],
+      "contents": [
+        "The longer Sukhāvatīvyūha (Toh 49 · T 360): as the monk Dharmākara, Amitābha makes forty-eight vows. By the eighteenth, he will not become a Buddha unless those who sincerely entrust themselves to him, and think of him ‘even ten times’, can be born in his land",
+        "The shorter Sukhāvatīvyūha (Toh 115 · T 366): whoever keeps his name in mind for one to seven nights will find him standing before them at death. In his land, birdsong and the wind in the trees bring the Buddha, Dharma and Saṅgha to mind",
+        "The Contemplation Sūtra (T 365): Queen Vaidehī, imprisoned by her own son, is taught sixteen contemplations. The first is the setting sun, ‘like a drum suspended above the horizon’"
+      ],
+      "citation": "The Three Pure Land Sutras, trans. Inagaki and Stewart (BDK); The Display of the Pure Land of Sukhāvatī (Toh 115), trans. 84000; Encyclopedia of Buddhism, ‘Pure Land Schools’; Wikipedia, ‘Pure Land Buddhism’",
+      "links": [
+        {
+          "label": "Read the shorter sūtra, Toh 115 →",
+          "url": "https://84000.co/translation/toh115"
+        }
+      ]
+    }
   ]
 }

@@ -14,10 +14,11 @@ npm run build     # production build to dist/
 
 ## Structure
 
-- `index.html` — landing: 3D Buddha under the Bodhi tree, scroll-driven camera + narrative
+- `index.html` — landing: 3D Buddha under the Bodhi tree, scroll-driven camera + narrative, closing with links to every page
 - `marks.html` — 32 major marks / 80 minor signs, camera flies to each on the 3D model
-- `deeds.html`, `teachings.html`, `tripitaka.html`, `kayas.html` — content pages
+- `deeds.html`, `teachings.html`, `tripitaka.html`, `travels.html`, `kayas.html` — content pages
 - `src/js/mode.js` — yana switcher (localStorage + `data-mode` on `<html>`)
+- `src/js/consent.js` — cookie notice; Google Analytics (via Tag Manager) loads only after "Accept"
 - `src/js/viewer.js` — three.js scene, per-mode lighting, camera anchors (`ANCHORS`)
 - `src/styles/main.css` — all three themes as `[data-mode]` custom-property blocks
 - `public/content/{sravaka,mahayana,vajrayana}/*.json` — per-mode content;

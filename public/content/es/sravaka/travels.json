@@ -1,0 +1,254 @@
+{
+  "title": "Adónde viajó la enseñanza",
+  "intro": "Las escuelas tempranas llevaron la disciplina del Buda mucho más allá de la llanura del Ganges. Aquí cada una se nombra por el Vinaya que guardaban sus monjes. Un Vinaya no es un vehículo: el mismo código podían guardarlo monjes que estudiaban el Śrāvakayāna, el Mahāyāna o ambos.",
+  "places": [
+    {
+      "name": "Valabhī, Gujarat",
+      "native": "Valabhī — Saṃmitīya",
+      "map": "valabhi",
+      "description": [
+        "Valabhī era una rica ciudad comercial del oeste de la India, y el gran centro de la escuela Saṃmitīya. Xuanzang contó en el país más de cien monasterios y más de seis mil monjes, la mayoría de esta escuela. Yijing confirma que ninguna otra tenía tanta fuerza en el oeste.",
+        "Los reyes Maitraka gobernaron aquí del siglo V al VIII. Veintiséis de sus cartas en planchas de cobre recogen donaciones a monasterios budistas. Los reyes pagaban el mantenimiento, pero casi todos los monasterios los habían construido otros: damas nobles, funcionarios, mercaderes y monjes eruditos. Varios eran de monjas. Una vez al año, dice Xuanzang, el rey Dhruvapaṭu daba a los monjes hábitos, medicinas y joyas durante siete días, y después lo recompraba todo al doble de su precio.",
+        "La Saṃmitīya sostenía que hay una persona (pudgala) que pasa de vida en vida, aunque no un yo. Otras escuelas la rebatieron extensamente. Compartía la ciudad con el Mahāyāna: dos de sus grandes maestros, Guṇamati y Sthiramati, escribieron aquí sus tratados."
+      ],
+      "citation": "Xuanzang, Registro de las regiones occidentales, fascículo XI; Yijing, Registro, trad. Takakusu, introducción general; Schmiedchen, «Monastic complexes for monks and nuns» (2023); Wikipedia, «Saṃmitīya»",
+      "links": [
+        {
+          "label": "Valabhī en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/valabhi/"
+        },
+        {
+          "label": "Los monasterios de los Maitraka (en inglés) →",
+          "url": "https://hal.science/hal-04137282v1"
+        },
+        {
+          "label": "La Saṃmitīya (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Sa%E1%B9%83mit%C4%ABya"
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra, India",
+      "native": "Mahārāṣṭra — las primeras cuevas",
+      "map": "ajanta",
+      "description": [
+        "Los monjes del Decán excavaron sus monasterios en la roca viva. Las cuevas más antiguas de Ajanta se remontan al siglo II o I a. e. c.: dos salas de culto y viviendas con pequeñas celdas para los monjes. Aún no había en ellas imágenes talladas del Buda. Los monjes rendían homenaje a una estupa, labrada en la misma roca.",
+        "En tiempos de Xuanzang el país tenía más de cien monasterios y más de cinco mil monjes, que estudiaban tanto el Śrāvakayāna como el Mahāyāna. No dice qué Vinaya guardaban. La gente era orgullosa, añade, y su rey, Pulakeśin, fue el único gobernante al que Harṣa no pudo derrotar."
+      ],
+      "contents": [
+        "Ajanta: treinta cuevas en un acantilado sobre la garganta de un río. Las cuevas 9, 10, 12, 13 y 15A son del primer periodo, y sus pinturas cuentan ya las vidas pasadas del Buda.",
+        "Kanheri, cerca de Bombay: cuevas excavadas entre los siglos I y X, próximas a los antiguos puertos comerciales de la costa."
+      ],
+      "citation": "Xuanzang, Registro de las regiones occidentales, fascículo XI; Wikipedia, «Ajanta Caves» y «Kanheri Caves»",
+      "links": [
+        {
+          "label": "Mahārāṣṭra en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/maharashtra/"
+        },
+        {
+          "label": "Las cuevas de Ajanta (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Ajanta_Caves"
+        },
+        {
+          "label": "Las cuevas de Kanheri (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Kanheri_Caves"
+        }
+      ]
+    },
+    {
+      "name": "Bengala",
+      "native": "Samataṭa · Karṇasuvarṇa — Sthavira, Saṃmitīya",
+      "map": "bengal",
+      "description": [
+        "Dos de las antiguas escuelas tenían fuerza en el delta del Ganges. En Samataṭa, la tierra baja junto al mar en torno a la actual Comilla, Xuanzang encontró más de treinta monasterios y más de dos mil monjes, «todos los cuales estudian las enseñanzas de la escuela Sthavira». En Karṇasuvarṇa, cerca de Murshidabad, había otros tantos monjes, y eran Saṃmitīya.",
+        "Cuenta cómo llegó el Dharma a Karṇasuvarṇa. Un maestro del sur de la India entró en la ciudad con un cinturón de cobre en la cintura y una lámpara en la cabeza. El cinturón impedía que su saber le hiciera reventar, decía, y la lámpara era para todos los que vivían en la oscuridad. Nadie se atrevió a debatir con él hasta que trajeron del bosque a un monje silencioso, que respondió a treinta mil palabras con unos pocos cientos. El rey construyó en su honor el Monasterio de la Arcilla Roja (Raktamṛttikā)."
+      ],
+      "contents": [
+        "Tāmraliptī: el puerto hacia Sri Lanka y Sumatra. Faxian pasó aquí dos años copiando sūtras y dibujando imágenes. Yijing desembarcó aquí en 673.",
+        "Tres monasterios cercanos a Karṇasuvarṇa no tomaban leche cuajada, siguiendo una regla de Devadatta, más de mil años después de su ruptura con el Buda."
+      ],
+      "citation": "Xuanzang, Registro de las regiones occidentales, fascículo X; Faxian, Registro de los reinos budistas, capítulo XXXVII; Yijing, Registro, trad. Takakusu, introducción general",
+      "links": [
+        {
+          "label": "Samataṭa en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/samatata/"
+        },
+        {
+          "label": "Karṇasuvarṇa en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/karnasuvarna/"
+        },
+        {
+          "label": "Tāmraliptī en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/tamralipti/"
+        }
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "native": "Siṃhala — Vinaya Theravāda",
+      "map": "sri-lanka",
+      "description": [
+        "Las crónicas de la isla cuentan cómo Mahinda y Saṅghamittā, hijo e hija del emperador Aśoka, trajeron el Dharma en el siglo III a. e. c. Xuanzang oyó la misma historia en la India, aunque allí Mahinda era hermano de Aśoka. El rey Devānampiya Tissa fundó el Mahāvihāra para la nueva comunidad en su capital, Anurādhapura. En el siglo I a. e. c., dicen las crónicas, los textos pali se pusieron por escrito en Aluvihāra para que no se perdieran. Más tarde Buddhaghosa y Dhammapāla escribieron sus comentarios en el Mahāvihāra.",
+        "Faxian pasó dos años en la isla a comienzos del siglo V. Atribuye tres mil monjes al Mahāvihāra y cinco mil a su rival, el Abhayagiri, y le hablaron de unos sesenta mil en todo el reino. Los dos monasterios diferían en lo que estudiaban, no en su Vinaya: Yijing conocía una sola escuela de Vinaya en la isla, la Sthavira.",
+        "En el siglo XII el rey Parākramabāhu I unió las órdenes bajo el Mahāvihāra, y de él desciende el Theravāda actual. Su linaje se extendió por la mayor parte del sudeste asiático. Cuando la ordenación superior se había extinguido en la isla, en el siglo XVIII, fueron monjes de Tailandia quienes la restablecieron."
+      ],
+      "contents": [
+        "Mihintale: la colina donde vivió Mahinda. Faxian sitúa allí a dos mil monjes.",
+        "El árbol Bodhi: nacido de un esqueje que un rey había pedido a la India.",
+        "El Diente: llevado cada año en procesión al Abhayagiri, donde se veneraba durante noventa días."
+      ],
+      "citation": "Faxian, Registro de los reinos budistas, capítulos XXXVIII–XL; Xuanzang, Registro de las regiones occidentales, fascículo XI; Yijing, Registro, trad. Takakusu, introducción general; Wikipedia, «Buddhism in Sri Lanka» y «Anuradhapura Maha Viharaya»",
+      "links": [
+        {
+          "label": "Siṃhala en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/simhala/"
+        },
+        {
+          "label": "El budismo en Sri Lanka (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Buddhism_in_Sri_Lanka"
+        }
+      ]
+    },
+    {
+      "name": "Bamiyán, Afganistán",
+      "native": "Bāmīyāna — Lokottaravāda",
+      "map": "bamiyan",
+      "description": [
+        "En lo alto de las Montañas Nevadas, Xuanzang llegó a un reino con «varias decenas de monasterios con varios miles de monjes». Seguían el Lokottaravāda, una rama del Mahāsāṃghika. Admiró la fe de la gente. Cada cinco años el rey entregaba a los monjes todo lo que tenía, incluido él mismo, y sus funcionarios debían rescatarlo.",
+        "Los dos budas colosales por los que se conoce el valle apuntan al Mahāyāna. El mayor suele identificarse con Vairocana, el buda cósmico del Avataṃsaka. Se alzaban entre monjes que guardaban el Vinaya de una escuela Śrāvaka, y no había en ello contradicción. El propio nombre de la escuela viene de lokottara, «supramundano», y así entendía la naturaleza del Buda.",
+        "Su biblioteca muestra lo mismo. Aquí se ha hallado el emplazamiento de un monasterio Lokottaravāda, con manuscritos en corteza de abedul y hoja de palma, y entre ellos hay sūtras del Mahāyāna."
+      ],
+      "contents": [
+        "El Mahāvastu: la vida del Buda según esta escuela, que parece haber formado parte de su Vinaya. El texto sánscrito se conservó en las bibliotecas de Nepal."
+      ],
+      "citation": "Xuanzang, Registro de las regiones occidentales, fascículo I; Wikipedia, «Lokottaravāda» y «Buddhas of Bamiyan»",
+      "links": [
+        {
+          "label": "Bāmīyāna en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/bamiyana/"
+        },
+        {
+          "label": "El Lokottaravāda (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Lokottarav%C4%81da"
+        },
+        {
+          "label": "Los Budas de Bamiyán (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan"
+        }
+      ]
+    },
+    {
+      "name": "Kucha y los oasis del norte, Xinjiang",
+      "native": "Kuci — Sarvāstivāda",
+      "map": "kucha",
+      "description": [
+        "Dos caminos bordean el desierto de Taklamakán, y Xuanzang vio ambos. A lo largo del septentrional, de Karashahr a Kashgar, encontró el Sarvāstivāda en todos los reinos. Faxian había pasado más de dos siglos antes que él. En uno de estos oasis halló a más de cuatro mil monjes, todos del Śrāvakayāna, con reglas tan estrictas que los viajeros de China no estaban preparados para ellas. Al sur, en Khotan y Karghalik, los monjes estudiaban el Mahāyāna.",
+        "Kucha era conocida por su música. Tenía «más de cien monasterios con unos cinco mil monjes», que estudiaban su Vinaya en la lengua india original. Dos estatuas del Buda de noventa pies de altura se alzaban ante la puerta occidental. Cada otoño todo el país suspendía allí el trabajo para celebrar una temporada sagrada de preceptos y enseñanzas, y los monasterios sacaban sus imágenes en una procesión de carros adornados.",
+        "Kumārajīva (344–413) nació aquí. Se ordenó a los veinte años, estudió el Vinaya Sarvāstivāda y se adentró también en el Madhyamaka. Un general chino se lo llevó tras la conquista de Kucha. Desde alrededor del año 401 dirigió un equipo de traductores en Chang’an, y entre sus trabajos están los sūtras del Loto y del Diamante."
+      ],
+      "contents": [
+        "Karashahr (Agni): más de diez monasterios y más de dos mil monjes.",
+        "Aksu (Bālukā): varias decenas de monasterios y más de mil monjes.",
+        "Kashgar (Kasha): varios cientos de monasterios y más de diez mil monjes. Muchos sabían recitar el Tripiṭaka y la Mahāvibhāṣā, el gran comentario Sarvāstivāda.",
+        "Las cuevas de Kizil: 236 templos excavados en un acantilado al oeste de Kucha, los más antiguos de hacia el año 300. Sus pinturas muestran al Buda enseñando, sus vidas pasadas y su parinirvāṇa."
+      ],
+      "citation": "Xuanzang, Registro de las regiones occidentales, fascículos I y XII; Faxian, Registro de los reinos budistas, capítulo II; Wikipedia, «Kizil Caves» y «Kumārajīva»",
+      "links": [
+        {
+          "label": "Kuci en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/kuci/"
+        },
+        {
+          "label": "Kashgar en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/kasha/"
+        },
+        {
+          "label": "Karashahr en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/agni/"
+        },
+        {
+          "label": "Las cuevas de Kizil (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Kizil_Caves"
+        },
+        {
+          "label": "Kumārajīva (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Kum%C4%81raj%C4%ABva"
+        }
+      ]
+    },
+    {
+      "name": "Sumatra, Java y el Mar del Sur",
+      "native": "Śrīvijaya — Mūlasarvāstivāda",
+      "map": "southern-sea",
+      "description": [
+        "En más de diez países insulares, escribe Yijing, «el Mūlasarvāstivādanikāya se ha adoptado casi universalmente». Es el mismo Vinaya que el Tíbet conserva hoy.",
+        "Conocía bien estas islas. En 671 desembarcó en Śrīvijaya, en Sumatra, y pasó seis meses aprendiendo gramática sánscrita antes de seguir viaje a la India. Tras sus años en Nālandā volvió para traducir, y no regresó definitivamente a casa hasta 695. La capital fortificada tenía más de mil monjes. «Las reglas y ceremonias no difieren en nada» de las de la India, dice, y a un monje chino con destino a la India «más le vale quedarse aquí primero uno o dos años y practicar las reglas correctas».",
+        "Desde aquí, en 692, envió a su país su Registro, la descripción más completa que tenemos de la vida diaria en los monasterios indios de su época. De vuelta en China tradujo el propio Vinaya Mūlasarvāstivāda."
+      ],
+      "citation": "Yijing, Registro, trad. Takakusu, introducción general y pp. 10–11",
+      "links": [
+        {
+          "label": "Śrībhoga en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/sribhoga/"
+        },
+        {
+          "label": "La cesta del Vinaya →",
+          "url": "tripitaka.html"
+        }
+      ]
+    },
+    {
+      "name": "Champa, Vietnam",
+      "native": "Campā — Āryasaṃmitīya",
+      "map": "champa",
+      "description": [
+        "Champa era un grupo de reinos cham en la costa de lo que hoy es el centro y el sur de Vietnam. Yijing cuenta que los budistas de aquí «pertenecen en general al Āryasammiti-nikāya», con unos pocos seguidores del Sarvāstivāda. De los pueblos de estas costas dice que «veneran profundamente las Tres Joyas».",
+        "En la India del siglo VII la Saṃmitīya era la mayor de las escuelas antiguas. Tenía más fuerza en el oeste, en Sindh y Gujarat, y su gran centro de estudio era Valabhī. Ninguno de sus linajes de ordenación sigue vivo.",
+        "Dos siglos después de Yijing, los reyes de Champa se volvieron hacia el Mahāyāna. En 875 Indravarman II honró a Lokeśvara en su capital, Indrapura (Đồng Dương), y construyó allí un gran monasterio."
+      ],
+      "citation": "Yijing, Registro, trad. Takakusu, p. 12; Wikipedia, «Champa» y «Saṃmitīya»",
+      "links": [
+        {
+          "label": "Champa en el mapa (en inglés) →",
+          "url": "https://journey.middlewaymusings.com/places/champa/"
+        },
+        {
+          "label": "Champa (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Champa"
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "native": "Zhongguo 中國 — Dharmaguptaka",
+      "map": "china",
+      "description": [
+        "La escuela Dharmaguptaka floreció en Gandhāra y sus alrededores. Los manuscritos budistas más antiguos hallados hasta ahora, de hacia el siglo I, parecen haber pertenecido a sus monasterios. A comienzos del siglo V Buddhayaśas de Cachemira recitó de memoria su Vinaya, y Zhu Fonian lo vertió al chino como el Vinaya en cuatro partes (T 1428).",
+        "Fue el Vinaya lo que llevó a los peregrinos hacia el oeste. Faxian partió en 399 en busca de copias completas, y volvió con las de los Mahāsāṃghika y los Mahīśāsaka. En tiempos de Yijing los monásticos chinos practicaban «en su mayoría según la escuela Dharmagupta», aunque el Mahāsāṃghika se mantenía aún en algunos lugares. En 709 el emperador Zhongzong decretó que solo se siguiera la ordenación Dharmaguptaka.",
+        "Sigue siendo el Vinaya de China, Corea y Vietnam, tanto para las monjas como para los monjes. En doctrina estos monásticos siguen el Mahāyāna, lo que muestra cuánto pueden diferir Vinaya y vehículo."
+      ],
+      "contents": [
+        "Japón: Jianzhen (688–763), conocido allí como Ganjin, llegó en su sexto intento, ya ciego. La primera plataforma de ordenación de Japón se construyó en el Tōdai-ji de Nara en 755, y en 759 fundó el Tōshōdai-ji."
+      ],
+      "citation": "Yijing, Registro, trad. Takakusu, p. 13; Faxian, capítulos I, XXXVI y XL; Berzin, Study Buddhism; Wikipedia, «Dharmaguptaka» y «Jianzhen»",
+      "links": [
+        {
+          "label": "La Dharmaguptaka (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Dharmaguptaka"
+        },
+        {
+          "label": "El decreto de 709 (en inglés) →",
+          "url": "https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-tibet/history-of-the-mulasarvastivada-ordination-in-tibet"
+        },
+        {
+          "label": "Jianzhen (en inglés) →",
+          "url": "https://en.wikipedia.org/wiki/Jianzhen"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "heading": "Seguir a los peregrinos",
+    "body": "Buena parte de lo que cuenta esta página procede de tres monjes chinos que fueron a verlo por sí mismos: Faxian (de viaje entre 399 y 414), Xuanzang (siglo VII) y Yijing (635–713). Sus rutas, los lugares que describen y las personas que conocieron están cartografiados al completo en <a href=\"https://journey.middlewaymusings.com\" target=\"_blank\" rel=\"noopener\">Journey to the West</a> (en inglés)."
+  }
+}

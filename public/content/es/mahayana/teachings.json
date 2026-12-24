@@ -1,6 +1,6 @@
 {
-  "title": "Lo que enseñó el Buda",
-  "intro": "El Mahāyāna ordena la carrera de enseñanza del Buda como tres giros de la rueda del Dharma: el marco del Saṃdhinirmocana Sūtra, empleado en toda la tradición y en las traducciones de 84000.",
+  "title": "Lo que el Buda enseñó",
+  "intro": "El Mahāyāna ordena la trayectoria de enseñanza del Buda como tres giros de la rueda del Dharma: el marco del Saṃdhinirmocana Sūtra, empleado en toda la tradición y en las traducciones de 84000. Tras los giros vienen el camino mismo, sus votos y algunas de las formas en que China ha ordenado y practicado la enseñanza.",
   "source": "Saṃdhinirmocana Sūtra (marco)",
   "system": {
     "name": "Los tres giros de la rueda del Dharma",
@@ -11,22 +11,200 @@
     {
       "heading": "Primer giro: las cuatro verdades",
       "native": "en Vārāṇasī",
-      "body": "En el Parque de los Ciervos de Vārāṇasī, el Buda giró la rueda de las cuatro nobles verdades para quienes se convertirían en oyentes: el sufrimiento, su origen, su cesación y el camino. El Saṃdhinirmocana lo cuenta como el primer giro: verdadero y maravilloso, pero dado como un comienzo, una enseñanza que los giros posteriores profundizarían en lugar de descartar."
+      "art": "deer-wheel",
+      "body": [
+        "«En el parque de los ciervos de Ṛṣivadana, en Vārāṇasī, el Bienaventurado puso en movimiento por primera vez la maravillosa rueda del Dharma, enseñando las cuatro nobles verdades a quienes estaban comprometidos con el vehículo de los oyentes». Así describe el Saṃdhinirmocana Sūtra el primer giro. Ningún dios ni ser humano, añade, había girado antes una rueda semejante.",
+        "El mismo pasaje llama a este giro «superable y adaptado a las circunstancias». Su sentido es provisional, y por eso llegó a ser motivo de disputa. Los giros posteriores profundizan en él en lugar de descartarlo, y las cuatro verdades siguen siendo la base del camino.",
+        "Los oyentes del parque de los ciervos eran cinco ascetas. El Buda les enseñó un camino medio entre la indulgencia y la mortificación, y después las cuatro verdades, y cada una conlleva una tarea:"
+      ],
+      "contents": [
+        "El sufrimiento, que ha de comprenderse por completo",
+        "Su origen, el anhelo, que ha de abandonarse",
+        "Su cesación, que ha de realizarse",
+        "El camino que lleva a ella, que ha de desarrollarse"
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), 7.30, según la trad. inglesa de 84000; SN 56.11",
+      "links": [
+        {
+          "label": "Desentrañar la intención, Toh 106 (en inglés) →",
+          "url": "https://84000.co/translation/toh106"
+        },
+        {
+          "label": "El primer discurso, SN 56.11 (en inglés) →",
+          "url": "https://suttacentral.net/sn56.11/en/sujato"
+        }
+      ]
     },
     {
       "heading": "Segundo giro: la perfección de la sabiduría",
       "native": "prajñāpāramitā — en el Pico de los Buitres",
-      "body": "En el Pico de los Buitres el Buda giró la rueda por segunda vez, enseñando a los bodhisattvas la perfección de la sabiduría: que todos los fenómenos están vacíos de naturaleza propia, no surgidos y sin cesar, más allá de todo aferramiento. El peso recae aquí en la vacuidad (śūnyatā): no una nada en blanco, sino la ausencia de la existencia fija e independiente que la mente proyecta sobre las cosas."
+      "art": "book",
+      "body": [
+        "La segunda rueda, «aún más maravillosa», se giró para quienes estaban comprometidos con el Gran Vehículo. El Saṃdhinirmocana da su mensaje en una línea: «Todos los fenómenos carecen de esencia, no nacen ni cesan, están primordialmente en estado de paz y naturalmente en estado de nirvāṇa». La tradición lo encuentra en los sūtras de la Perfección de la Sabiduría, enseñados en el Pico de los Buitres, cerca de Rājagṛha.",
+        "El Sūtra del Corazón lo expresa con la mayor brevedad. Śāriputra pregunta a Avalokiteśvara cómo entrenarse en la perfección de la sabiduría, y recibe esta respuesta: «La forma es vacía. La vacuidad es forma. La vacuidad no es distinta de la forma, y la forma tampoco es distinta de la vacuidad». Lo mismo vale para la sensación, la percepción, la formación y la conciencia. La vacuidad (śūnyatā) no es una nada vacía. Es la ausencia de la existencia fija e independiente que la mente proyecta sobre las cosas.",
+        "Nāgārjuna dio a esta enseñanza su forma filosófica, y la escuela que surgió de sus versos es Madhyamaka, el Camino Medio. El Saṃdhinirmocana considera provisional también el segundo giro, pero no todos están de acuerdo. Para Tsongkhapa y la escuela Gelug, los sūtras que enseñan la vacuidad son los definitivos."
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), 7.30, y El Sūtra del Corazón (Toh 21), según las trad. inglesas de 84000; Stanford Encyclopedia of Philosophy, «Madhyamaka»",
+      "links": [
+        {
+          "label": "El Sūtra del Corazón, Toh 21 (en inglés) →",
+          "url": "https://84000.co/translation/toh21"
+        },
+        {
+          "label": "Madhyamaka (en inglés) →",
+          "url": "https://plato.stanford.edu/entries/madhyamaka/"
+        }
+      ]
     },
     {
       "heading": "Tercer giro: distinciones finas",
       "native": "la naturaleza búdica y la naturaleza de la mente",
-      "body": "El tercer giro traza distinciones finas allí donde el segundo podía oírse como negación. Enseña las tres naturalezas de los fenómenos y la naturaleza luminosa de la mente, la naturaleza búdica (tathāgatagarbha) presente en todo ser. El Saṃdhinirmocana lo llama el giro 'dotado de buena diferenciación', de sentido definitivo: la vacuidad y el potencial radiante de la mente sostenidos juntos sin contradicción."
+      "art": "lotus-jewel",
+      "body": [
+        "La tercera rueda se giró para quienes estaban comprometidos con «todos los vehículos». El Saṃdhinirmocana la llama la rueda «de excelente discernimiento», «insuperable y no limitada a las circunstancias», y definitiva en su sentido. Repite que todos los fenómenos carecen de esencia, y precisa después en qué sentido, para que la vacuidad no se malinterprete como negación.",
+        "Los autores tibetanos sitúan aquí también los sūtras sobre la naturaleza búdica (tathāgatagarbha): el potencial de despertar, presente en todo ser. Dölpopa (1292–1361) y Jamgön Kongtrül (1813–1899) enumeran diez cada uno. El pasaje del Saṃdhinirmocana no menciona la naturaleza búdica. Todavía se debate qué giro tiene la última palabra: la escuela Jonang dice que el tercero, la Gelug que el segundo, y los autores Nyingma tienden a decir que ambos.",
+        "La herramienta propia del sūtra son las tres naturalezas, que explica con un cristal transparente. Junto a algo azul el cristal parece un zafiro, junto a algo rojo un rubí, y la gente se engaña."
+      ],
+      "contents": [
+        "Imaginaria (parikalpita): lo que proyectan los nombres y los hábitos, como el zafiro que no está ahí",
+        "Dependiente de otro (paratantra): lo que surge de causas y condiciones, como el cristal mismo",
+        "Real, o perfecta (pariniṣpanna): la ausencia permanente de la primera en la segunda"
+      ],
+      "citation": "Saṃdhinirmocana Sūtra (Toh 106), caps. 6–7, según la trad. inglesa de 84000; introducción a The Teaching on the Great Compassion of the Tathāgata (Toh 147), 84000; Wikipedia, «Three Turnings of the Wheel of Dharma»",
+      "links": [
+        {
+          "label": "Desentrañar la intención, Toh 106 (en inglés) →",
+          "url": "https://84000.co/translation/toh106"
+        },
+        {
+          "label": "La gran compasión del Tathāgata, Toh 147 (en inglés) →",
+          "url": "https://84000.co/translation/toh147"
+        }
+      ]
     },
     {
       "heading": "El camino del bodhisattva",
       "native": "bodhicitta y las seis pāramitās",
-      "body": "Los giros están al servicio del camino del bodhisattva. Comienza con la bodhicitta, la mente del despertar que hace el voto de convertirse en un Buda por el bien de todos los seres, y se recorre mediante las seis perfecciones: generosidad, ética, paciencia, esfuerzo, meditación y sabiduría. Su meta no es solo la propia liberación, sino el despertar de todos, mientras dure el espacio."
+      "art": "boat",
+      "body": [
+        "Los giros están al servicio del camino del bodhisattva. Comienza con la bodhicitta, la mente del despertar que hace el voto de convertirse en un buda por el bien de todos los seres. Śāntideva, el maestro del siglo VIII cuyo poema sobre ella es célebre, pide ser «un barco, un dique y un puente para quienes buscan la otra Orilla».",
+        "El camino se mide en diez tierras (bhūmi), descritas en el capítulo de las Diez Bhūmis del Avataṃsaka Sūtra. Asciende desde la Alegría Perfecta hasta la Nube del Dharma. Los nombres intermedios cuentan su propia historia: Inmaculada, Brillante, Resplandor, Difícil de Conquistar, Manifestada, Que Va Lejos, Inquebrantable, Comprensión Perfecta.",
+        "La meta es el despertar de todos, no solo la propia liberación. «Mientras perdure el espacio y mientras perdure el mundo, perdure yo también, destruyendo los sufrimientos del mundo». Día a día, el camino se recorre mediante seis perfecciones:"
+      ],
+      "contents": [
+        "Generosidad (dāna): dar cosas, protección y la enseñanza",
+        "Ética (śīla): guardarse de hacer daño",
+        "Paciencia (kṣānti): afrontar la ofensa y la dificultad sin ira",
+        "Esfuerzo (vīrya): perseverancia en lo bueno",
+        "Meditación (dhyāna): estabilizar la mente",
+        "Sabiduría (prajñā): ver que todas las cosas son vacías"
+      ],
+      "citation": "Śāntideva, Bodhicaryāvatāra III.17, según la trad. inglesa de L. D. Barnett (1909), y X.55, según la cita de la Stanford Encyclopedia of Philosophy; Las Diez Bhūmis (Toh 44-31), según la trad. inglesa de 84000",
+      "links": [
+        {
+          "label": "Śāntideva (en inglés) →",
+          "url": "https://plato.stanford.edu/entries/shantideva/"
+        },
+        {
+          "label": "Las Diez Bhūmis, Toh 44-31 (en inglés) →",
+          "url": "https://84000.co/translation/toh44-31"
+        }
+      ]
+    },
+    {
+      "heading": "Los votos del bodhisattva",
+      "native": "bodhisattva-saṃvara · 菩薩戒",
+      "art": "net",
+      "body": [
+        "La bodhicitta se sella con votos, abiertos por igual a laicos y monásticos. Se toman para todas las vidas hasta el despertar, no solo para esta.",
+        "Los tibetanos suelen contar dieciocho caídas raíz y cuarenta y seis faltas menores. La lista raíz procede del Ākāśagarbha Sūtra (Toh 260), tal como lo cita Śāntideva. Atiśa recibió esta versión de su maestro Dharmakīrti de Suvarṇadvīpa, en Sumatra, y la transmitió al Tíbet. La primera caída es alabarse a uno mismo y menospreciar a los demás. La última es abandonar la bodhicitta.",
+        "En China la fuente habitual es el Sūtra de la Red de Brahmā (T 1484), con diez preceptos mayores y cuarenta y ocho menores. Su nombre viene de la red de joyas del palacio de Brahmā. Los mundos son tantos como las aberturas de esa red, dice el sūtra, cada uno diferente, y las formas de enseñar de los budas son igual de variadas. Varios estudiosos piensan que el texto se compuso en Asia oriental en el siglo V.",
+        "Allí los votos se unen además a la ordenación monástica. En la «triple plataforma» (三壇大戒) el candidato toma los preceptos de novicio, después la ordenación plena (upasampadā) según el Vinaya Dharmaguptaka y, por último, los preceptos del bodhisattva: tres ritos distintos, recibidos como una sola secuencia. El código monástico no cambia, pero la intención del bodhisattva recorre los tres."
+      ],
+      "citation": "Orsborn, «Śrāvaka Ordination in a Mahāyāna Embrace», Pacific World, 4.ª ser., 2 (2021); Study Buddhism, según Tsongkhapa; Wikipedia, «Brahmajāla Sūtra (Mahāyāna)»",
+      "links": [
+        {
+          "label": "La ordenación de la triple plataforma (en inglés) →",
+          "url": "https://www.shin-ibs.edu/documents/pwj4/2/4-2-12-Orsborn.pdf"
+        },
+        {
+          "label": "Los votos raíz en el Tíbet (en inglés) →",
+          "url": "https://studybuddhism.com/en/advanced-studies/lam-rim/bodhichitta/root-bodhisattva-vows"
+        },
+        {
+          "label": "El Ākāśagarbha Sūtra, Toh 260 (en inglés) →",
+          "url": "https://84000.co/translation/toh260"
+        }
+      ]
+    },
+    {
+      "heading": "Cómo ordenó China las enseñanzas",
+      "native": "panjiao 判教",
+      "art": "pagoda",
+      "body": [
+        "Los tres giros son una manera de disponer todo lo que enseñó el Buda. Los maestros chinos, que recibieron a la vez sūtras de toda clase, elaboraron otras. El propósito era el mismo: hallar un lugar para cada enseñanza, de modo que no hubiera que desechar ninguna.",
+        "Fazang (643–712), de la escuela Huayan, siguió a su maestro Zhiyan al contar cinco niveles. Primero viene el Abhidharma, y después las enseñanzas elemental, avanzada, súbita y redonda, con el Avataṃsaka en la cima. Una imagen frecuente en Huayan procede del mismo sūtra: la red de Indra, en la que cada joya refleja todas las demás.",
+        "Zhiyi (538–597), el gran maestro de Tiantai, leyó todas las enseñanzas como una sola verdad ajustada a distintos oyentes, con el Sūtra del Loto como su expresión más plena. El Buda enseña, dice ese sūtra, «solo mediante el único vehículo del buda. No hay otro, ni un segundo ni un tercero». Zhiyi comparó el curso de la enseñanza con el sol que cruza el cielo y con la leche que se refina por etapas hasta el ghee. Maestros posteriores, sobre todo Zhanran, lo desarrollaron en el sistema completo de los «Cinco periodos y ocho enseñanzas»."
+      ],
+      "contents": [
+        "El Avataṃsaka: primera luz en las cumbres; leche fresca",
+        "Los discursos fundamentales, con las cuatro verdades: sol en los valles; nata",
+        "Los sūtras Vaipulya: sol en las llanuras; cuajada",
+        "La Perfección de la Sabiduría: sol brillante del mediodía; mantequilla",
+        "Los sūtras del Loto y del Nirvāṇa: sol en el cenit, sin sombra; ghee"
+      ],
+      "citation": "Stanford Encyclopedia of Philosophy, «Huayan Buddhism»; Encyclopedia of Buddhism, «Tiantai School»; Wikipedia, «Zhiyi»; The Lotus Sutra, trad. inglesa de Kubo y Yuyama (BDK)",
+      "links": [
+        {
+          "label": "El budismo Huayan (en inglés) →",
+          "url": "https://plato.stanford.edu/entries/buddhism-huayan/"
+        },
+        {
+          "label": "El budismo Tiantai (en inglés) →",
+          "url": "https://plato.stanford.edu/entries/buddhism-tiantai/"
+        }
+      ]
+    },
+    {
+      "heading": "Chan: ver la propia naturaleza",
+      "native": "禪 · dhyāna — Sŏn, Zen, Thiền",
+      "art": "flower",
+      "body": [
+        "Chan es la forma china de la palabra dhyāna, meditación. Cuatro frases de la dinastía Song lo describen: «una transmisión especial fuera de las escrituras; no establecida sobre palabras y letras; que señala directamente a la mente-corazón humana; ver la naturaleza y convertirse en un buda».",
+        "La tradición inicia su linaje en el Pico de los Buitres, donde el Buda alzó una sola flor y Mahākāśyapa sonrió. Continúa con Bodhidharma, el monje indio que según se cuenta llegó a China por mar, su discípulo Huike (487–593) y el sexto patriarca, Huineng (638–713). Los historiadores consideran que buena parte de este linaje es una construcción posterior. Lo que transmite es que el despertar pasa cara a cara, de maestro a discípulo.",
+        "Los textos tempranos atribuyen a Bodhidharma dos vías de entrada. Una es el principio: comprender que todos los seres tienen la misma naturaleza verdadera. La otra es la práctica: reparar los males cometidos, adaptarse a las condiciones, no buscar nada y actuar desde esa misma comprensión. En el Sūtra del Estrado (T 2008), Huineng se niega a separar los dos lados del camino: «la meditación es la encarnación (ti) de la sabiduría, y la sabiduría es el funcionamiento (yong) de la meditación».",
+        "Después de que la persecución de 841–846 arruinara las grandes escuelas de las ciudades, las comunidades Chan del campo florecieron, y tomaron forma «cinco casas»: Linji, Caodong, Fayan, Yunmen y Guiyang. Los diálogos recogidos de sus maestros se convirtieron en los «casos públicos» (gong’an, kōan en japonés) usados en el entrenamiento. El clero Chan guarda el mismo Vinaya y los mismos preceptos que los demás monásticos chinos, y añade las Reglas de Pureza atribuidas a Baizhang (749–814)."
+      ],
+      "citation": "Stanford Encyclopedia of Philosophy, «Chan Buddhism»; El Sūtra del Estrado, T 2008",
+      "links": [
+        {
+          "label": "El budismo Chan (en inglés) →",
+          "url": "https://plato.stanford.edu/entries/buddhism-chan/"
+        }
+      ]
+    },
+    {
+      "heading": "Tierra Pura: tener presente al Buda",
+      "native": "淨土 · nianfo 念佛 · buddhānusmṛti",
+      "art": "sunset",
+      "body": [
+        "Tres sūtras vuelven la mente hacia el Buda Amitābha y su campo, Sukhāvatī. La práctica es nianfo, tener presente al Buda y recitar su nombre. La palabra traduce buddhānusmṛti, el mismo recuerdo del Buda con el que se abre este sitio.",
+        "Huiyuan (334–416) fundó para ella una sociedad en el monte Lu en 402. Tanluan (476–542) enseñó que en una época oscura conviene apoyarse en el «otro poder», el poder de los votos del Buda. Daochuo (562–645) y Shandao (613–681) llevaron esto más lejos, y fue Shandao quien puso en el centro la recitación del nombre en voz alta.",
+        "Nunca quedó dentro de una sola escuela. También la adoptaron maestros de Tiantai y de Chan, y se encuentra en todo el budismo chino.",
+        "Cada uno de los tres sūtras añade algo propio:"
+      ],
+      "contents": [
+        "El Sukhāvatīvyūha largo (Toh 49 · T 360): como el monje Dharmākara, Amitābha hace cuarenta y ocho votos. Según el decimoctavo, no llegará a ser un buda a menos que quienes se confían a él con sinceridad, y piensan en él «aunque sea diez veces», puedan nacer en su tierra",
+        "El Sukhāvatīvyūha breve (Toh 115 · T 366): quien tenga presente su nombre de una a siete noches lo hallará de pie ante sí al morir. En su tierra, el canto de las aves y el viento en los árboles traen a la mente al Buda, el Dharma y el Saṅgha",
+        "El Sūtra de la Contemplación (T 365): la reina Vaidehī, encarcelada por su propio hijo, recibe dieciséis contemplaciones. La primera es el sol poniente, «como un tambor suspendido sobre el horizonte»"
+      ],
+      "citation": "The Three Pure Land Sutras, trad. inglesa de Inagaki y Stewart (BDK); The Display of the Pure Land of Sukhāvatī (Toh 115), trad. inglesa de 84000; Encyclopedia of Buddhism, «Pure Land Schools»; Wikipedia, «Pure Land Buddhism»",
+      "links": [
+        {
+          "label": "Leer el sūtra breve, Toh 115 (en inglés) →",
+          "url": "https://84000.co/translation/toh115"
+        }
+      ]
     }
   ]
 }

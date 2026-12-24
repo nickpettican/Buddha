@@ -111,6 +111,9 @@ mahayana/landing.sections.2.heading	Twelve deeds, one intention
 mahayana/landing.sections.2.body	Everything that follows is display. Birth, the mastery of the arts, the life in the palace, the great departure, the years of striving, the awakening and the first teaching unfold as twelve deeds — a single, deliberate demonstration. A being who had long since perfected the path enacts each stage so that others can see the way and walk it. The striving is real, and it is also shown, for the sake of those watching.
 mahayana/landing.sections.2.citation	Lalitavistara Sūtra
 mahayana/landing.sections.2.camera	torso
+mahayana/landing.sections.2.door.href	deeds.html
+mahayana/landing.sections.2.door.art	leaf
+mahayana/landing.sections.2.door.label	Follow all twelve deeds
 mahayana/landing.sections.3.eyebrow	The Golden Light
 mahayana/landing.sections.3.heading	The lifespan of the Tathāgata cannot be measured
 mahayana/landing.sections.3.body	In the Golden Light Sūtra the bodhisattva Ruciraketu wonders how a Buddha of limitless qualities could live a mere eighty years. The Buddhas of the four directions appear and answer: no god, no māra, no one in the world can calculate the end of the Tathāgata's lifespan. He only appears to pass away; in truth he continues to teach. The short human life was a skilful display for a degenerate age.
@@ -121,11 +124,17 @@ mahayana/landing.sections.4.heading	Vairocana, pervading all worlds
 mahayana/landing.sections.4.body	In the Flower Ornament Sūtra the Buddha is Vairocana, whose body fills the cosmos. His body pervades all lands in the ten directions; in every single atom he sets up a seat of awakening, and within each atom whole oceans of worlds are held. This is the Buddha seen without limit — not one figure in history but the ground of all worlds, present entire in the smallest mote of dust.
 mahayana/landing.sections.4.citation	Avataṃsaka Sūtra
 mahayana/landing.sections.4.camera	crown
+mahayana/landing.sections.4.door.href	travels.html#afghanistan
+mahayana/landing.sections.4.door.art	route
+mahayana/landing.sections.4.door.label	To Bamiyan, where Vairocana stood in the cliff
 mahayana/landing.sections.5.eyebrow	The Vow
 mahayana/landing.sections.5.heading	For as long as space endures
 mahayana/landing.sections.5.body	The sūtra culminates in the vow of Samantabhadra, the bodhisattva of all-good practice. His aspiration to honour the Buddhas and free every being is boundless and inexhaustible as space itself. As long as worlds and beings remain — and they never come to an end — his practice does not cease. This is the Mahāyāna intention at its fullest reach: awakening undertaken for everyone, without limit in space or time.
 mahayana/landing.sections.5.citation	Avataṃsaka Sūtra
 mahayana/landing.sections.5.camera	full
+mahayana/landing.sections.5.door.href	teachings.html#boat
+mahayana/landing.sections.5.door.art	boat
+mahayana/landing.sections.5.door.label	The bodhisattva’s path
 mahayana/landing.sections.6.eyebrow	His Compassion
 mahayana/landing.sections.6.heading	Where his compassion began
 mahayana/landing.sections.6.body	In a past life, tortured in a hell realm and harnessed beside a companion, the future Buddha had a single thought: let me bear it alone, and let my companion go free. 'That is what made the Buddha the Buddha.' Where other Buddhas aspired to beautiful realms peopled by beings of good character, Śākyamuni chose a hard world 'full of thorns and stones', to be 'the guide, the protector, at the service of sentient beings like us' — 'This world as you perceive it is where I became enlightened.' And his compassion 'is not conditioned and not conditional': to Ānanda he said that in the worst of times, when the teaching is nearly extinct, those who take refuge 'are like my child.'
@@ -136,6 +145,24 @@ mahayana/landing.sections.7.heading	Watch the Buddha watching you
 mahayana/landing.sections.7.body	The Buddha 'appeared as a human being on this earth' — he spoke and taught in human languages, and recollecting him remains a practice open to anyone: merely 'hearing the word Buddha, recollecting the name Buddha… far surpasses anything mundane that one can ever do.' The instruction is given with the very image before you — Śākyamuni 'seated under the Bodhi tree, on a seat of kuśa grass, his right hand touching the ground, his left hand in the meditation mudrā, his eyes fixed upon you, a faint smile on his lips.' Then simply 'watch the Buddha watching you.'
 mahayana/landing.sections.7.citation	Do Tulku Rinpoche, oral teaching on recollecting the Buddha
 mahayana/landing.sections.7.camera	eyes
+mahayana/landing.explore.0.page	marks
+mahayana/landing.explore.0.art	footprint
+mahayana/landing.explore.0.line	Thirty-two marks of a great being, and eighty minor ones
+mahayana/landing.explore.1.page	deeds
+mahayana/landing.explore.1.art	leaf
+mahayana/landing.explore.1.line	Twelve deeds, one intention
+mahayana/landing.explore.2.page	teachings
+mahayana/landing.explore.2.art	deer-wheel
+mahayana/landing.explore.2.line	Three turnings of the wheel, the path and its vows
+mahayana/landing.explore.3.page	tripitaka
+mahayana/landing.explore.3.art	basket-sutra
+mahayana/landing.explore.3.line	Three baskets, in the Tibetan and Chinese canons
+mahayana/landing.explore.4.page	travels
+mahayana/landing.explore.4.art	route
+mahayana/landing.explore.4.line	Fifteen places, from Afghanistan to Japan
+mahayana/landing.explore.5.page	kayas
+mahayana/landing.explore.5.art	moon-water
+mahayana/landing.explore.5.line	The three bodies of a Buddha
 mahayana/marks.intro	The thirty-two marks and eighty minor signs adorn the form body (rūpakāya) of every Buddha — each one arisen from oceans of merit gathered over countless aeons, as recounted in the Lalitavistara.
 mahayana/marks.source	Lalitavistara Sūtra (Toh 95)
 mahayana/marks.major.1.description	His feet are even and well-placed, resting flat and evenly upon the ground.
@@ -251,59 +278,399 @@ mahayana/marks.minor.78.description	His hair is well arranged.
 mahayana/marks.minor.79.description	His hair is curly.
 mahayana/marks.minor.80.description	His hair curls into auspicious emblems — the endless knot, the śrīvatsa, the svastika and the nandyāvarta.
 mahayana/teachings.title	What the Buddha Taught
-mahayana/teachings.intro	The Mahāyāna orders the Buddha's teaching career as three turnings of the wheel of Dharma — the framework of the Saṃdhinirmocana Sūtra, used throughout the tradition and by 84000's translations.
+mahayana/teachings.intro	The Mahāyāna orders the Buddha's teaching career as three turnings of the wheel of Dharma — the framework of the Saṃdhinirmocana Sūtra, used throughout the tradition and by 84000's translations. After the turnings come the path itself, its vows, and some of the ways China has ordered and practised the teaching.
 mahayana/teachings.source	Saṃdhinirmocana Sūtra (framework)
 mahayana/teachings.system.name	The Three Turnings of the Wheel of Dharma
 mahayana/teachings.system.url	https://84000.co
 mahayana/teachings.system.note	the Saṃdhinirmocana Sūtra's account of the Buddha's three teaching cycles
 mahayana/teachings.sections.0.heading	First Turning: the Four Truths
 mahayana/teachings.sections.0.native	at Vārāṇasī
-mahayana/teachings.sections.0.body	At the Deer Park in Vārāṇasī the Buddha turned the wheel of the four noble truths for those who would become hearers — suffering, its origin, its cessation and the path. The Saṃdhinirmocana counts this the first turning: true and marvellous, yet given as a beginning, a teaching that the later turnings would deepen rather than discard.
+mahayana/teachings.sections.0.art	deer-wheel
+mahayana/teachings.sections.0.body.0	‘In the deer park of Ṛṣivadana in Vārāṇasī, the Blessed One first set in motion the wonderful wheel of Dharma by teaching the four noble truths to those who were engaged in the hearers’ vehicle.’ That is how the Saṃdhinirmocana Sūtra describes the first turning. No god or human, it adds, had ever turned such a wheel before.
+mahayana/teachings.sections.0.body.1	The same passage calls this turning ‘surpassable and adapted to the circumstances’. Its meaning is provisional, and so it became a topic of dispute. The later turnings deepen it rather than discard it, and the four truths remain the ground of the path.
+mahayana/teachings.sections.0.body.2	The hearers in the deer park were five ascetics. The Buddha taught them a middle way between indulgence and self-mortification, and then the four truths, each with something to be done about it:
+mahayana/teachings.sections.0.contents.0	Suffering, to be completely understood
+mahayana/teachings.sections.0.contents.1	Its origin, craving, to be given up
+mahayana/teachings.sections.0.contents.2	Its cessation, to be realised
+mahayana/teachings.sections.0.contents.3	The path that leads there, to be developed
+mahayana/teachings.sections.0.citation	Saṃdhinirmocana Sūtra (Toh 106), 7.30, trans. 84000; SN 56.11
+mahayana/teachings.sections.0.links.0.label	Unraveling the Intent, Toh 106 →
+mahayana/teachings.sections.0.links.0.url	https://84000.co/translation/toh106
+mahayana/teachings.sections.0.links.1.label	The first discourse, SN 56.11 →
+mahayana/teachings.sections.0.links.1.url	https://suttacentral.net/sn56.11/en/sujato
 mahayana/teachings.sections.1.heading	Second Turning: the Perfection of Wisdom
 mahayana/teachings.sections.1.native	prajñāpāramitā — at Vulture Peak
-mahayana/teachings.sections.1.body	On Vulture Peak the Buddha turned the wheel a second time, teaching the perfection of wisdom to bodhisattvas: that all phenomena are empty of any nature of their own, unarisen and unceasing, beyond grasping. The weight here falls on emptiness (śūnyatā) — not a blank nothingness, but the absence of the fixed, independent existence the mind projects onto things.
+mahayana/teachings.sections.1.art	book
+mahayana/teachings.sections.1.body.0	The second wheel, ‘even more wonderful’, was turned for those engaged in the Great Vehicle. The Saṃdhinirmocana gives its message in one line: ‘All phenomena are without an essence, unborn, unceasing, primordially in the state of peace, and naturally in the state of nirvāṇa.’ Tradition finds it in the Perfection of Wisdom sūtras, taught on Vulture Peak near Rājagṛha.
+mahayana/teachings.sections.1.body.1	The Heart Sūtra puts it most briefly. Śāriputra asks Avalokiteśvara how to train in the perfection of wisdom, and is told: ‘Form is empty. Emptiness is form. Emptiness is not other than form, and form is also not other than emptiness.’ The same holds for feeling, perception, formation and consciousness. Emptiness (śūnyatā) is not a blank nothingness. It is the absence of the fixed, independent existence that the mind projects onto things.
+mahayana/teachings.sections.1.body.2	Nāgārjuna gave this teaching its philosophical form, and the school that grew from his verses is Madhyamaka, the Middle Way. The Saṃdhinirmocana counts the second turning as provisional too, but not everyone agrees. For Tsongkhapa and the Gelug school, the sūtras that teach emptiness are the definitive ones.
+mahayana/teachings.sections.1.citation	Saṃdhinirmocana Sūtra (Toh 106), 7.30, and The Heart Sūtra (Toh 21), trans. 84000; Stanford Encyclopedia of Philosophy, ‘Madhyamaka’
+mahayana/teachings.sections.1.links.0.label	The Heart Sūtra, Toh 21 →
+mahayana/teachings.sections.1.links.0.url	https://84000.co/translation/toh21
+mahayana/teachings.sections.1.links.1.label	Madhyamaka →
+mahayana/teachings.sections.1.links.1.url	https://plato.stanford.edu/entries/madhyamaka/
 mahayana/teachings.sections.2.heading	Third Turning: fine distinctions
 mahayana/teachings.sections.2.native	buddha-nature and the nature of mind
-mahayana/teachings.sections.2.body	The third turning draws fine distinctions where the second could be misheard as denial. It teaches the three natures of phenomena and the luminous nature of mind, the buddha-nature (tathāgatagarbha) present in every being. The Saṃdhinirmocana calls this the turning 'possessing good differentiation', of definitive meaning: emptiness and the mind's radiant potential held together without contradiction.
-mahayana/teachings.sections.3.heading	The Bodhisattva's Path
+mahayana/teachings.sections.2.art	lotus-jewel
+mahayana/teachings.sections.2.body.0	The third wheel was turned for those engaged in ‘all vehicles’. The Saṃdhinirmocana calls it the wheel ‘of excellent discernment’, ‘unsurpassable and not limited to the circumstances’, and definitive in meaning. It repeats that all phenomena are without essence, then spells out in what sense, so that emptiness is not misheard as denial.
+mahayana/teachings.sections.2.body.1	Tibetan authors also place the sūtras on buddha-nature (tathāgatagarbha) here: the potential for awakening, present in every being. Dölpopa (1292–1361) and Jamgön Kongtrül (1813–99) each list ten of them. The Saṃdhinirmocana passage itself does not mention buddha-nature. Which turning has the last word is still debated: the Jonang school says the third, the Gelug the second, and Nyingma authors tend to say both.
+mahayana/teachings.sections.2.body.2	The sūtra’s own tool is the three natures, which it explains with a clear crystal. Beside something blue the crystal looks like a sapphire, beside something red like a ruby, and people are deceived.
+mahayana/teachings.sections.2.contents.0	Imaginary (parikalpita): what names and habits project, like the sapphire that is not there
+mahayana/teachings.sections.2.contents.1	Other-dependent (paratantra): what arises from causes and conditions, like the crystal itself
+mahayana/teachings.sections.2.contents.2	Actual, or perfected (pariniṣpanna): the lasting absence of the first in the second
+mahayana/teachings.sections.2.citation	Saṃdhinirmocana Sūtra (Toh 106), chs. 6–7, trans. 84000; introduction to The Teaching on the Great Compassion of the Tathāgata (Toh 147), 84000; Wikipedia, ‘Three Turnings of the Wheel of Dharma’
+mahayana/teachings.sections.2.links.0.label	Unraveling the Intent, Toh 106 →
+mahayana/teachings.sections.2.links.0.url	https://84000.co/translation/toh106
+mahayana/teachings.sections.2.links.1.label	The Great Compassion of the Tathāgata, Toh 147 →
+mahayana/teachings.sections.2.links.1.url	https://84000.co/translation/toh147
+mahayana/teachings.sections.3.heading	The Bodhisattva’s Path
 mahayana/teachings.sections.3.native	bodhicitta and the six pāramitās
-mahayana/teachings.sections.3.body	What the turnings are for is the bodhisattva's path. It begins with bodhicitta, the awakening mind that vows to become a Buddha for the sake of all beings, and is walked through the six perfections: generosity, ethics, patience, effort, meditation and wisdom. Its goal is not one's own release alone but the awakening of everyone, for as long as space endures.
+mahayana/teachings.sections.3.art	boat
+mahayana/teachings.sections.3.body.0	What the turnings are for is the bodhisattva’s path. It begins with bodhicitta, the awakening mind that vows to become a Buddha for the sake of all beings. Śāntideva, the eighth-century master whose poem on it is famous, asks to be ‘a ship, a dyke, and a bridge for them who seek the further Shore’.
+mahayana/teachings.sections.3.body.1	The path is measured in ten grounds (bhūmi), described in the Ten Bhūmis chapter of the Avataṃsaka Sūtra. It rises from Perfect Joy to the Cloud of Dharma. The names in between tell a story of their own: Stainless, Shining, Brilliance, Difficult to Conquer, Manifested, Gone Far, Unwavering, Perfect Understanding.
+mahayana/teachings.sections.3.body.2	The goal is the awakening of everyone, not one’s own release alone. ‘As long as space abides and as long as the world abides, so long may I abide, destroying the sufferings of the world.’ Day by day the path is walked through six perfections:
+mahayana/teachings.sections.3.contents.0	Generosity (dāna): giving things, protection and the teaching
+mahayana/teachings.sections.3.contents.1	Ethics (śīla): keeping from harm
+mahayana/teachings.sections.3.contents.2	Patience (kṣānti): meeting injury and hardship without anger
+mahayana/teachings.sections.3.contents.3	Effort (vīrya): perseverance in what is good
+mahayana/teachings.sections.3.contents.4	Meditation (dhyāna): steadying the mind
+mahayana/teachings.sections.3.contents.5	Wisdom (prajñā): seeing that all things are empty
+mahayana/teachings.sections.3.citation	Śāntideva, Bodhicaryāvatāra III.17, trans. L. D. Barnett (1909), and X.55, as quoted in the Stanford Encyclopedia of Philosophy; The Ten Bhūmis (Toh 44-31), trans. 84000
+mahayana/teachings.sections.3.links.0.label	Śāntideva →
+mahayana/teachings.sections.3.links.0.url	https://plato.stanford.edu/entries/shantideva/
+mahayana/teachings.sections.3.links.1.label	The Ten Bhūmis, Toh 44-31 →
+mahayana/teachings.sections.3.links.1.url	https://84000.co/translation/toh44-31
+mahayana/teachings.sections.4.heading	The Bodhisattva Vows
+mahayana/teachings.sections.4.native	bodhisattva-saṃvara · 菩薩戒
+mahayana/teachings.sections.4.art	net
+mahayana/teachings.sections.4.body.0	Bodhicitta is sealed with vows, open to laypeople and monastics alike. They are taken for every life until awakening, not only for this one.
+mahayana/teachings.sections.4.body.1	Tibetans commonly count eighteen root downfalls and forty-six lesser faults. The root list derives from the Ākāśagarbha Sūtra (Toh 260), as cited by Śāntideva. Atiśa received this version from his teacher Dharmakīrti of Suvarṇadvīpa, in Sumatra, and passed it on to Tibet. The first downfall is to praise oneself and belittle others. The last is to give up bodhicitta.
+mahayana/teachings.sections.4.body.2	In China the usual source is the Brahmā’s Net Sūtra (T 1484), with ten major and forty-eight minor precepts. Its name comes from the jewelled net in Brahmā’s palace. The worlds are as many as the openings of that net, the sūtra says, each one different, and the Buddhas’ ways of teaching are just as varied. Several scholars think the text was composed in East Asia in the fifth century.
+mahayana/teachings.sections.4.body.3	There the vows are also joined to monastic ordination. In the ‘triple platform’ (三壇大戒) a candidate takes the novice precepts, then full ordination (upasampadā) under the Dharmaguptaka Vinaya, then the bodhisattva precepts: three distinct rites, received as one sequence. The monastic code itself is unchanged, yet the bodhisattva’s intention runs through all three.
+mahayana/teachings.sections.4.citation	Orsborn, ‘Śrāvaka Ordination in a Mahāyāna Embrace’, Pacific World, 4th ser., 2 (2021); Study Buddhism, after Tsongkhapa; Wikipedia, ‘Brahmajāla Sūtra (Mahāyāna)’
+mahayana/teachings.sections.4.links.0.label	The triple platform ordination →
+mahayana/teachings.sections.4.links.0.url	https://www.shin-ibs.edu/documents/pwj4/2/4-2-12-Orsborn.pdf
+mahayana/teachings.sections.4.links.1.label	The root vows in Tibet →
+mahayana/teachings.sections.4.links.1.url	https://studybuddhism.com/en/advanced-studies/lam-rim/bodhichitta/root-bodhisattva-vows
+mahayana/teachings.sections.4.links.2.label	The Ākāśagarbha Sūtra, Toh 260 →
+mahayana/teachings.sections.4.links.2.url	https://84000.co/translation/toh260
+mahayana/teachings.sections.5.heading	How China Ordered the Teachings
+mahayana/teachings.sections.5.native	panjiao 判教
+mahayana/teachings.sections.5.art	pagoda
+mahayana/teachings.sections.5.body.0	The three turnings are one way to arrange everything the Buddha taught. Chinese masters, receiving sūtras of every kind at once, worked out others. The aim was the same: to find a place for each teaching, so that none had to be thrown away.
+mahayana/teachings.sections.5.body.1	Fazang (643–712), of the Huayan school, followed his teacher Zhiyan in counting five tiers. The Abhidharma comes first, then the elementary, advanced, sudden and round teachings, with the Avataṃsaka at the summit. An image often used in Huayan comes from the same sūtra: Indra’s net, in which every jewel reflects every other.
+mahayana/teachings.sections.5.body.2	Zhiyi (538–597), the great master of Tiantai, read all the teachings as one truth fitted to different listeners, with the Lotus Sūtra as its fullest statement. The Buddha teaches, that sūtra says, ‘only through the single buddha vehicle. There is no other, neither a second nor a third.’ Zhiyi compared the course of the teaching to the sun crossing the sky, and to milk refined by stages into ghee. Later masters, Zhanran above all, built this into the full system of ‘Five Periods and Eight Teachings’.
+mahayana/teachings.sections.5.contents.0	The Avataṃsaka: first light on the mountain peaks; fresh milk
+mahayana/teachings.sections.5.contents.1	The foundational discourses, with the four truths: sun in the valleys; cream
+mahayana/teachings.sections.5.contents.2	The Vaipulya sūtras: sun on the plains; curds
+mahayana/teachings.sections.5.contents.3	The Perfection of Wisdom: bright midday sun; butter
+mahayana/teachings.sections.5.contents.4	The Lotus and Nirvāṇa sūtras: sun at its zenith, casting no shadow; ghee
+mahayana/teachings.sections.5.citation	Stanford Encyclopedia of Philosophy, ‘Huayan Buddhism’; Encyclopedia of Buddhism, ‘Tiantai School’; Wikipedia, ‘Zhiyi’; The Lotus Sutra, trans. Kubo and Yuyama (BDK)
+mahayana/teachings.sections.5.links.0.label	Huayan Buddhism →
+mahayana/teachings.sections.5.links.0.url	https://plato.stanford.edu/entries/buddhism-huayan/
+mahayana/teachings.sections.5.links.1.label	Tiantai Buddhism →
+mahayana/teachings.sections.5.links.1.url	https://plato.stanford.edu/entries/buddhism-tiantai/
+mahayana/teachings.sections.6.heading	Chan: Seeing One’s Nature
+mahayana/teachings.sections.6.native	禪 · dhyāna — Sŏn, Zen, Thiền
+mahayana/teachings.sections.6.art	flower
+mahayana/teachings.sections.6.body.0	Chan is the Chinese form of the word dhyāna, meditation. Four phrases of the Song dynasty describe it: ‘a special transmission outside the scriptures; not established upon words and letters; directly pointing to the human heartmind; seeing nature and becoming a Buddha’.
+mahayana/teachings.sections.6.body.1	The tradition begins its line on Vulture Peak, where the Buddha held up a single flower and Mahākāśyapa smiled. It continues with Bodhidharma, the Indian monk said to have come to China by sea, his disciple Huike (487–593), and the sixth patriarch, Huineng (638–713). Historians regard much of this lineage as a later construction. What it conveys is that awakening passes face to face, from teacher to student.
+mahayana/teachings.sections.6.body.2	Early texts give Bodhidharma two ways in. One is principle: realising that all beings have the same true nature. The other is practice: making good on wrongs done, going along with conditions, seeking nothing, and acting from that same realisation. In the Platform Sūtra (T 2008), Huineng refuses to separate the two sides of the path: ‘meditation is the embodiment (ti) of wisdom, and wisdom is the functioning (yong) of meditation’.
+mahayana/teachings.sections.6.body.3	After the persecution of 841–846 ruined the great city schools, Chan communities in the countryside flourished, and ‘five houses’ took shape: Linji, Caodong, Fayan, Yunmen and Guiyang. The recorded exchanges of their masters became the ‘public cases’ (gong’an, kōan in Japanese) used in training. Chan clergy keep the same Vinaya and precepts as other Chinese monastics, and add the Rules of Purity attributed to Baizhang (749–814).
+mahayana/teachings.sections.6.citation	Stanford Encyclopedia of Philosophy, ‘Chan Buddhism’; The Platform Sūtra, T 2008
+mahayana/teachings.sections.6.links.0.label	Chan Buddhism →
+mahayana/teachings.sections.6.links.0.url	https://plato.stanford.edu/entries/buddhism-chan/
+mahayana/teachings.sections.7.heading	Pure Land: Keeping the Buddha in Mind
+mahayana/teachings.sections.7.native	淨土 · nianfo 念佛 · buddhānusmṛti
+mahayana/teachings.sections.7.art	sunset
+mahayana/teachings.sections.7.body.0	Three sūtras turn the mind towards the Buddha Amitābha and his field, Sukhāvatī. The practice is nianfo, keeping the Buddha in mind and reciting his name. The word renders buddhānusmṛti, the same recollection of the Buddha with which this site opens.
+mahayana/teachings.sections.7.body.1	Huiyuan (334–416) founded a society for it on Mount Lu in 402. Tanluan (476–542) taught that in a dark age one should rely on ‘other power’, the power of the Buddha’s vows. Daochuo (562–645) and Shandao (613–681) carried this further, and it was Shandao who put reciting the name aloud at the centre.
+mahayana/teachings.sections.7.body.2	It never stayed within one school. Tiantai and Chan masters took it up as well, and it is found throughout Chinese Buddhism.
+mahayana/teachings.sections.7.body.3	Each of the three sūtras adds something of its own:
+mahayana/teachings.sections.7.contents.0	The longer Sukhāvatīvyūha (Toh 49 · T 360): as the monk Dharmākara, Amitābha makes forty-eight vows. By the eighteenth, he will not become a Buddha unless those who sincerely entrust themselves to him, and think of him ‘even ten times’, can be born in his land
+mahayana/teachings.sections.7.contents.1	The shorter Sukhāvatīvyūha (Toh 115 · T 366): whoever keeps his name in mind for one to seven nights will find him standing before them at death. In his land, birdsong and the wind in the trees bring the Buddha, Dharma and Saṅgha to mind
+mahayana/teachings.sections.7.contents.2	The Contemplation Sūtra (T 365): Queen Vaidehī, imprisoned by her own son, is taught sixteen contemplations. The first is the setting sun, ‘like a drum suspended above the horizon’
+mahayana/teachings.sections.7.citation	The Three Pure Land Sutras, trans. Inagaki and Stewart (BDK); The Display of the Pure Land of Sukhāvatī (Toh 115), trans. 84000; Encyclopedia of Buddhism, ‘Pure Land Schools’; Wikipedia, ‘Pure Land Buddhism’
+mahayana/teachings.sections.7.links.0.label	Read the shorter sūtra, Toh 115 →
+mahayana/teachings.sections.7.links.0.url	https://84000.co/translation/toh115
+mahayana/travels.title	Where the Teaching Travelled
+mahayana/travels.intro	The Mahāyāna is often pictured as a northern tradition, at home in Tibet, China and Japan. The pilgrims found it much further afield: in Afghanistan, in Sri Lanka, and across the Southern Sea.
+mahayana/travels.places.0.name	Valabhī, Gujarat
+mahayana/travels.places.0.native	Guṇamati and Sthiramati
+mahayana/travels.places.0.map	valabhi
+mahayana/travels.places.0.description.0	Most monks in Valabhī were Saṃmitīya, yet two masters of the Yogācāra made their home among them. Not far from the city, Xuanzang writes, was a great monastery where ‘the bodhisattvas Guṇamati and Sthiramati stayed and composed treatises that are widely circulated’. The kings’ own records bear him out. A royal charter names a monastery built by the teacher Sthiramati.
+mahayana/travels.places.0.description.1	Sthiramati lived in the sixth century and was Guṇamati’s student. His commentaries explain Asaṅga and Vasubandhu: the Thirty Verses, the Distinguishing of the Middle from the Extremes, the Treasury of Abhidharma. Most of them survive in Tibetan, and several in Sanskrit as well.
+mahayana/travels.places.0.description.2	Yijing puts Valabhī beside Nālandā. Students who had mastered the first books went on to one or the other for two or three years, and ‘there eminent and accomplished men assemble in crowds’ to discuss doctrine.
+mahayana/travels.places.0.citation	Xuanzang, Record of the Western Regions, fascicle XI; Yijing, Record, trans. Takakusu, pp. lviii, 177, 181; Wikipedia, ‘Sthiramati’
+mahayana/travels.places.0.links.0.label	Valabhī on the map →
+mahayana/travels.places.0.links.0.url	https://journey.middlewaymusings.com/places/valabhi/
+mahayana/travels.places.0.links.1.label	Sthiramati →
+mahayana/travels.places.0.links.1.url	https://en.wikipedia.org/wiki/Sthiramati
+mahayana/travels.places.0.links.2.label	The Abhidharma basket →
+mahayana/travels.places.0.links.2.url	tripitaka.html
+mahayana/travels.places.1.name	Maharashtra, India
+mahayana/travels.places.1.native	Ajanta and Ellora
+mahayana/travels.places.1.map	ellora
+mahayana/travels.places.1.description.0	Work at Ajanta began again in the fifth century, some four hundred years or more after the first caves. Many scholars place most of it between 460 and 480, under the Vākāṭaka emperor Hariṣeṇa. Now the Buddha himself sits in the shrines. In Cave 1 the bodhisattvas Padmapāṇi and Vajrapāṇi are painted larger than life on either side of the shrine. This second phase is usually attributed to the Mahāyāna, though not every scholar agrees.
+mahayana/travels.places.1.description.1	Xuanzang describes a monastery in a deep valley of this country, set against the cliffs, with a stone Buddha over seventy feet tall, scenes from the bodhisattva’s former lives on the walls and stone elephants at the gate. It is widely identified as Ajanta. The founder of Buddhist logic knew it well: ‘Formerly Dignāga Bodhisattva spent most of his time in this monastery.’
+mahayana/travels.places.1.contents.0	Ellora: thirty-four caves open today, of three religions side by side. The first twelve are Buddhist. Cave 10, the Carpenter’s Cave of about 650, is a hall of worship whose rock is finished to look like timber.
+mahayana/travels.places.1.contents.1	An Avalokiteśvara of stone stood in an old monastery near the capital. Xuanzang says that it often answered prayers.
+mahayana/travels.places.1.citation	Xuanzang, Record of the Western Regions, fascicle XI; Wikipedia, ‘Ajanta Caves’ and ‘Ellora Caves’; Sahapedia, ‘Ajanta: The Hinayana-Mahayana Transition’
+mahayana/travels.places.1.links.0.label	Mahārāṣṭra on the map →
+mahayana/travels.places.1.links.0.url	https://journey.middlewaymusings.com/places/maharashtra/
+mahayana/travels.places.1.links.1.label	The Ajanta caves →
+mahayana/travels.places.1.links.1.url	https://en.wikipedia.org/wiki/Ajanta_Caves
+mahayana/travels.places.1.links.2.label	The Ellora caves →
+mahayana/travels.places.1.links.2.url	https://en.wikipedia.org/wiki/Ellora_Caves
+mahayana/travels.places.1.links.3.label	The debate on Ajanta →
+mahayana/travels.places.1.links.3.url	https://www.sahapedia.org/ajanta-the-hinayana-mahayana-transition
+mahayana/travels.places.2.name	Odisha, India
+mahayana/travels.places.2.native	Uḍa — Puṣpagiri
+mahayana/travels.places.2.map	odisha
+mahayana/travels.places.2.description.0	Odisha was Mahāyāna country. Xuanzang counted more than a hundred monasteries with over ten thousand monks, ‘all of whom study the Mahāyāna teachings’. In the hills stood Puṣpagiri, whose stūpa often shone on fast days. Pilgrims came with garlands and tried to outdo each other. The handle of a canopy, he says, would cling to its dome like a needle to a magnet.
+mahayana/travels.places.2.description.1	For a long time Puṣpagiri was looked for at Lalitagiri, Ratnagiri and Udayagiri, three great monastic sites a few miles apart. Since the 1990s excavations on Langudi Hill, near by, have pointed there instead. At Lalitagiri a stūpa held relics in caskets of stone, silver and gold, one inside the other.
+mahayana/travels.places.2.description.2	In 795, Chinese records say, the king of this country sent the Tang emperor a manuscript in his own hand. It was the last part of the Avataṃsaka, the Gaṇḍavyūha. The monk Prajñā, who had lived in a monastery in Odisha, translated that sūtra in China (T 293).
+mahayana/travels.places.2.citation	Xuanzang, Record of the Western Regions, fascicle X; Wikipedia, ‘Pushpagiri Vihara’, ‘Lalitagiri’ and ‘Bhauma-Kara dynasty’; 84000 (for T 293)
+mahayana/travels.places.2.links.0.label	Uḍa on the map →
+mahayana/travels.places.2.links.0.url	https://journey.middlewaymusings.com/places/uda/
+mahayana/travels.places.2.links.1.label	Puṣpagiri →
+mahayana/travels.places.2.links.1.url	https://en.wikipedia.org/wiki/Pushpagiri_Vihara
+mahayana/travels.places.2.links.2.label	The Bhauma-Kara kings →
+mahayana/travels.places.2.links.2.url	https://en.wikipedia.org/wiki/Bhauma-Kara_dynasty
+mahayana/travels.places.3.name	Bengal
+mahayana/travels.places.3.native	Puṇḍravardhana · Samataṭa
+mahayana/travels.places.3.map	pundra
+mahayana/travels.places.3.description.0	In Puṇḍravardhana, now northern Bangladesh, monks studied both vehicles. Its great monastery, Vāśibhā, was wholly Mahāyāna, with more than seven hundred monks. ‘Most of the great scholars and renowned monks of East India reside here’, Xuanzang writes. An Avalokiteśvara near by drew people from far away, who came to fast and pray before it.
+mahayana/travels.places.3.description.1	Bengal gave the Mahāyāna some of its finest teachers. Śīlabhadra, the head of Nālandā who taught Xuanzang, came by his student’s account from the royal family of Samataṭa. Atiśa was born into a ruling family of Bengal around 982.
+mahayana/travels.places.3.description.2	The Pāla kings came to power in the eighth century and were Buddhists for some four hundred years. Dharmapāla took the philosopher Haribhadra as his teacher. At Somapura, near Puṇḍravardhana, he built a monastery with 177 cells around a great central temple. By area it was the largest of the great monasteries, and it is now a World Heritage site.
+mahayana/travels.places.3.citation	Xuanzang, Record of the Western Regions, fascicles VIII and X; Wikipedia, ‘Śīlabhadra’, ‘Atiśa’, ‘Pala Empire’ and ‘Somapura Mahavihara’
+mahayana/travels.places.3.links.0.label	Puṇḍravardhana on the map →
+mahayana/travels.places.3.links.0.url	https://journey.middlewaymusings.com/places/pundravardhana/
+mahayana/travels.places.3.links.1.label	Somapura →
+mahayana/travels.places.3.links.1.url	https://en.wikipedia.org/wiki/Somapura_Mahavihara
+mahayana/travels.places.3.links.2.label	Śīlabhadra →
+mahayana/travels.places.3.links.2.url	https://en.wikipedia.org/wiki/%C5%9A%C4%ABlabhadra
+mahayana/travels.places.4.name	Afghanistan
+mahayana/travels.places.4.native	Bāmīyāna · Kāpiśī · Lampā · Jāguḍa
+mahayana/travels.places.4.map	afghanistan
+mahayana/travels.places.4.description.0	Two colossal Buddhas looked out over the valley of Bamiyan, 55 and 38 metres tall, cut from the cliff around the years 618 and 570. The larger is usually identified as Vairocana and the smaller as Śākyamuni. Xuanzang saw a standing Buddha here ‘of a dazzling golden color and adorned with brilliant gems’. The monks kept the Vinaya of the Lokottaravāda, and Mahāyāna sūtras have been found among their manuscripts. The Taliban destroyed both statues in March 2001.
+mahayana/travels.places.4.description.1	At Kāpiśī, north of present-day Kabul, there were ‘over one hundred monasteries with more than six thousand monks’, most of them students of the Mahāyāna. Every year the king had a silver image of the Buddha made, eighteen feet high, and every five years he held a great assembly to give to the poor.
+mahayana/travels.places.4.description.2	At Jāguḍa, around Ghazni, Xuanzang found ‘several hundred monasteries with more than ten thousand monks, all of whom study Mahāyāna teachings’. Lampā, today’s Laghman, had only a few monks, but they too were mostly Mahāyāna.
+mahayana/travels.places.4.contents.0	Mes Aynak, forty kilometres south-east of Kabul: a monastic town beside a copper mine, where archaeologists have uncovered more than four hundred Buddha statues.
+mahayana/travels.places.4.citation	Xuanzang, Record of the Western Regions, fascicles I, II and XII; Wikipedia, ‘Buddhas of Bamiyan’ and ‘Mes Aynak’; Middle Way Musings, ‘Redefining Tibetan Buddhism’
+mahayana/travels.places.4.links.0.label	Bāmīyāna →
+mahayana/travels.places.4.links.0.url	https://journey.middlewaymusings.com/places/bamiyana/
+mahayana/travels.places.4.links.1.label	Kāpiśī →
+mahayana/travels.places.4.links.1.url	https://journey.middlewaymusings.com/places/kapisi/
+mahayana/travels.places.4.links.2.label	Jāguḍa →
+mahayana/travels.places.4.links.2.url	https://journey.middlewaymusings.com/places/jaguda/
+mahayana/travels.places.4.links.3.label	The Buddhas of Bamiyan →
+mahayana/travels.places.4.links.3.url	https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan
+mahayana/travels.places.4.links.4.label	Mes Aynak →
+mahayana/travels.places.4.links.4.url	https://en.wikipedia.org/wiki/Mes_Aynak
+mahayana/travels.places.5.name	Khotan and the southern oases, Xinjiang
+mahayana/travels.places.5.native	Gostana — Mahāyāna on the southern Silk Road
+mahayana/travels.places.5.map	khotan
+mahayana/travels.places.5.description.0	Faxian writes that there were several myriads of monks, ‘most of whom are students of the Mahāyāna’. The king lodged him at the Gomatī monastery with its three thousand monks, and he stayed three months to see the procession of images. For a fortnight each monastery took its turn to bring a tall four-wheeled image car up to the city. The king put off his crown and went out barefoot to meet it, and from the gallery above the queen scattered flowers.
+mahayana/travels.places.5.description.1	More than two centuries later Xuanzang found over a hundred monasteries and more than five thousand monks, still mostly Mahāyāna. He was told that the Buddha had come to Gośṛṅga, the Cow’s Horn Mountain, and foretold that a Mahāyāna kingdom would arise here.
+mahayana/travels.places.5.description.2	Khotan gave China some of its translators, Śikṣānanda among them. Its people wrote for themselves too: the Book of Zambasta is an original Buddhist work in their own language, Khotanese. The kingdom fell to the Kara-Khanids in 1006.
+mahayana/travels.places.5.contents.0	Karghalik (Cukuka), west of Khotan: only a hundred or so monks were left in Xuanzang’s time, all of the Mahāyāna. Yet he knew no country with a greater store of its scriptures. More than ten of them ran to a hundred thousand stanzas each.
+mahayana/travels.places.5.contents.1	The northern oases, from Karashahr to Kashgar, were Sarvāstivāda. The two vehicles faced each other across the desert.
+mahayana/travels.places.5.citation	Faxian, Record of Buddhistic Kingdoms, chapter III; Xuanzang, Record of the Western Regions, fascicle XII; Wikipedia, ‘Kingdom of Khotan’
+mahayana/travels.places.5.links.0.label	Khotan on the map →
+mahayana/travels.places.5.links.0.url	https://journey.middlewaymusings.com/places/khotan/
+mahayana/travels.places.5.links.1.label	Karghalik on the map →
+mahayana/travels.places.5.links.1.url	https://journey.middlewaymusings.com/places/cukuka/
+mahayana/travels.places.5.links.2.label	The kingdom of Khotan →
+mahayana/travels.places.5.links.2.url	https://en.wikipedia.org/wiki/Kingdom_of_Khotan
+mahayana/travels.places.6.name	Sri Lanka
+mahayana/travels.places.6.native	Siṃhala — the Abhayagiri
+mahayana/travels.places.6.map	sri-lanka
+mahayana/travels.places.6.description.0	The Abhayagiri was founded by King Vaṭṭagāmaṇi in the first century BCE. Xuanzang never reached the island, but was told of ‘several hundred monasteries with more than twenty thousand monks who follow the teachings of both the Mahāyāna and Sthavira schools’. The Mahāvihāra refused the Mahāyāna; the Abhayagiri ‘studied the teachings of both yānas’. Its monks were Mahāyāna in study and Theravāda in Vinaya, both at once.
+mahayana/travels.places.6.description.1	Faxian had found five thousand monks there, and in their hall a Buddha of green jade more than twenty cubits high. He had been away from China for years. Beside that image he saw a merchant offer a fan of white silk, and tears filled his eyes.
+mahayana/travels.places.6.description.2	Much of this has come out of the ground. A manuscript of the Perfection of Wisdom in 25,000 Lines on gold leaf was found at Anurādhapura, and Tiriyāy, on the east coast, held the largest group of Mahāyāna and esoteric statues yet known on the island. In the 740s King Aggabodhi VI sent a Perfection of Wisdom sūtra to the Tang court. The Abhayagiri came to an end in the twelfth century, when Parākramabāhu I brought its monks under the Mahāvihāra.
+mahayana/travels.places.6.citation	Xuanzang, Record of the Western Regions, fascicle XI; Faxian, chapter XXXVIII; Sundberg and Giebel (2011); Sundberg (2014); Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Abhayagiri vihāra’
+mahayana/travels.places.6.links.0.label	Siṃhala on the map →
+mahayana/travels.places.6.links.0.url	https://journey.middlewaymusings.com/places/simhala/
+mahayana/travels.places.6.links.1.label	Sundberg (2014) →
+mahayana/travels.places.6.links.1.url	https://www.shin-ibs.edu/documents/pwj3-16/04Sundberg.pdf
+mahayana/travels.places.6.links.2.label	Redefining Tibetan Buddhism →
+mahayana/travels.places.6.links.2.url	https://middlewaymusings.com/posts/redefining-tibetan-buddhism/
+mahayana/travels.places.7.name	China and Vietnam
+mahayana/travels.places.7.native	Zhongguo 中國
+mahayana/travels.places.7.map	china
+mahayana/travels.places.7.description.0	Lokakṣema, a Kushan monk, was the first to translate Mahāyāna sūtras into Chinese, between 167 and 186. Kumārajīva came to Chang’an about 401. His team gave China its Lotus and Diamond sūtras, and he introduced the Madhyamaka. Xuanzang returned from Nālandā in 645 with at least 657 Indian texts and spent the rest of his life translating.
+mahayana/travels.places.7.description.1	Yijing writes that the monks of China ‘devote themselves to the Mahāyāna’ while keeping the Dharmaguptaka Vinaya. Chan and Pure Land grew up here, and the bodhisattva precepts found their place beside the monastic ones.
+mahayana/travels.places.7.description.2	Vietnam met the Mahāyāna early. Luy Lâu, near Hanoi, was a centre by the end of the second century, on the sea route from India. Vinītaruci, an Indian monk, brought Chan there in 580.
+mahayana/travels.places.7.citation	Yijing, Record, trans. Takakusu, pp. 13–14; Wikipedia, ‘Silk Road transmission of Buddhism’, ‘Kumārajīva’, ‘Xuanzang’ and ‘Vietnamese Buddhism’
+mahayana/travels.places.7.links.0.label	Chan, Pure Land and the vows →
+mahayana/travels.places.7.links.0.url	teachings.html
+mahayana/travels.places.7.links.1.label	The Chinese canon →
+mahayana/travels.places.7.links.1.url	tripitaka.html
+mahayana/travels.places.7.links.2.label	The Silk Road translators →
+mahayana/travels.places.7.links.2.url	https://en.wikipedia.org/wiki/Silk_Road_transmission_of_Buddhism
+mahayana/travels.places.8.name	Korea
+mahayana/travels.places.8.native	Hanguk 韓國
+mahayana/travels.places.8.map	korea
+mahayana/travels.places.8.description.0	Buddhism reached the Korean kingdoms from 372 onwards. The Vinaya mattered here from early on: in 646 Jajang of Silla founded Tongdosa, where the ordination platform is said to hold relics of the Buddha. In the thirteenth century the kingdom of Goryeo carved the Chinese canon on more than 81,000 woodblocks, still kept at Haeinsa. The modern Taishō edition, the source of the T numbers on this site, was based on it.
+mahayana/travels.places.8.description.1	Under the Joseon dynasty (1392–1910) the monasteries fell from several hundred to thirty-six, and monks and nuns were shut out of the cities.
+mahayana/travels.places.8.description.2	Japan annexed Korea in 1910, and the example of its married clergy came with it. Some Korean monks asked for the same freedom; others petitioned against it. In 1926 the colonial government approved temple rules that let married monks become abbots. By 1945, on one estimate, no more than 300 of some 6,500 monks were still celibate. After independence the celibate monks set out to win back their temples. Their Jogye order is now the largest in South Korea, and the full monastic ordination survived.
+mahayana/travels.places.8.contents.0	The three jewel temples: Tongdosa stands for the Buddha, with his relics; Haeinsa for the Dharma, with the woodblocks; Songgwangsa for the Saṅgha.
+mahayana/travels.places.8.contents.1	Wonhyo (617–686): wrote over 80 works, read in China and Japan too.
+mahayana/travels.places.8.contents.2	Jinul (1158–1210): founded the community at Songgwangsa and joined Seon (Chan) meditation to the study of the sūtras.
+mahayana/travels.places.8.citation	Hur, Japanese Journal of Religious Studies 37 (2010), pp. 86–95; Mun, Purification Buddhist Movement, 1954–1970 (2011), p. 189; Nathan, ‘Buddhist Constitutional Battlegrounds’ (2022); Wikipedia, ‘Korean Buddhism’, ‘Tongdosa’, ‘Tripitaka Koreana’, ‘Jogye Order’, ‘Wonhyo’ and ‘Jinul’
+mahayana/travels.places.8.links.0.label	Taishō numbers in the Canon →
+mahayana/travels.places.8.links.0.url	tripitaka.html
+mahayana/travels.places.8.links.1.label	The three jewel temples →
+mahayana/travels.places.8.links.1.url	https://en.wikipedia.org/wiki/Three_Jewel_Temples_of_Korea
+mahayana/travels.places.8.links.2.label	The struggle over celibacy →
+mahayana/travels.places.8.links.2.url	https://doi.org/10.1017/9781009286022.021
+mahayana/travels.places.9.name	Japan
+mahayana/travels.places.9.native	Nihon 日本
+mahayana/travels.places.9.map	nara
+mahayana/travels.places.9.description.0	Buddhism reached the Japanese court from Korea, by tradition in 552. Saichō’s Tendai school, on Mount Hiei, took the Lotus Sūtra as its highest teaching. In 1253 Nichiren declared it the one sūtra suited to the age of the Dharma’s decline, and taught people to chant its title, Namu Myōhō Renge Kyō.
+mahayana/travels.places.9.description.1	The Vinaya had a harder history. The Chinese master Jianzhen (Ganjin) arrived in 753 and gave the first full ordinations. In 822 the court allowed Saichō’s monks to be ordained with the bodhisattva precepts of the Brahmā’s Net alone, and in time nearly all Japanese clergy were. The Tokugawa state (1603–1868) still enforced celibacy, except in Shinran’s school.
+mahayana/travels.places.9.description.2	The Meiji government turned against Buddhism, and some 18,000 temples were lost between 1872 and 1874. In 1872 it also withdrew the law that upheld the precepts: ‘From now on Buddhist clerics shall be free to eat meat, marry, grow their hair, and so on.’ Nobody was ordered to marry, and many clerics protested, but without the state celibacy did not last. About 90 per cent of male clergy are married today, while the nuns have mostly remained celibate.
+mahayana/travels.places.9.contents.0	Hōnen (1133–1212) and Shinran (1173–1263): taught the Pure Land path of reliance on Amida (Amitābha). Shinran’s Jōdo Shinshū is now the largest school in Japan.
+mahayana/travels.places.9.contents.1	Eisai (1141–1215) and Dōgen (1200–1253): brought two lines of Chan from China, now Rinzai and Sōtō Zen.
+mahayana/travels.places.9.contents.2	Nichiren (1222–1282): spent his last years on Mount Minobu. The lay movements Sōka Gakkai and Risshō Kōsei-kai come from his tradition.
+mahayana/travels.places.9.citation	Jaffe, Japanese Journal of Religious Studies 25 (1998), pp. 45–85 (the 1872 law, p. 54); Jakhelln-Semb, ‘Married Monks’ (University of Oslo, 2021); Wikipedia, ‘Buddhism in Japan’, ‘Jianzhen’, ‘Saichō’, ‘Hōnen’, ‘Shinran’, ‘Nichiren’ and ‘Haibutsu kishaku’
+mahayana/travels.places.9.links.0.label	The precepts of the Brahmā’s Net →
+mahayana/travels.places.9.links.0.url	teachings.html#net
+mahayana/travels.places.9.links.1.label	Pure Land →
+mahayana/travels.places.9.links.1.url	teachings.html#sunset
+mahayana/travels.places.9.links.2.label	The 1872 law →
+mahayana/travels.places.9.links.2.url	https://nirc.nanzan-u.ac.jp/journal/6/issue/156/article/969
+mahayana/travels.places.10.name	Sumatra
+mahayana/travels.places.10.native	Śrīvijaya — Śrībhoga, Suvarṇadvīpa
+mahayana/travels.places.10.map	sumatra
+mahayana/travels.places.10.description.0	In 684 a king of Śrīvijaya planted a park near Palembang. His inscription, from Talang Tuo, asks that everything in it ‘can be enjoyed for the benefit of all creatures’. Yijing was in the region in those same years. He found more than a thousand monks at Bhoga, ‘whose minds are bent on learning and good practices’, and among them ‘a few Mahāyānists’.
+mahayana/travels.places.10.description.1	The kings of Sumatra also built in India. An inscription found at Nālandā records a monastery given by Balaputradeva of Suvarṇadvīpa in the ninth century, and in 1006 another was raised at Nāgapaṭṭinam on the Tamil coast.
+mahayana/travels.places.10.description.2	By the eleventh century the island drew students from India. Atiśa sailed thirteen months to study bodhicitta there with Dharmakīrti of Suvarṇadvīpa, stayed twelve years, and later took the teaching to Tibet.
+mahayana/travels.places.10.contents.0	Muaro Jambi: brick temples along the Batang Hari river, from the seventh to the thirteenth century. Eight have been excavated and some eighty mounds are still unopened. The place has been linked with Dharmakīrti.
+mahayana/travels.places.10.citation	Yijing, Record, trans. Takakusu, pp. xxv, xxxiv; Study Buddhism, ‘The Life of Atisha’; Wikipedia, ‘Talang Tuo inscription’, ‘Srivijaya’, ‘Nalanda mahavihara’ and ‘Muaro Jambi’
+mahayana/travels.places.10.links.0.label	Śrībhoga on the map →
+mahayana/travels.places.10.links.0.url	https://journey.middlewaymusings.com/places/sribhoga/
+mahayana/travels.places.10.links.1.label	The Talang Tuo inscription →
+mahayana/travels.places.10.links.1.url	https://en.wikipedia.org/wiki/Talang_Tuo_inscription
+mahayana/travels.places.10.links.2.label	Muaro Jambi →
+mahayana/travels.places.10.links.2.url	https://en.wikipedia.org/wiki/Muaro_Jambi_Temple_Compounds
+mahayana/travels.places.11.name	Java
+mahayana/travels.places.11.native	Borobudur
+mahayana/travels.places.11.map	java
+mahayana/travels.places.11.description.0	Faxian was driven to ‘Java-dvīpa’ by a storm on his way home, and thought its Buddhism ‘not worth speaking of’. Scholars are not sure that he meant this island. Four centuries later the Śailendra kings built Borobudur here.
+mahayana/travels.places.11.description.1	It rises in nine terraces, with 2,672 carved panels and, originally, 504 statues of the Buddha. A pilgrim walks past the life of the Buddha after the Lalitavistara, and past his former lives. Above them, in 460 panels, comes the journey of Sudhana from the Gaṇḍavyūha, the closing chapter of the Avataṃsaka. The open terraces at the top have no stories, only seventy-two Buddhas, each inside a stūpa of pierced stone.
+mahayana/travels.places.11.description.2	The monument was left to the jungle and the volcano’s ash, and the wider world heard of it again in 1814.
+mahayana/travels.places.11.contents.0	Candi Sewu: a temple complex of the late eighth century, with 249 buildings. An inscription of 792 calls it the House of Mañjuśrī.
+mahayana/travels.places.11.contents.1	Mendut: three kilometres from Borobudur. Inside, a Buddha three metres high, identified as Vairocana, sits between Avalokiteśvara and Vajrapāṇi.
+mahayana/travels.places.11.citation	Faxian, chapter XL; Ānandajoti Bhikkhu, Reading Borobudur; Wikipedia, ‘Borobudur’, ‘Sewu’ and ‘Mendut’
+mahayana/travels.places.11.links.0.label	The Gaṇḍavyūha reliefs →
+mahayana/travels.places.11.links.0.url	https://photodharma.net/Indonesia/Reading-Borobudur/Gandavyuha.htm
+mahayana/travels.places.11.links.1.label	Borobudur →
+mahayana/travels.places.11.links.1.url	https://en.wikipedia.org/wiki/Borobudur
+mahayana/travels.places.11.links.2.label	Java on the map →
+mahayana/travels.places.11.links.2.url	https://journey.middlewaymusings.com/places/java/
+mahayana/travels.places.12.name	Thailand
+mahayana/travels.places.12.native	Chaiya and Ligor
+mahayana/travels.places.12.map	chaiya
+mahayana/travels.places.12.description.0	A bronze Avalokiteśvara of the seventh or eighth century, in the Śrīvijaya style, was found at Chaiya in the south and is now in the Bangkok National Museum. Chaiya was probably a regional centre of the Sumatran kingdom.
+mahayana/travels.places.12.description.1	A stone from nearby Ligor (Nakhon Si Thammarat) is carved on both sides. One side praises a king of Śrīvijaya who built a sanctuary here. The other, dated 775, names the Śailendra dynasty, the builders of Borobudur. The peninsula and the islands shared one Buddhist world.
+mahayana/travels.places.12.description.2	It was not the only Buddhism in the land. The Dvāravatī cities of the central plain, such as Nakhon Pathom, have yielded Dharma wheels and inscriptions in Pali. Later the Khmer brought the Mahāyāna to the north-east and built Phimai, the largest ancient Mahāyāna temple in the country. In the end the Mahāvihāra line from Sri Lanka prevailed, with royal support, and most Thais follow it today.
+mahayana/travels.places.12.citation	Wikipedia, ‘Avalokiteshvara of Chaiya’, ‘Ligor inscription’, ‘Srivijaya’, ‘Buddhism in Thailand’ and ‘Phimai Historical Park’
+mahayana/travels.places.12.links.0.label	The Chaiya bronze →
+mahayana/travels.places.12.links.0.url	https://en.wikipedia.org/wiki/Avalokiteshvara_of_Chaiya
+mahayana/travels.places.12.links.1.label	The Ligor inscription →
+mahayana/travels.places.12.links.1.url	https://en.wikipedia.org/wiki/Ligor_inscription
+mahayana/travels.places.12.links.2.label	Buddhism in Thailand →
+mahayana/travels.places.12.links.2.url	https://en.wikipedia.org/wiki/Buddhism_in_Thailand
+mahayana/travels.places.13.name	Cambodia
+mahayana/travels.places.13.native	Funan and Angkor
+mahayana/travels.places.13.map	cambodia
+mahayana/travels.places.13.description.0	Two monks from Funan, Mandrasena and Saṃghabara, worked as translators in China in the fifth and sixth centuries. Each made a version of the Perfection of Wisdom that bears Mañjuśrī’s name. By Yijing’s day, he was told, ‘a wicked king’ had driven Buddhism out.
+mahayana/travels.places.13.description.1	It returned in strength. Jayavarman VII (reigned 1181/2–1216) ruled as a Mahāyāna Buddhist. He is credited with 102 hospitals, and with rest houses along the roads. One of his inscriptions says that ‘the pain that affected men’s bodies was for him a spiritual pain, and thus more piercing’.
+mahayana/travels.places.13.contents.0	Ta Prohm (1186): a monastery in honour of his mother. She was the model for its main image, Prajñāpāramitā, the Perfection of Wisdom.
+mahayana/travels.places.13.contents.1	Preah Khan (1191): for his father, in the form of Avalokiteśvara. It was a place of study as well, with a thousand teachers.
+mahayana/travels.places.13.contents.2	The Bayon: his state temple, with its towers of smiling faces. It was first conceived as a Mahāyāna monument to the bodhisattva of compassion, and altered later, when the Pali Theravāda became the religion of the country.
+mahayana/travels.places.13.citation	Yijing, Record, trans. Takakusu, p. 12; Wikipedia, ‘Buddhism in Cambodia’, ‘Jayavarman VII’, ‘Ta Prohm’, ‘Preah Khan’ and ‘Bayon’
+mahayana/travels.places.13.links.0.label	The Bayon →
+mahayana/travels.places.13.links.0.url	https://en.wikipedia.org/wiki/Bayon
+mahayana/travels.places.13.links.1.label	Ta Prohm →
+mahayana/travels.places.13.links.1.url	https://en.wikipedia.org/wiki/Ta_Prohm
+mahayana/travels.places.13.links.2.label	Jayavarman VII →
+mahayana/travels.places.13.links.2.url	https://en.wikipedia.org/wiki/Jayavarman_VII
+mahayana/travels.places.14.name	Tibet
+mahayana/travels.places.14.native	Bod — bka’ ’gyur · bstan ’gyur
+mahayana/travels.places.14.map	tibet
+mahayana/travels.places.14.description.0	Tibet received the Mahāyāna directly from Indian masters, over more than four centuries. With the Tibetan translators who worked beside them, they left two great collections: the Kangyur, the translated Word of the Buddha (Toh 1–1108), and the Tengyur, the translated śāstras (Toh 1109–4464).
+mahayana/travels.places.14.description.1	The work was done in pairs, one Indian master and one Tibetan translator. To keep the terms consistent they compiled a Sanskrit–Tibetan dictionary, the Mahāvyutpatti (Toh 4346), in the late eighth and early ninth centuries. Many Sanskrit originals have since been lost, and works by Nāgārjuna, Asaṅga, Dignāga and others can now be read in full only in Tibetan. The monastic colleges still build their studies on these Indian books.
+mahayana/travels.places.14.description.2	Ordination came with the teachings. The Mūlasarvāstivāda Vinaya was established in Tibet three times, first by Śāntarakṣita and last by Śākyaśrībhadra.
+mahayana/travels.places.14.contents.0	Śāntarakṣita (725–788): founded Samye, the first monastery, around 775, on the model of Odantapurī in India. He was its first abbot, ordained the first seven Tibetan monks, and set up the study of philosophy as it was done in the great Indian monasteries.
+mahayana/travels.places.14.contents.1	Kamalaśīla (c. 740–795): came from Nālandā with Śāntarakṣita, and spoke for the Indian tradition in the debate at Samye with the Chan master Moheyan in the 790s.
+mahayana/travels.places.14.contents.2	Atiśa (982–1054): came from Vikramaśīla, arriving in 1042. He wrote the Lamp for the Path to Enlightenment (Toh 3947) for Tibet, and the Kadam school grew from his students.
+mahayana/travels.places.14.contents.3	Śākyaśrībhadra (1127–1225): the last abbot of Nālandā, arrived in 1204 with a party of Indian paṇḍitas. He taught in Tibet for ten summers and ordained Sakya Paṇḍita in 1208.
+mahayana/travels.places.14.citation	Stanford Encyclopedia of Philosophy, ‘Śāntarakṣita’; Berzin, Study Buddhism; Himalayan Art Resources, ‘Shakyashri Bhadra’; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Mahāvyutpatti’, ‘Kamalaśīla’ and ‘Samye’
+mahayana/travels.places.14.links.0.label	The Kangyur and Tengyur →
+mahayana/travels.places.14.links.0.url	tripitaka.html
+mahayana/travels.places.14.links.1.label	The three ordination lines →
+mahayana/travels.places.14.links.1.url	https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-tibet/history-of-the-mulasarvastivada-ordination-in-tibet
+mahayana/travels.places.14.links.2.label	Śāntarakṣita →
+mahayana/travels.places.14.links.2.url	https://plato.stanford.edu/entries/saantarak-sita/
+mahayana/travels.places.14.links.3.label	Redefining Tibetan Buddhism →
+mahayana/travels.places.14.links.3.url	https://middlewaymusings.com/posts/redefining-tibetan-buddhism/
+mahayana/travels.note.heading	Follow the pilgrims
+mahayana/travels.note.body	Some of the accounts on this page come from three Chinese monks who went to see for themselves: Faxian (travelling 399–414), Xuanzang (seventh century) and Yijing (635–713). Their routes, the places they describe and the people they met are mapped in full at <a href="https://journey.middlewaymusings.com" target="_blank" rel="noopener">Journey to the West</a>.
 mahayana/tripitaka.title	The Tripiṭaka
-mahayana/tripitaka.intro	The Mahāyāna does not set the early canon aside. It keeps the three baskets and pours more into each: the discourse basket swells with the great sūtra sections of the Kangyur, and the higher doctrine grows into the śāstras of the Tengyur. Sections are marked by the vehicle that contributed them.
-mahayana/tripitaka.system.name	SuttaCentral (three baskets) · 84000 (Kangyur and Tengyur)
+mahayana/tripitaka.intro	The Mahāyāna does not set the early canon aside. It keeps the three baskets and pours more into each: the discourse basket swells with the great sūtra sections of the Kangyur, and the higher doctrine grows into the śāstras of the Tengyur. The Tibetan and Chinese canons hold much of the same literature in a different order, so their catalogue numbers are given side by side: Toh for the Tibetan, T for the Chinese. Sections are marked by the vehicle that contributed them.
+mahayana/tripitaka.system.name	SuttaCentral (three baskets) · 84000 (Kangyur and Tengyur) · CBETA (Chinese canon)
 mahayana/tripitaka.system.url	https://84000.co/collection
-mahayana/tripitaka.system.note	the inherited Tipiṭaka per SuttaCentral, expanded with the Degé Kangyur sections and Tohoku numbers per 84000
+mahayana/tripitaka.system.note	Toh numbers follow the Tōhoku catalogue of the Degé canon, per 84000; T numbers follow the Taishō edition of the Chinese canon, per CBETA
 mahayana/tripitaka.baskets.0.name	Sūtra Piṭaka
 mahayana/tripitaka.baskets.0.native	The basket of discourses
-mahayana/tripitaka.baskets.0.origin	sravaka
-mahayana/tripitaka.baskets.0.description	The discourse basket, inherited whole and vastly expanded: to the early collections the Mahāyāna adds the great sūtra sections of the Kangyur.
+mahayana/tripitaka.baskets.0.art	basket-sutra
+mahayana/tripitaka.baskets.0.description	The discourse basket, inherited whole and vastly expanded: to the early collections the Mahāyāna adds the great sūtras, gathered in the Tibetan Kangyur and in the Chinese canon.
 mahayana/tripitaka.baskets.0.sections.0.name	The Nikāyas / Āgamas
-mahayana/tripitaka.baskets.0.sections.0.native	the early discourses
+mahayana/tripitaka.baskets.0.sections.0.native	the early discourses · T 1–151
 mahayana/tripitaka.baskets.0.sections.0.origin	sravaka
 mahayana/tripitaka.baskets.0.sections.0.description	The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.
-mahayana/tripitaka.baskets.0.sections.0.contents.0	Dīgha Nikāya — long discourses
-mahayana/tripitaka.baskets.0.sections.0.contents.1	Majjhima Nikāya — middle discourses
-mahayana/tripitaka.baskets.0.sections.0.contents.2	Saṃyutta Nikāya — linked discourses
-mahayana/tripitaka.baskets.0.sections.0.contents.3	Aṅguttara Nikāya — numbered discourses
+mahayana/tripitaka.baskets.0.sections.0.contents.0	Dīgha Nikāya — long discourses · Dīrgha Āgama, T 1
+mahayana/tripitaka.baskets.0.sections.0.contents.1	Majjhima Nikāya — middle discourses · Madhyama Āgama, T 26
+mahayana/tripitaka.baskets.0.sections.0.contents.2	Saṃyutta Nikāya — linked discourses · Saṃyukta Āgama, T 99
+mahayana/tripitaka.baskets.0.sections.0.contents.3	Aṅguttara Nikāya — numbered discourses · Ekottarika Āgama, T 125
 mahayana/tripitaka.baskets.0.sections.0.contents.4	Khuddaka Nikāya — minor collection
 mahayana/tripitaka.baskets.0.sections.1.name	Perfection of Wisdom
-mahayana/tripitaka.baskets.0.sections.1.native	Prajñāpāramitā · Toh 8–30
+mahayana/tripitaka.baskets.0.sections.1.native	Prajñāpāramitā · Toh 8–30 · T 220–261
 mahayana/tripitaka.baskets.0.sections.1.origin	mahayana
 mahayana/tripitaka.baskets.0.sections.1.description	The sūtras on the perfection of wisdom, from the vast Hundred Thousand Lines down to the brief Heart Sūtra. These are the core of the second turning: the emptiness of all phenomena, and the bodhisattva who trains in it without grasping.
+mahayana/tripitaka.baskets.0.sections.1.contents.0	Twenty-Five Thousand Lines — Toh 9 · T 223
+mahayana/tripitaka.baskets.0.sections.1.contents.1	Eight Thousand Lines — Toh 12 · T 224, first put into Chinese in 179 CE
+mahayana/tripitaka.baskets.0.sections.1.contents.2	The Diamond Sūtra (Vajracchedikā) — Toh 16 · T 235
+mahayana/tripitaka.baskets.0.sections.1.contents.3	The Heart Sūtra — Toh 21 · T 251
 mahayana/tripitaka.baskets.0.sections.2.name	Ornaments of the Buddhas
-mahayana/tripitaka.baskets.0.sections.2.native	Buddhāvataṃsaka · Toh 44
+mahayana/tripitaka.baskets.0.sections.2.native	Buddhāvataṃsaka · Toh 44 · T 278–309
 mahayana/tripitaka.baskets.0.sections.2.origin	mahayana
-mahayana/tripitaka.baskets.0.sections.2.description	The single great Flower Ornament Sūtra, a Buddha's vision of reality in which all worlds interpenetrate and Vairocana pervades every atom. The cosmic scale of Mahāyāna buddhology gathered in one enormous text.
+mahayana/tripitaka.baskets.0.sections.2.description	The single great Flower Ornament Sūtra, a Buddha’s vision of reality in which all worlds interpenetrate and Vairocana pervades every atom. The cosmic scale of Mahāyāna buddhology gathered in one enormous text. In China a whole school, the Huayan, took its name and its outlook from it.
+mahayana/tripitaka.baskets.0.sections.2.contents.0	The Ten Bhūmis (Daśabhūmika) — Toh 44, chapter 31
+mahayana/tripitaka.baskets.0.sections.2.contents.1	The Stem Array (Gaṇḍavyūha), the pilgrimage of Sudhana — Toh 44, chapter 45
 mahayana/tripitaka.baskets.0.sections.3.name	Heap of Jewels
-mahayana/tripitaka.baskets.0.sections.3.native	Ratnakūṭa · Toh 45–93
+mahayana/tripitaka.baskets.0.sections.3.native	Ratnakūṭa · Toh 45–93 · T 310–373
 mahayana/tripitaka.baskets.0.sections.3.origin	mahayana
 mahayana/tripitaka.baskets.0.sections.3.description	A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes — the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind — collected under one heading.
+mahayana/tripitaka.baskets.0.sections.3.contents.0	The Array of Amitābha (the longer Sukhāvatīvyūha) — Toh 49 · T 360
 mahayana/tripitaka.baskets.0.sections.4.name	General Sūtra Section
-mahayana/tripitaka.baskets.0.sections.4.native	Sūtra · Toh 94–359
+mahayana/tripitaka.baskets.0.sections.4.native	Sūtra · Toh 94–359 · T 262–277, 374–847
 mahayana/tripitaka.baskets.0.sections.4.origin	mahayana
-mahayana/tripitaka.baskets.0.sections.4.description	The largest section: several hundred discourses that fall under no other heading, among them the Play in Full (Lalitavistara), the Golden Light and the Nirvāṇa Sūtra, alongside countless shorter teachings.
+mahayana/tripitaka.baskets.0.sections.4.description	The largest section: several hundred discourses that fall under no other heading. The Chinese canon arranges them differently, giving the Lotus and the Nirvāṇa divisions of their own. One great sūtra is missing from this section. The Kangyur places the Golden Light among the Action Tantras (Toh 555–557), while the Chinese canon keeps it with the collected sūtras (T 663–665). Its longest Tibetan version was made chiefly from the Chinese of the pilgrim Yijing.
+mahayana/tripitaka.baskets.0.sections.4.contents.0	The Play in Full (Lalitavistara) — Toh 95 · T 187
+mahayana/tripitaka.baskets.0.sections.4.contents.1	Unraveling the Intent (Saṃdhinirmocana) — Toh 106 · T 676
+mahayana/tripitaka.baskets.0.sections.4.contents.2	The Descent into Laṅka (Laṅkāvatāra) — Toh 107 · T 670–672
+mahayana/tripitaka.baskets.0.sections.4.contents.3	The White Lotus of the Good Dharma (Lotus Sūtra) — Toh 113 · T 262
+mahayana/tripitaka.baskets.0.sections.4.contents.4	The Display of the Pure Land of Sukhāvatī (the shorter Sukhāvatīvyūha) — Toh 115 · T 366
+mahayana/tripitaka.baskets.0.sections.4.contents.5	The Great Parinirvāṇa — Toh 119–120 · T 374
+mahayana/tripitaka.baskets.0.sections.4.contents.6	The Teaching of Vimalakīrti — Toh 176 · T 475
+mahayana/tripitaka.baskets.0.sections.4.contents.7	The Contemplation of the Buddha of Limitless Life — T 365, preserved only in Chinese
 mahayana/tripitaka.baskets.1.name	Vinaya Piṭaka
 mahayana/tripitaka.baskets.1.native	The basket of discipline
+mahayana/tripitaka.baskets.1.art	basket-vinaya
 mahayana/tripitaka.baskets.1.origin	sravaka
 mahayana/tripitaka.baskets.1.description	The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages — the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.
 mahayana/tripitaka.baskets.1.sections.0.name	Theravāda Vinaya
@@ -315,21 +682,55 @@ mahayana/tripitaka.baskets.1.sections.0.contents.1	Bhikkhunī Vibhaṅga — nun
 mahayana/tripitaka.baskets.1.sections.0.contents.2	Khandhakas — monastic procedures
 mahayana/tripitaka.baskets.1.sections.0.contents.3	Parivāra — summaries and analyses
 mahayana/tripitaka.baskets.1.sections.1.name	Mūlasarvāstivāda Vinaya
-mahayana/tripitaka.baskets.1.sections.1.native	The North Indian recension · Toh 1–7
+mahayana/tripitaka.baskets.1.sections.1.native	The North Indian recension · Toh 1–7 · T 1442–1459
 mahayana/tripitaka.baskets.1.sections.1.origin	sravaka
-mahayana/tripitaka.baskets.1.sections.1.description	The most extensive Vinaya to survive — at eighteen volumes it surpasses even the Theravāda recension. These seven texts open the Kangyur, setting out the vows, ordination and communal life the Buddha laid down for monks and nuns, and they govern ordination in Tibet, the Himalayas and Mongolia.
+mahayana/tripitaka.baskets.1.sections.1.description	The most extensive Vinaya to survive, surpassing even the Theravāda recension. It opens the Kangyur as Toh 1 to 7 and fills thirteen volumes of the Degé edition; the first text alone has seventeen chapters. Tibetans group it into four scriptural divisions: the chapters on communal life, the account of how each vow arose, the minor matters, and the ultimate section. The Prātimokṣa Sūtras, the vows themselves as recited every fortnight, stand beside them. This Vinaya governs ordination in Tibet, the Himalayas and Mongolia. Yijing, who studied it in India, put much of it into Chinese as well.
+mahayana/tripitaka.baskets.1.sections.1.contents.0	Chapters on Monastic Discipline (Vinayavastu) — Toh 1 · T 1444–1450
+mahayana/tripitaka.baskets.1.sections.1.contents.1	The Prātimokṣa Sūtras — Toh 2 for monks, Toh 4 for nuns · T 1454–1455
+mahayana/tripitaka.baskets.1.sections.1.contents.2	Detailed Explanations (Vinayavibhaṅga) — Toh 3 for monks, Toh 5 for nuns · T 1442–1443
+mahayana/tripitaka.baskets.1.sections.1.contents.3	Minor Matters (Vinayakṣudrakavastu) — Toh 6 · T 1451
+mahayana/tripitaka.baskets.1.sections.1.contents.4	The Ultimate Section (Vinayottaragrantha) — Toh 7, incomplete, and Toh 7a, complete · part in T 1452
+mahayana/tripitaka.baskets.1.sections.1.chapters.label	The seventeen chapters of Toh 1
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.0	Going Forth (Pravrajyāvastu) · T 1444
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.1	The Restoration Rite (Poṣadhavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.2	Lifting Restrictions (Pravāraṇāvastu) · T 1446
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.3	The Rains (Varṣāvastu) · T 1445
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.4	Leather (Carmavastu) · T 1447
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.5	Medicines (Bhaiṣajyavastu) · T 1448
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.6	On the Robes (Cīvaravastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.7	On Turning Cloth into Robes (Kaṭhinavastu) · T 1449
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.8	On the Monks of Kauśāmbī (Kośāmbakavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.9	On Formal Acts (Karmavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.10	On a Group of Troublesome Monks (Pāṇḍulohitakavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.11	On Types of Person (Pudgalavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.12	On Penitents (Pārivāsikavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.13	On Suspending the Restoration Rites (Poṣadhasthāpanavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.14	On Shelter (Śayanāsanavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.15	On Disputes (Adhikaraṇavastu)
+mahayana/tripitaka.baskets.1.sections.1.chapters.items.16	On Schisms in the Saṅgha (Saṅghabhedavastu) · T 1450
+mahayana/tripitaka.baskets.1.sections.1.links.0.label	Read Toh 1–7 at 84000 →
+mahayana/tripitaka.baskets.1.sections.1.links.0.url	https://84000.co/canon/discipline
 mahayana/tripitaka.baskets.1.sections.2.name	Dharmaguptaka Vinaya
-mahayana/tripitaka.baskets.1.sections.2.native	The North Indian recension · Sifen lü, the ‘Four-Part Vinaya’
+mahayana/tripitaka.baskets.1.sections.2.native	The North Indian recension · Sifen lü 四分律, the ‘Four-Part Vinaya’ · T 1428
 mahayana/tripitaka.baskets.1.sections.2.origin	sravaka
-mahayana/tripitaka.baskets.1.sections.2.description	The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan.
+mahayana/tripitaka.baskets.1.sections.2.description	The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.
+mahayana/tripitaka.baskets.1.sections.2.links.0.label	On the bodhisattva precepts →
+mahayana/tripitaka.baskets.1.sections.2.links.0.url	teachings.html
+mahayana/tripitaka.baskets.1.sections.3.name	Vinayas Preserved in Chinese
+mahayana/tripitaka.baskets.1.sections.3.native	T 1421, 1425, 1435
+mahayana/tripitaka.baskets.1.sections.3.origin	sravaka
+mahayana/tripitaka.baskets.1.sections.3.description	The Chinese canon also keeps the complete Vinayas of three schools whose ordination lines have ended. Faxian went to India in search of Vinaya texts, and he helped translate the Mahāsāṃghika code after his return.
+mahayana/tripitaka.baskets.1.sections.3.contents.0	Mahīśāsaka, the ‘Five-Part Vinaya’ — T 1421
+mahayana/tripitaka.baskets.1.sections.3.contents.1	Mahāsāṃghika — T 1425
+mahayana/tripitaka.baskets.1.sections.3.contents.2	Sarvāstivāda, the ‘Ten Recitations’ — T 1435
 mahayana/tripitaka.baskets.2.name	Abhidharma Piṭaka & Śāstras
 mahayana/tripitaka.baskets.2.native	The basket of higher doctrine
-mahayana/tripitaka.baskets.2.origin	sravaka
-mahayana/tripitaka.baskets.2.description	The analytic basket, grown outward: to the seven early books the Mahāyāna adds the whole treatise literature of the Indian masters.
-mahayana/tripitaka.baskets.2.sections.0.name	The Seven Books
-mahayana/tripitaka.baskets.2.sections.0.native	Theravāda Abhidhamma
+mahayana/tripitaka.baskets.2.art	basket-abhidharma
+mahayana/tripitaka.baskets.2.description	The analytic basket, grown outward. Tibetan teachers call the treatises of the Śrāvakayāna the lower Abhidharma and those of the Mahāyāna the higher Abhidharma. The whole of the Tengyur, the ‘translated treatises’ of the Indian masters, is gathered here, together with its Chinese counterparts.
+mahayana/tripitaka.baskets.2.sections.0.name	The Seven Books of the Theravāda
+mahayana/tripitaka.baskets.2.sections.0.native	Theravāda Abhidhamma · Pali
 mahayana/tripitaka.baskets.2.sections.0.origin	sravaka
-mahayana/tripitaka.baskets.2.sections.0.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.
+mahayana/tripitaka.baskets.2.sections.0.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, drawing out what the suttas teach.
 mahayana/tripitaka.baskets.2.sections.0.contents.0	Dhammasaṅgaṇī
 mahayana/tripitaka.baskets.2.sections.0.contents.1	Vibhaṅga
 mahayana/tripitaka.baskets.2.sections.0.contents.2	Dhātukathā
@@ -337,10 +738,53 @@ mahayana/tripitaka.baskets.2.sections.0.contents.3	Puggalapaññatti
 mahayana/tripitaka.baskets.2.sections.0.contents.4	Kathāvatthu
 mahayana/tripitaka.baskets.2.sections.0.contents.5	Yamaka
 mahayana/tripitaka.baskets.2.sections.0.contents.6	Paṭṭhāna
-mahayana/tripitaka.baskets.2.sections.1.name	The Śāstras
-mahayana/tripitaka.baskets.2.sections.1.native	Tengyur — the translated treatises
-mahayana/tripitaka.baskets.2.sections.1.origin	mahayana
-mahayana/tripitaka.baskets.2.sections.1.description	The treatises and commentaries of the great Indian masters — Nāgārjuna, Asaṅga, Vasubandhu and their heirs — which Tibet gathered as the Tengyur, the "translated treatises". Here the higher doctrine grows into the Madhyamaka and Yogācāra corpora.
+mahayana/tripitaka.baskets.2.sections.1.name	Lower Abhidharma
+mahayana/tripitaka.baskets.2.sections.1.native	mngon pa ’og ma · Toh 4086–4103 · T 1536–1563
+mahayana/tripitaka.baskets.2.sections.1.origin	sravaka
+mahayana/tripitaka.baskets.2.sections.1.description	The Tibetan name for the Abhidharma of the Śrāvakayāna as a whole. In Tibet and China this meant above all the Sarvāstivāda, who had seven books of their own. All seven survive in full only in Chinese; the Tengyur keeps part of one. Vasubandhu’s Treasury gathers the system into a single work, and it has been the main Abhidharma textbook of the Tibetan colleges since the fifteenth century.
+mahayana/tripitaka.baskets.2.sections.1.contents.0	Saṅgītiparyāya — T 1536
+mahayana/tripitaka.baskets.2.sections.1.contents.1	Dharmaskandha — T 1537
+mahayana/tripitaka.baskets.2.sections.1.contents.2	Prajñaptiśāstra — T 1538 · part in Toh 4086–4088
+mahayana/tripitaka.baskets.2.sections.1.contents.3	Vijñānakāya — T 1539
+mahayana/tripitaka.baskets.2.sections.1.contents.4	Dhātukāya — T 1540
+mahayana/tripitaka.baskets.2.sections.1.contents.5	Prakaraṇapāda — T 1541–1542
+mahayana/tripitaka.baskets.2.sections.1.contents.6	Jñānaprasthāna — T 1543–1544
+mahayana/tripitaka.baskets.2.sections.1.contents.7	Mahāvibhāṣā, the great commentary — T 1545
+mahayana/tripitaka.baskets.2.sections.1.contents.8	The Treasury of Abhidharma (Abhidharmakośa), Vasubandhu — Toh 4089–4090 · T 1558–1559
+mahayana/tripitaka.baskets.2.sections.2.name	Higher Abhidharma
+mahayana/tripitaka.baskets.2.sections.2.native	mngon pa gong ma · Toh 3786–4085 · T 1564–1627
+mahayana/tripitaka.baskets.2.sections.2.origin	mahayana
+mahayana/tripitaka.baskets.2.sections.2.description	The Tibetan name for the treatises of the Mahāyāna as a whole: the Middle Way of Nāgārjuna and his heirs as much as the Yogācāra of Asaṅga and Vasubandhu. China received the same two traditions. ‘There are but two kinds of the so-called Mahāyāna,’ wrote Yijing in the record he sent home in 692. ‘First, the Mādhyamika; second, the Yoga.’
+mahayana/tripitaka.baskets.2.sections.2.contents.0	Perfection of Wisdom treatises — Toh 3786–3823
+mahayana/tripitaka.baskets.2.sections.2.contents.1	Middle Way (Madhyamaka) — Toh 3824–3980 · T 1564–1578
+mahayana/tripitaka.baskets.2.sections.2.contents.2	Nāgārjuna, Fundamental Treatise on the Middle Way — Toh 3824 · T 1564
+mahayana/tripitaka.baskets.2.sections.2.contents.3	Sūtra commentary — Toh 3981–4019
+mahayana/tripitaka.baskets.2.sections.2.contents.4	Mind Only (Yogācāra) — Toh 4020–4085 · T 1579–1627
+mahayana/tripitaka.baskets.2.sections.2.contents.5	The Levels of Spiritual Practice (Yogācārabhūmi) — Toh 4035 · T 1579
+mahayana/tripitaka.baskets.2.sections.2.contents.6	Asaṅga, Compendium of Abhidharma (Abhidharmasamuccaya) — Toh 4049 · T 1605
+mahayana/tripitaka.baskets.2.sections.2.citation	Yijing, A Record of the Buddhist Religion, trans. Takakusu (1896), p. 15
+mahayana/tripitaka.baskets.2.sections.3.name	The Wider Tengyur
+mahayana/tripitaka.baskets.2.sections.3.native	bstan ’gyur — the translated treatises
+mahayana/tripitaka.baskets.2.sections.3.origin	mahayana
+mahayana/tripitaka.baskets.2.sections.3.description	The rest of the treatise collection: hymns of praise, manuals of Vinaya, tales of the Buddha’s previous lives, letters of advice, logic, and the arts and sciences.
+mahayana/tripitaka.baskets.2.sections.3.contents.0	Praises — Toh 1109–1179
+mahayana/tripitaka.baskets.2.sections.3.contents.1	Vinaya treatises — Toh 4104–4149
+mahayana/tripitaka.baskets.2.sections.3.contents.2	The Buddha’s previous lives — Toh 4150–4157
+mahayana/tripitaka.baskets.2.sections.3.contents.3	Epistles — Toh 4158–4202
+mahayana/tripitaka.baskets.2.sections.3.contents.4	Logic and epistemology — Toh 4203–4268
+mahayana/tripitaka.baskets.2.sections.3.contents.5	Language, medicine, the arts and sciences — Toh 4269–4464
+mahayana/tripitaka.baskets.2.sections.4.name	Chinese Treatises and Schools
+mahayana/tripitaka.baskets.2.sections.4.native	T 1693–2025
+mahayana/tripitaka.baskets.2.sections.4.origin	mahayana
+mahayana/tripitaka.baskets.2.sections.4.description	The Chinese canon does not stop at translation. It also gathers what Chinese masters wrote: commentaries on the sūtras, and the works of the Vinaya, Tiantai, Huayan, Pure Land and Chan traditions.
+mahayana/tripitaka.baskets.2.sections.4.contents.0	Vinaya — Daoxuan’s commentary on the Four-Part Vinaya, T 1804
+mahayana/tripitaka.baskets.2.sections.4.contents.1	Tiantai — Zhiyi, The Great Calming and Contemplation, T 1911
+mahayana/tripitaka.baskets.2.sections.4.contents.2	Huayan — Fazang, Treatise on the Five Teachings, T 1866
+mahayana/tripitaka.baskets.2.sections.4.contents.3	Pure Land — Shandao’s commentary on the Contemplation Sūtra, T 1753; Tanluan, T 1819; Daochuo, T 1958
+mahayana/tripitaka.baskets.2.sections.4.contents.4	Chan — The Platform Sūtra of the Sixth Patriarch, T 2008; The Blue Cliff Record, T 2003
+mahayana/tripitaka.baskets.2.sections.4.contents.5	Chan monastic life — Baizhang’s Rules of Purity, in the Yuan-dynasty recension, T 2025
+mahayana/tripitaka.baskets.2.sections.4.links.0.label	On Chan and Pure Land practice →
+mahayana/tripitaka.baskets.2.sections.4.links.0.url	teachings.html
 mahayana/tripitaka.next.mode	vajrayana
 mahayana/tripitaka.next.label	A fourth basket — the Vidyādhara Piṭaka, the tantric word of the Buddha — is revealed in Vajrayāna mode.
 shared/marks-base.major.0.name	Feet with level tread
@@ -655,21 +1099,45 @@ sravaka/landing.sections.3.heading	Under the Bodhi tree
 sravaka/landing.sections.3.body	At Uruvelā he found delightful country by a clear-flowing river and sat down, resolved. Being himself subject to birth he sought and reached the unborn; subject to death, he reached the deathless. 'Knowledge and vision arose in me: my release is unshakeable, this is my last birth, there is now no further becoming.' What he had found was deep, hard to see, peaceful and subtle, beyond the reach of mere reasoning, to be known by the wise for themselves.
 sravaka/landing.sections.3.citation	Ariyapariyesanā Sutta (MN 26)
 sravaka/landing.sections.3.camera	full
+sravaka/landing.sections.3.door.href	deeds.html
+sravaka/landing.sections.3.door.art	leaf
+sravaka/landing.sections.3.door.label	The four great events of his life
 sravaka/landing.sections.4.eyebrow	The Teacher
 sravaka/landing.sections.4.heading	Setting the wheel in motion
 sravaka/landing.sections.4.body	He set the supreme Wheel of Dhamma rolling at Isipatana and taught across the rest of a long life, holding nothing back: 'I have taught the Dhamma without making any distinction between secret and public teachings; the Realized One has no closed fist of a tutor.' He named no successor. Instead he left his followers the teaching itself: 'Live as your own island, your own refuge, with the teaching as your refuge, and no other.'
 sravaka/landing.sections.4.citation	Mahāparinibbāna Sutta (DN 16)
 sravaka/landing.sections.4.camera	hands
+sravaka/landing.sections.4.door.href	teachings.html
+sravaka/landing.sections.4.door.art	wheel
+sravaka/landing.sections.4.door.label	What he taught, in seven sets
 sravaka/landing.sections.5.eyebrow	The Final Nibbāna
 sravaka/landing.sections.5.heading	All conditioned things are impermanent
 sravaka/landing.sections.5.body	At Kusinārā, lying between two sal trees, he gave his last words: 'Come now, mendicants, I say to you: conditions fall apart; persist with diligence.' Then, passing up and down through the meditative absorptions, he was fully quenched. As the earth shook, Sakka spoke the truth the Buddha had lived and taught: 'Conditions are impermanent, their nature is to rise and fall; having arisen, they cease — their stilling is blissful.'
 sravaka/landing.sections.5.citation	Mahāparinibbāna Sutta (DN 16)
 sravaka/landing.sections.5.camera	full
+sravaka/landing.sections.5.door.href	tripitaka.html
+sravaka/landing.sections.5.door.art	basket-sutra
+sravaka/landing.sections.5.door.label	The three baskets that keep his words
 sravaka/landing.sections.6.eyebrow	Recollecting Him
 sravaka/landing.sections.6.heading	Watch the Buddha watching you
 sravaka/landing.sections.6.body	The Buddha 'appeared as a human being on this earth' — he spoke and taught in human languages, and recollecting him remains a practice open to anyone: merely 'hearing the word Buddha, recollecting the name Buddha… far surpasses anything mundane that one can ever do.' The instruction is given with the very image before you — Śākyamuni 'seated under the Bodhi tree, on a seat of kuśa grass, his right hand touching the ground, his left hand in the meditation mudrā, his eyes fixed upon you, a faint smile on his lips.' Then simply 'watch the Buddha watching you.'
 sravaka/landing.sections.6.citation	Do Tulku Rinpoche, oral teaching on recollecting the Buddha
 sravaka/landing.sections.6.camera	eyes
+sravaka/landing.explore.0.page	marks
+sravaka/landing.explore.0.art	footprint
+sravaka/landing.explore.0.line	Thirty-two marks of a great being, and eighty minor ones
+sravaka/landing.explore.1.page	deeds
+sravaka/landing.explore.1.art	leaf
+sravaka/landing.explore.1.line	Four great events, from Lumbinī to Kusinārā
+sravaka/landing.explore.2.page	teachings
+sravaka/landing.explore.2.art	wheel
+sravaka/landing.explore.2.line	Thirty-seven wings to awakening, in seven sets
+sravaka/landing.explore.3.page	tripitaka
+sravaka/landing.explore.3.art	basket-sutra
+sravaka/landing.explore.3.line	The three baskets of the Pali Canon
+sravaka/landing.explore.4.page	travels
+sravaka/landing.explore.4.art	route
+sravaka/landing.explore.4.line	Nine places, from Sri Lanka to China
 sravaka/marks.intro	The thirty-two marks of a great man (mahāpurisalakkhaṇa) as taught in the Lakkhana Sutta (DN 30), each the result of past kamma. The eighty minor marks follow the Milindaṭīkā.
 sravaka/marks.source	Lakkhana Sutta (DN 30); Milindaṭīkā (eighty minor marks)
 sravaka/marks.major.1.description	He sets his foot down evenly, lifts it evenly, and touches the ground evenly with the whole sole.
@@ -984,27 +1452,243 @@ sravaka/teachings.system.url	https://suttacentral.net/dn16
 sravaka/teachings.system.note	the Buddha's own summary of his teaching in DN 16
 sravaka/teachings.sections.0.heading	Four Establishments of Mindfulness
 sravaka/teachings.sections.0.native	cattāro satipaṭṭhānā
-sravaka/teachings.sections.0.body	A mendicant meditates by observing an aspect of the body, then of feelings, then of the mind, then of principles — keen, aware and mindful, having put aside covetousness and displeasure for the world. This fourfold mindfulness is the ground the Buddha returned to when he told Ānanda to live as 'your own island', making the teaching a refuge through direct, present observation rather than belief.
+sravaka/teachings.sections.0.art	island
+sravaka/teachings.sections.0.body.0	A mendicant meditates by observing an aspect of the body, then of feelings, then of the mind, then of principles: keen, aware and mindful, having put aside covetousness and displeasure for the world. The Buddha calls the four ‘the path to convergence’. Their purpose is ‘to purify sentient beings, to get past sorrow and crying, to make an end of pain and sadness, to discover the system, and to realize extinguishment’.
+sravaka/teachings.sections.0.body.1	The promise that goes with them is direct. Whoever develops them for seven years, or even for seven days, can expect one of two results: ‘enlightenment in this very life, or if there’s residue left behind, non-return’.
+sravaka/teachings.sections.0.body.2	He came back to them near the end of his life. After recovering from an illness, he told Ānanda to live ‘as your own island, your own refuge, with no other refuge’, and explained that this is done through the same four practices. Other discourses add pictures of their own. A quail is safe from the hawk only among the clods of its ploughed field. And someone made to carry a bowl brim-full of oil between a crowd and a famous dancer, with a swordsman at their back, would not look away from it for a moment.
+sravaka/teachings.sections.0.contents.0	Body: breathing, postures, everyday movements, the parts of the body, the elements, and a corpse’s decay in the charnel ground
+sravaka/teachings.sections.0.contents.1	Feelings: pleasant, painful and neutral
+sravaka/teachings.sections.0.contents.2	Mind: with or without greed, hate and delusion; scattered or immersed; freed or not yet freed
+sravaka/teachings.sections.0.contents.3	Principles: the hindrances, the aggregates, the sense fields, the awakening factors and the four truths
+sravaka/teachings.sections.0.citation	MN 10; DN 16; SN 47.6; SN 47.20, trans. Bhikkhu Sujato
+sravaka/teachings.sections.0.links.0.label	Read MN 10 →
+sravaka/teachings.sections.0.links.0.url	https://suttacentral.net/mn10/en/sujato
+sravaka/teachings.sections.0.links.1.label	The bowl of oil, SN 47.20 →
+sravaka/teachings.sections.0.links.1.url	https://suttacentral.net/sn47.20/en/sujato
 sravaka/teachings.sections.1.heading	Four Right Efforts
 sravaka/teachings.sections.1.native	cattāro sammappadhānā
-sravaka/teachings.sections.1.body	The effort that guards and grows the mind: to prevent unwholesome states that have not yet arisen, to abandon those that have, to arouse wholesome states not yet arisen, and to maintain and mature those already present. It is right effort seen up close — a steady, deliberate tending of what the heart takes up and what it lets fall away.
+sravaka/teachings.sections.1.art	harp
+sravaka/teachings.sections.1.body.0	The effort that guards and grows the mind: to prevent unwholesome states that have not yet arisen, to abandon those that have, to arouse wholesome states not yet arisen, and to maintain and mature those already present. It is right effort seen up close, a steady tending of what the heart takes up and what it lets fall away.
+sravaka/teachings.sections.1.body.1	Effort can be too much as well as too little. Soṇa, one of the most energetic of the monks, was close to giving up the training. The Buddha reminded him of the harp he used to play. It was resonant only when its strings were ‘neither too tight nor too slack, but fixed at an even tension’. In the same way, ‘when energy is too forceful it leads to restlessness. When energy is too slack it leads to laziness.’
+sravaka/teachings.sections.1.body.2	Another discourse names the four as the efforts ‘to restrain, to give up, to develop, and to preserve’, and gives each its own field of work:
+sravaka/teachings.sections.1.contents.0	To restrain: guarding the senses, so that sights, sounds and thoughts are not seized upon
+sravaka/teachings.sections.1.contents.1	To give up: not tolerating a sensual, malicious or cruel thought once it has arisen
+sravaka/teachings.sections.1.contents.2	To develop: growing the seven factors of awakening
+sravaka/teachings.sections.1.contents.3	To preserve: looking after a subject of meditation that has become a good basis for immersion
+sravaka/teachings.sections.1.citation	SN 45.8; AN 4.14; AN 6.55, trans. Bhikkhu Sujato
+sravaka/teachings.sections.1.links.0.label	Restraint, AN 4.14 →
+sravaka/teachings.sections.1.links.0.url	https://suttacentral.net/an4.14/en/sujato
+sravaka/teachings.sections.1.links.1.label	Soṇa and the harp, AN 6.55 →
+sravaka/teachings.sections.1.links.1.url	https://suttacentral.net/an6.55/en/sujato
 sravaka/teachings.sections.2.heading	Four Bases of Spiritual Power
 sravaka/teachings.sections.2.native	cattāro iddhipādā
-sravaka/teachings.sections.2.body	Four bases on which meditative power is built: enthusiasm (chanda), energy (viriya), mind (citta) and inquiry (vīmaṃsā), each yoked to immersion and active effort. The Buddha told Ānanda that one who had fully developed these four could, if asked, remain for an age; he had developed them completely, and named them among the things to cultivate so that the teaching would last.
+sravaka/teachings.sections.2.art	flight
+sravaka/teachings.sections.2.body.0	Four bases on which meditative power is built: enthusiasm (chanda), energy (viriya), mind (citta) and inquiry (vīmaṃsā), each joined to immersion and active effort. Each has to be kept even. ‘My enthusiasm won’t be too lax or too tense’, the meditator reflects. ‘And it’ll be neither constricted internally nor scattered externally.’
+sravaka/teachings.sections.2.body.1	The discourses are vivid about what can follow: ‘flying cross-legged through the sky like a bird; touching and stroking with the hand the sun and moon’. The list does not stop at wonders, though. It goes on to the recollection of past lives, and it ends with freedom through ‘the ending of defilements’.
+sravaka/teachings.sections.2.body.2	A brahmin named Uṇṇābha saw a problem here: how can desire be given up by means of desire? Ānanda asked whether he had ever wanted to walk to the park. He had, and once he arrived the wish was gone. The wish for perfection fades in the same way, when perfection is reached.
+sravaka/teachings.sections.2.body.3	Near the end of his life the Buddha told Ānanda that whoever has developed the four may, if they wish, ‘live for the proper lifespan or what’s left of it’ (the Pali word, kappa, is often translated ‘aeon’). He had developed them completely himself, and he named them among the things to be practised so that the teaching would last.
+sravaka/teachings.sections.2.citation	SN 51.20; SN 51.11; SN 51.15; DN 16, trans. Bhikkhu Sujato
+sravaka/teachings.sections.2.links.0.label	Analysis of the bases, SN 51.20 →
+sravaka/teachings.sections.2.links.0.url	https://suttacentral.net/sn51.20/en/sujato
+sravaka/teachings.sections.2.links.1.label	The walk to the park, SN 51.15 →
+sravaka/teachings.sections.2.links.1.url	https://suttacentral.net/sn51.15/en/sujato
 sravaka/teachings.sections.3.heading	Five Faculties
 sravaka/teachings.sections.3.native	pañca indriyāni
-sravaka/teachings.sections.3.body	Five faculties that, developed and balanced, ripen into awakening: faith (saddhā), energy (viriya), mindfulness (sati), immersion (samādhi) and wisdom (paññā). Faith gives momentum and wisdom gives sight; mindfulness holds the two in balance. Tuned to one another, they carry a practitioner from first confidence through to liberating knowledge.
+sravaka/teachings.sections.3.art	roof
+sravaka/teachings.sections.3.body.0	Five faculties that, developed and balanced, ripen into awakening. Faith gives momentum and wisdom gives sight. Tuned to one another, they carry a practitioner from first confidence through to liberating knowledge.
+sravaka/teachings.sections.3.body.1	Wisdom has a special place among them. In a house, the rafters are not steady until the roof peak has been lifted into place; in the same way, the other four become ‘stable and fixed’ only when noble knowledge has arisen. And as the footprint of any walking creature fits inside an elephant’s, so wisdom is ‘the best of the steps that lead to awakening’.
+sravaka/teachings.sections.3.body.2	The commentator Buddhaghosa explains how to balance them. Faith is paired with wisdom, and energy with immersion. Strong faith with weak wisdom trusts without grounds; strong wisdom with weak faith turns to cunning, and is as hard to cure as a sickness caused by medicine. Only mindfulness can never be too strong. It is wanted everywhere, ‘as a seasoning of salt in all sauces’.
+sravaka/teachings.sections.3.contents.0	Faith (saddhā): confidence in the Buddha’s awakening
+sravaka/teachings.sections.3.contents.1	Energy (viriya): giving up the unskilful and taking up the skilful, without slacking off
+sravaka/teachings.sections.3.contents.2	Mindfulness (sati): keen attention, with the power to recall what was said and done long ago
+sravaka/teachings.sections.3.contents.3	Immersion (samādhi): a unified mind, and the four absorptions
+sravaka/teachings.sections.3.contents.4	Wisdom (paññā): insight into arising and passing away, and into the four truths
+sravaka/teachings.sections.3.citation	SN 48.10; SN 48.52; SN 48.54, trans. Bhikkhu Sujato; Buddhaghosa, Visuddhimagga IV.45–49, trans. Bhikkhu Ñāṇamoli
+sravaka/teachings.sections.3.links.0.label	The five defined, SN 48.10 →
+sravaka/teachings.sections.3.links.0.url	https://suttacentral.net/sn48.10/en/sujato
+sravaka/teachings.sections.3.links.1.label	The roof peak, SN 48.52 →
+sravaka/teachings.sections.3.links.1.url	https://suttacentral.net/sn48.52/en/sujato
+sravaka/teachings.sections.3.links.2.label	The Path of Purification (PDF) →
+sravaka/teachings.sections.3.links.2.url	https://www.accesstoinsight.org/lib/authors/nanamoli/PathofPurification2011.pdf
 sravaka/teachings.sections.4.heading	Five Powers
 sravaka/teachings.sections.4.native	pañca balāni
-sravaka/teachings.sections.4.body	The same five — faith, energy, mindfulness, immersion and wisdom — but now grown so firm that their opposites can no longer shake them. As faculties they are still being cultivated; as powers they have become unshakeable, no longer overturned by doubt, laziness, forgetfulness, distraction or confusion. The list names one set of strengths twice, at two depths of maturity.
+sravaka/teachings.sections.4.art	mountain
+sravaka/teachings.sections.4.body.0	The same five, faith, energy, mindfulness, immersion and wisdom, now grown so firm that their opposites cannot shake them. Buddhaghosa draws the line this way: as faculties they overcome faithlessness, idleness, negligence, distraction and confusion; as powers they cannot be overcome by them.
+sravaka/teachings.sections.4.body.1	Are they two lists, then, or one? At Sāketa the Buddha raised the question himself. Picture a river with an island in the middle. Look at the water east and west of the island, and there is one stream; look to the north and south, and there are two. Just so, ‘the faculty of faith is the power of faith, and the power of faith is the faculty of faith’, and likewise for the other four.
+sravaka/teachings.sections.4.body.2	Soṇa, once his own training was complete, gave an image of a mind that nothing overcomes: ‘a mountain that was one solid mass of rock, without cracks or holes’. Storms may come at it from all four quarters, and it does not tremble.
+sravaka/teachings.sections.4.body.3	Where should each power be looked for? One short discourse answers:
+sravaka/teachings.sections.4.contents.0	Faith: in the four factors of stream-entry
+sravaka/teachings.sections.4.contents.1	Energy: in the four right efforts
+sravaka/teachings.sections.4.contents.2	Mindfulness: in the four kinds of mindfulness meditation
+sravaka/teachings.sections.4.contents.3	Immersion: in the four absorptions
+sravaka/teachings.sections.4.contents.4	Wisdom: in the four noble truths
+sravaka/teachings.sections.4.citation	SN 48.43; AN 5.15; AN 6.55, trans. Bhikkhu Sujato; Visuddhimagga XXII.37
+sravaka/teachings.sections.4.links.0.label	The river and the island, SN 48.43 →
+sravaka/teachings.sections.4.links.0.url	https://suttacentral.net/sn48.43/en/sujato
+sravaka/teachings.sections.4.links.1.label	Where to see the powers, AN 5.15 →
+sravaka/teachings.sections.4.links.1.url	https://suttacentral.net/an5.15/en/sujato
 sravaka/teachings.sections.5.heading	Seven Factors of Awakening
 sravaka/teachings.sections.5.native	satta bojjhaṅgā
-sravaka/teachings.sections.5.body	Seven factors that unfold towards awakening: mindfulness, investigation of principles, energy, rapture, tranquillity, immersion and equanimity. Mindfulness watches; investigation examines what it finds; energy sustains the work; rapture and tranquillity refine it; immersion gathers the mind; equanimity holds it even. The Buddha named their cultivation as a mark of a community that can expect growth and not decline.
+sravaka/teachings.sections.5.art	fire
+sravaka/teachings.sections.5.body.0	Mindfulness, investigation of principles, energy, rapture, tranquillity, immersion and equanimity. Each grows out of the one before. Someone hears the teaching and keeps it in mind; they look into it with wisdom; their energy is roused, and rapture follows; body and mind become tranquil; the mind settles in immersion; and they watch over it with equanimity.
+sravaka/teachings.sections.5.body.1	They are also a set of tools, to be used at the right time. A sluggish mind is like a small fire: it needs the dry grass of investigation, energy and rapture. A restless mind is like a great blaze, and it is calmed by tranquillity, immersion and equanimity. ‘But mindfulness is always useful, I say.’
+sravaka/teachings.sections.5.body.2	The discourses tell of them as medicine too. When Mahākassapa lay gravely ill, the Buddha visited him and recited the seven factors, and he recovered. When the Buddha himself was ill, he asked Mahācunda to recite them, and he too got well. In his last months he named them among the things by which a community can expect growth, not decline.
+sravaka/teachings.sections.5.citation	SN 46.3; SN 46.53; SN 46.14; SN 46.16; DN 16, trans. Bhikkhu Sujato
+sravaka/teachings.sections.5.links.0.label	Fire, SN 46.53 →
+sravaka/teachings.sections.5.links.0.url	https://suttacentral.net/sn46.53/en/sujato
+sravaka/teachings.sections.5.links.1.label	How each leads to the next, SN 46.3 →
+sravaka/teachings.sections.5.links.1.url	https://suttacentral.net/sn46.3/en/sujato
 sravaka/teachings.sections.6.heading	The Noble Eightfold Path
 sravaka/teachings.sections.6.native	ariya aṭṭhaṅgika magga
-sravaka/teachings.sections.6.body	Right view and right intention; right speech, right action and right livelihood; right effort, right mindfulness and right immersion — wisdom, conduct and meditation trained as one. This path gathers up the other six sets and completes them. On his last night the Buddha told the wanderer Subhadda that wherever this path is found, there true ascetics are found, and that systems without it are empty of them.
+sravaka/teachings.sections.6.art	wheel
+sravaka/teachings.sections.6.body.0	The Buddha did not claim to have invented this path. He had found ‘an ancient path, an ancient route traveled by fully awakened Buddhas in the past’. He compared himself to someone who comes across an old road in the forest, follows it to a ruined city, and tells the king, who has the city rebuilt until it is full of people again.
+sravaka/teachings.sections.6.body.1	The nun Dhammadinnā sorted its eight parts into three trainings. Right speech, action and livelihood belong to ethics; right effort, mindfulness and immersion to meditation; right view and purpose to wisdom. The other six sets on this page find their place inside it.
+sravaka/teachings.sections.6.body.2	It is not walked alone. When Ānanda said that good friends are half of the spiritual life, the Buddha corrected him: ‘Good friends, companions, and associates are the whole of the spiritual life.’ On his last night he told the wanderer Subhadda that true ascetics are found wherever this path is found, and nowhere else.
+sravaka/teachings.sections.6.contents.0	Right view: knowing suffering, its origin, its cessation and the way to its cessation
+sravaka/teachings.sections.6.contents.1	Right purpose: renunciation, good will and harmlessness
+sravaka/teachings.sections.6.contents.2	Right speech: avoiding speech that is false, backbiting, harsh or nonsensical
+sravaka/teachings.sections.6.contents.3	Right action: not killing, not stealing, no unchastity
+sravaka/teachings.sections.6.contents.4	Right livelihood: giving up wrong ways of earning a living
+sravaka/teachings.sections.6.contents.5	Right effort: the four efforts above
+sravaka/teachings.sections.6.contents.6	Right mindfulness: the four establishments above
+sravaka/teachings.sections.6.contents.7	Right immersion: the four absorptions
+sravaka/teachings.sections.6.citation	SN 45.8; SN 12.65; MN 44; SN 45.2; DN 16, trans. Bhikkhu Sujato
+sravaka/teachings.sections.6.links.0.label	The path analysed, SN 45.8 →
+sravaka/teachings.sections.6.links.0.url	https://suttacentral.net/sn45.8/en/sujato
+sravaka/teachings.sections.6.links.1.label	The ancient city, SN 12.65 →
+sravaka/teachings.sections.6.links.1.url	https://suttacentral.net/sn12.65/en/sujato
 sravaka/teachings.epigraph.text	'All things follow causes and conditions… intention is supreme, motivation is supreme.'
 sravaka/teachings.epigraph.citation	The Buddha's teaching in a single line, as Do Tulku Rinpoche summarises it
+sravaka/travels.title	Where the Teaching Travelled
+sravaka/travels.intro	The early schools carried the Buddha’s discipline far beyond the Ganges plain. Each is named here by the Vinaya its monks kept. A Vinaya is not a vehicle: the same code could be kept by monks who studied the Śrāvakayāna, the Mahāyāna or both.
+sravaka/travels.places.0.name	Valabhī, Gujarat
+sravaka/travels.places.0.native	Valabhī — Saṃmitīya
+sravaka/travels.places.0.map	valabhi
+sravaka/travels.places.0.description.0	Valabhī was a rich trading city in western India, and the great centre of the Saṃmitīya. Xuanzang counted more than a hundred monasteries in the country and over six thousand monks, most of them of this school. Yijing confirms that no other school was as strong in the west.
+sravaka/travels.places.0.description.1	The Maitraka kings ruled here from the fifth century to the eighth. Twenty-six of their copper-plate charters record gifts to Buddhist monasteries. The kings paid for the upkeep, but nearly all the monasteries had been built by others: noble ladies, officials, merchants and learned monks. Several were for nuns. Once a year, Xuanzang says, King Dhruvapaṭu gave the monks robes, medicine and jewels for seven days, and then bought it all back at double the price.
+sravaka/travels.places.0.description.2	The Saṃmitīya held that there is a person (pudgala) who passes from life to life, though not a self. Other schools argued against them at length. They shared the city with the Mahāyāna: two of its great teachers, Guṇamati and Sthiramati, wrote their treatises here.
+sravaka/travels.places.0.citation	Xuanzang, Record of the Western Regions, fascicle XI; Yijing, Record, trans. Takakusu, General Introduction; Schmiedchen, ‘Monastic complexes for monks and nuns’ (2023); Wikipedia, ‘Saṃmitīya’
+sravaka/travels.places.0.links.0.label	Valabhī on the map →
+sravaka/travels.places.0.links.0.url	https://journey.middlewaymusings.com/places/valabhi/
+sravaka/travels.places.0.links.1.label	The monasteries of the Maitrakas →
+sravaka/travels.places.0.links.1.url	https://hal.science/hal-04137282v1
+sravaka/travels.places.0.links.2.label	The Saṃmitīya →
+sravaka/travels.places.0.links.2.url	https://en.wikipedia.org/wiki/Sa%E1%B9%83mit%C4%ABya
+sravaka/travels.places.1.name	Maharashtra, India
+sravaka/travels.places.1.native	Mahārāṣṭra — the first caves
+sravaka/travels.places.1.map	ajanta
+sravaka/travels.places.1.description.0	Monks of the Deccan cut their monasteries out of living rock. The oldest caves at Ajanta go back to the second or first century BCE: two halls of worship, and dwellings with small cells for the monks. There were no carved images of the Buddha in them yet. The monks paid homage to a stūpa, hewn from the same rock.
+sravaka/travels.places.1.description.1	By Xuanzang’s time the country had more than a hundred monasteries and over five thousand monks, who studied both the Śrāvakayāna and the Mahāyāna. He does not say which Vinaya they kept. The people were proud, he adds, and their king, Pulakeśin, was the one ruler Harṣa could not defeat.
+sravaka/travels.places.1.contents.0	Ajanta: thirty caves in a cliff above a river gorge. Caves 9, 10, 12, 13 and 15A belong to the first period, and their paintings already tell the Buddha’s past lives.
+sravaka/travels.places.1.contents.1	Kanheri, near Mumbai: caves cut from the first century to the tenth, close to the old trading ports of the coast.
+sravaka/travels.places.1.citation	Xuanzang, Record of the Western Regions, fascicle XI; Wikipedia, ‘Ajanta Caves’ and ‘Kanheri Caves’
+sravaka/travels.places.1.links.0.label	Mahārāṣṭra on the map →
+sravaka/travels.places.1.links.0.url	https://journey.middlewaymusings.com/places/maharashtra/
+sravaka/travels.places.1.links.1.label	The Ajanta caves →
+sravaka/travels.places.1.links.1.url	https://en.wikipedia.org/wiki/Ajanta_Caves
+sravaka/travels.places.1.links.2.label	The Kanheri caves →
+sravaka/travels.places.1.links.2.url	https://en.wikipedia.org/wiki/Kanheri_Caves
+sravaka/travels.places.2.name	Bengal
+sravaka/travels.places.2.native	Samataṭa · Karṇasuvarṇa — Sthavira, Saṃmitīya
+sravaka/travels.places.2.map	bengal
+sravaka/travels.places.2.description.0	Two of the old schools were strong in the Ganges delta. In Samataṭa, the low country by the sea around today’s Comilla, Xuanzang found more than thirty monasteries and over two thousand monks, ‘all of whom study the teachings of the Sthavira school’. In Karṇasuvarṇa, near Murshidabad, there were as many monks again, and they were Saṃmitīya.
+sravaka/travels.places.2.description.1	He tells how the Dharma came to Karṇasuvarṇa. A teacher from South India walked into the city with a copper belt around his waist and a lamp on his head. The belt kept his learning from bursting out, he said, and the lamp was for everyone who lived in the dark. Nobody dared debate with him until a quiet monk was fetched from the forest, who answered thirty thousand words with a few hundred. The king built the Red Clay Monastery (Raktamṛttikā) in his honour.
+sravaka/travels.places.2.contents.0	Tāmraliptī: the port for Sri Lanka and Sumatra. Faxian spent two years here copying sūtras and drawing images. Yijing landed here in 673.
+sravaka/travels.places.2.contents.1	Three monasteries near Karṇasuvarṇa took no milk curd, following a rule of Devadatta’s, more than a thousand years after his break with the Buddha.
+sravaka/travels.places.2.citation	Xuanzang, Record of the Western Regions, fascicle X; Faxian, Record of Buddhistic Kingdoms, chapter XXXVII; Yijing, Record, trans. Takakusu, General Introduction
+sravaka/travels.places.2.links.0.label	Samataṭa on the map →
+sravaka/travels.places.2.links.0.url	https://journey.middlewaymusings.com/places/samatata/
+sravaka/travels.places.2.links.1.label	Karṇasuvarṇa on the map →
+sravaka/travels.places.2.links.1.url	https://journey.middlewaymusings.com/places/karnasuvarna/
+sravaka/travels.places.2.links.2.label	Tāmraliptī on the map →
+sravaka/travels.places.2.links.2.url	https://journey.middlewaymusings.com/places/tamralipti/
+sravaka/travels.places.3.name	Sri Lanka
+sravaka/travels.places.3.native	Siṃhala — Theravāda Vinaya
+sravaka/travels.places.3.map	sri-lanka
+sravaka/travels.places.3.description.0	The island’s chronicles tell how Mahinda and Saṅghamittā, son and daughter of the emperor Aśoka, brought the Dharma here in the third century BCE. Xuanzang heard the same story in India, though there Mahinda was Aśoka’s brother. King Devānampiya Tissa founded the Mahāvihāra for the new community in his capital, Anurādhapura. In the first century BCE, the chronicles say, the Pali texts were written down at Aluvihāra so that they would not be lost. Buddhaghosa and Dhammapāla later wrote their commentaries at the Mahāvihāra.
+sravaka/travels.places.3.description.1	Faxian spent two years on the island early in the fifth century. He gives three thousand monks to the Mahāvihāra, five thousand to its rival, the Abhayagiri, and was told of some sixty thousand in the whole kingdom. The two monasteries differed in what they studied, not in their Vinaya: Yijing knew of a single Vinaya school on the island, the Sthavira.
+sravaka/travels.places.3.description.2	In the twelfth century King Parākramabāhu I united the orders under the Mahāvihāra, and the Theravāda of today descends from it. Its line spread through most of South-East Asia. When higher ordination had died out on the island, in the eighteenth century, monks from Thailand brought it back.
+sravaka/travels.places.3.contents.0	Mihintale: the hill where Mahinda lived. Faxian puts two thousand monks there.
+sravaka/travels.places.3.contents.1	The Bodhi tree: grown from a cutting that a king had sent for from India.
+sravaka/travels.places.3.contents.2	The Tooth: carried each year in procession to the Abhayagiri, where it was worshipped for ninety days.
+sravaka/travels.places.3.citation	Faxian, Record of Buddhistic Kingdoms, chapters XXXVIII–XL; Xuanzang, Record of the Western Regions, fascicle XI; Yijing, Record, trans. Takakusu, General Introduction; Wikipedia, ‘Buddhism in Sri Lanka’ and ‘Anuradhapura Maha Viharaya’
+sravaka/travels.places.3.links.0.label	Siṃhala on the map →
+sravaka/travels.places.3.links.0.url	https://journey.middlewaymusings.com/places/simhala/
+sravaka/travels.places.3.links.1.label	Buddhism in Sri Lanka →
+sravaka/travels.places.3.links.1.url	https://en.wikipedia.org/wiki/Buddhism_in_Sri_Lanka
+sravaka/travels.places.4.name	Bamiyan, Afghanistan
+sravaka/travels.places.4.native	Bāmīyāna — Lokottaravāda
+sravaka/travels.places.4.map	bamiyan
+sravaka/travels.places.4.description.0	High in the Snow Mountains, Xuanzang came to a kingdom with ‘several tens of monasteries with several thousand monks’. They followed the Lokottaravāda, a branch of the Mahāsāṃghika. He admired the people’s faith. Every five years the king gave away everything he had to the monks, himself included, and his officials had to buy him back.
+sravaka/travels.places.4.description.1	The two colossal Buddhas for which the valley is known point to the Mahāyāna. The larger is usually identified as Vairocana, the cosmic Buddha of the Avataṃsaka. They stood among monks who kept a Śrāvaka school’s Vinaya, and that was no contradiction. The school’s own name comes from lokottara, ‘supramundane’, and it taught that the Buddha’s nature was just that.
+sravaka/travels.places.4.description.2	Its library shows the same thing. The site of a Lokottaravāda monastery has been found here, with manuscripts on birch bark and palm leaf, and Mahāyāna sūtras are among them.
+sravaka/travels.places.4.contents.0	The Mahāvastu: this school’s life of the Buddha, which seems to have been part of its Vinaya. The Sanskrit text was preserved in the libraries of Nepal.
+sravaka/travels.places.4.citation	Xuanzang, Record of the Western Regions, fascicle I; Wikipedia, ‘Lokottaravāda’ and ‘Buddhas of Bamiyan’
+sravaka/travels.places.4.links.0.label	Bāmīyāna on the map →
+sravaka/travels.places.4.links.0.url	https://journey.middlewaymusings.com/places/bamiyana/
+sravaka/travels.places.4.links.1.label	The Lokottaravāda →
+sravaka/travels.places.4.links.1.url	https://en.wikipedia.org/wiki/Lokottarav%C4%81da
+sravaka/travels.places.4.links.2.label	The Buddhas of Bamiyan →
+sravaka/travels.places.4.links.2.url	https://en.wikipedia.org/wiki/Buddhas_of_Bamiyan
+sravaka/travels.places.5.name	Kucha and the northern oases, Xinjiang
+sravaka/travels.places.5.native	Kuci — Sarvāstivāda
+sravaka/travels.places.5.map	kucha
+sravaka/travels.places.5.description.0	Two roads skirt the Taklamakan desert, and Xuanzang saw both. Along the northern one, from Karashahr to Kashgar, he found the Sarvāstivāda in every kingdom. Faxian had come through more than two centuries before him. In one of these oases he met over four thousand monks, all of the Śrāvakayāna, whose rules were so strict that travellers from China were not prepared for them. To the south, in Khotan and Karghalik, the monks studied the Mahāyāna.
+sravaka/travels.places.5.description.1	Kucha was known for its music. It had ‘over one hundred monasteries with some five thousand monks’, who studied their Vinaya in the original Indian language. Two Buddha statues ninety feet high stood outside the west gate. Each autumn the whole country stopped work there for a holy season of precepts and teaching, and the monasteries brought out their images in a procession of decorated handcarts.
+sravaka/travels.places.5.description.2	Kumārajīva (344–413) was born here. He was ordained at twenty, studied the Sarvāstivāda Vinaya and also took up the Madhyamaka. A Chinese general carried him off when Kucha was conquered. From about 401 he led a team of translators in Chang’an, and the Lotus and Diamond sūtras are among their work.
+sravaka/travels.places.5.contents.0	Karashahr (Agni): more than ten monasteries and over two thousand monks.
+sravaka/travels.places.5.contents.1	Aksu (Bālukā): several tens of monasteries and more than a thousand monks.
+sravaka/travels.places.5.contents.2	Kashgar (Kasha): several hundred monasteries and over ten thousand monks. Many could recite the Tripiṭaka and the Mahāvibhāṣā, the great Sarvāstivāda commentary.
+sravaka/travels.places.5.contents.3	The Kizil Caves: 236 cave temples in a cliff west of Kucha, the earliest from around the year 300. Their paintings show the Buddha teaching, his past lives and his parinirvāṇa.
+sravaka/travels.places.5.citation	Xuanzang, Record of the Western Regions, fascicles I and XII; Faxian, Record of Buddhistic Kingdoms, chapter II; Wikipedia, ‘Kizil Caves’ and ‘Kumārajīva’
+sravaka/travels.places.5.links.0.label	Kuci on the map →
+sravaka/travels.places.5.links.0.url	https://journey.middlewaymusings.com/places/kuci/
+sravaka/travels.places.5.links.1.label	Kashgar on the map →
+sravaka/travels.places.5.links.1.url	https://journey.middlewaymusings.com/places/kasha/
+sravaka/travels.places.5.links.2.label	Karashahr on the map →
+sravaka/travels.places.5.links.2.url	https://journey.middlewaymusings.com/places/agni/
+sravaka/travels.places.5.links.3.label	The Kizil Caves →
+sravaka/travels.places.5.links.3.url	https://en.wikipedia.org/wiki/Kizil_Caves
+sravaka/travels.places.5.links.4.label	Kumārajīva →
+sravaka/travels.places.5.links.4.url	https://en.wikipedia.org/wiki/Kum%C4%81raj%C4%ABva
+sravaka/travels.places.6.name	Sumatra, Java and the Southern Sea
+sravaka/travels.places.6.native	Śrīvijaya — Mūlasarvāstivāda
+sravaka/travels.places.6.map	southern-sea
+sravaka/travels.places.6.description.0	In more than ten island countries, Yijing writes, ‘the Mūlasarvāstivādanikāya has been almost universally adopted’. It is the same Vinaya that Tibet keeps today.
+sravaka/travels.places.6.description.1	He knew these islands well. In 671 he landed in Śrīvijaya, on Sumatra, and spent six months learning Sanskrit grammar before he sailed on to India. After his years at Nālandā he came back to translate, and did not go home for good until 695. The fortified capital had more than a thousand monks. ‘The rules and ceremonies are not at all different’ from India’s, he says, and a Chinese monk bound for India ‘had better stay here one or two years and practise the proper rules’ first.
+sravaka/travels.places.6.description.2	From here, in 692, he sent home his Record, the fullest description we have of daily life in the Indian monasteries of his time. Back in China he translated the Mūlasarvāstivāda Vinaya itself.
+sravaka/travels.places.6.citation	Yijing, Record, trans. Takakusu, General Introduction and pp. 10–11
+sravaka/travels.places.6.links.0.label	Śrībhoga on the map →
+sravaka/travels.places.6.links.0.url	https://journey.middlewaymusings.com/places/sribhoga/
+sravaka/travels.places.6.links.1.label	The Vinaya basket →
+sravaka/travels.places.6.links.1.url	tripitaka.html
+sravaka/travels.places.7.name	Champa, Vietnam
+sravaka/travels.places.7.native	Campā — Āryasaṃmitīya
+sravaka/travels.places.7.map	champa
+sravaka/travels.places.7.description.0	Champa was a group of Cham kingdoms on the coast of what is now central and southern Vietnam. Yijing reports that Buddhists here ‘generally belong to the Āryasammiti-nikāya’, with a few followers of the Sarvāstivāda. Of the peoples along these coasts he says that they ‘greatly reverence the Three Jewels’.
+sravaka/travels.places.7.description.1	In the India of the seventh century the Saṃmitīya was the largest of the early schools. It was strongest in the west, in Sindh and Gujarat, and its great centre of learning was Valabhī. None of its ordination lines is alive today.
+sravaka/travels.places.7.description.2	Two centuries after Yijing, Champa’s kings turned to the Mahāyāna. In 875 Indravarman II honoured Lokeśvara at his capital, Indrapura (Đồng Dương), and built a great monastery there.
+sravaka/travels.places.7.citation	Yijing, Record, trans. Takakusu, p. 12; Wikipedia, ‘Champa’ and ‘Saṃmitīya’
+sravaka/travels.places.7.links.0.label	Champa on the map →
+sravaka/travels.places.7.links.0.url	https://journey.middlewaymusings.com/places/champa/
+sravaka/travels.places.7.links.1.label	Champa →
+sravaka/travels.places.7.links.1.url	https://en.wikipedia.org/wiki/Champa
+sravaka/travels.places.8.name	China
+sravaka/travels.places.8.native	Zhongguo 中國 — Dharmaguptaka
+sravaka/travels.places.8.map	china
+sravaka/travels.places.8.description.0	The Dharmaguptaka flourished in and around Gandhāra. The oldest Buddhist manuscripts yet found, from about the first century, seem to have belonged to its monasteries. Early in the fifth century Buddhayaśas of Kashmir recited its Vinaya from memory, and Zhu Fonian put it into Chinese as the Four-Part Vinaya (T 1428).
+sravaka/travels.places.8.description.1	It was the Vinaya that sent the pilgrims west. Faxian set out in 399 to look for complete copies, and came home with those of the Mahāsāṃghika and the Mahīśāsaka. By Yijing’s time Chinese monastics practised ‘mostly according to the Dharmagupta school’, though the Mahāsāṃghika was still kept in places. In 709 the emperor Zhongzong decreed that only the Dharmaguptaka ordination should be followed.
+sravaka/travels.places.8.description.2	It is still the Vinaya of China, Korea and Vietnam, for nuns as well as monks. In doctrine these monastics follow the Mahāyāna, which shows how far Vinaya and vehicle can differ.
+sravaka/travels.places.8.contents.0	Japan: Jianzhen (688–763), known there as Ganjin, arrived on his sixth attempt, by then blind. Japan’s first ordination platform was built at Tōdai-ji in Nara in 755, and in 759 he founded Tōshōdai-ji.
+sravaka/travels.places.8.citation	Yijing, Record, trans. Takakusu, p. 13; Faxian, chapters I, XXXVI and XL; Berzin, Study Buddhism; Wikipedia, ‘Dharmaguptaka’ and ‘Jianzhen’
+sravaka/travels.places.8.links.0.label	The Dharmaguptaka →
+sravaka/travels.places.8.links.0.url	https://en.wikipedia.org/wiki/Dharmaguptaka
+sravaka/travels.places.8.links.1.label	The decree of 709 →
+sravaka/travels.places.8.links.1.url	https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-tibet/history-of-the-mulasarvastivada-ordination-in-tibet
+sravaka/travels.places.8.links.2.label	Jianzhen →
+sravaka/travels.places.8.links.2.url	https://en.wikipedia.org/wiki/Jianzhen
+sravaka/travels.note.heading	Follow the pilgrims
+sravaka/travels.note.body	Much of what is told on this page comes from three Chinese monks who went to see for themselves: Faxian (travelling 399–414), Xuanzang (seventh century) and Yijing (635–713). Their routes, the places they describe and the people they met are mapped in full at <a href="https://journey.middlewaymusings.com" target="_blank" rel="noopener">Journey to the West</a>.
 sravaka/tripitaka.title	The Tipiṭaka
 sravaka/tripitaka.intro	The three baskets of the Pali Canon, preserved by the Theravāda school. The divisions below follow SuttaCentral, the standard scholarly reference for the early texts.
 sravaka/tripitaka.source	The Pali Tipiṭaka, preserved by the Theravāda school
@@ -1013,14 +1697,16 @@ sravaka/tripitaka.system.url	https://suttacentral.net
 sravaka/tripitaka.system.note	divisions and ordering as SuttaCentral presents the Tipiṭaka
 sravaka/tripitaka.baskets.0.name	Sutta Piṭaka
 sravaka/tripitaka.baskets.0.native	The basket of discourses
-sravaka/tripitaka.baskets.0.description	The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.
-sravaka/tripitaka.baskets.0.contents.0	Dīgha Nikāya — long discourses
-sravaka/tripitaka.baskets.0.contents.1	Majjhima Nikāya — middle discourses
-sravaka/tripitaka.baskets.0.contents.2	Saṃyutta Nikāya — linked discourses
-sravaka/tripitaka.baskets.0.contents.3	Aṅguttara Nikāya — numbered discourses
+sravaka/tripitaka.baskets.0.art	basket-sutra
+sravaka/tripitaka.baskets.0.description	The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas (numbered T, after the Taishō edition) and other early collections, so a reader can compare how one teaching came down different lines of transmission.
+sravaka/tripitaka.baskets.0.contents.0	Dīgha Nikāya — long discourses · Dīrgha Āgama, T 1
+sravaka/tripitaka.baskets.0.contents.1	Majjhima Nikāya — middle discourses · Madhyama Āgama, T 26
+sravaka/tripitaka.baskets.0.contents.2	Saṃyutta Nikāya — linked discourses · Saṃyukta Āgama, T 99
+sravaka/tripitaka.baskets.0.contents.3	Aṅguttara Nikāya — numbered discourses · Ekottarika Āgama, T 125
 sravaka/tripitaka.baskets.0.contents.4	Khuddaka Nikāya — minor collection
 sravaka/tripitaka.baskets.1.name	Vinaya Piṭaka
 sravaka/tripitaka.baskets.1.native	The basket of discipline
+sravaka/tripitaka.baskets.1.art	basket-vinaya
 sravaka/tripitaka.baskets.1.description	The training and communal life of monastics: the precepts for monks and nuns, each with the incident that occasioned it, together with the procedures of ordination, the observance days and the settling of disputes. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages: this South Indian Theravāda recension, and the North Indian Mūlasarvāstivāda and Dharmaguptaka recensions kept by the northern traditions.
 sravaka/tripitaka.baskets.1.contents.0	Bhikkhu Vibhaṅga — monks' rules
 sravaka/tripitaka.baskets.1.contents.1	Bhikkhunī Vibhaṅga — nuns' rules
@@ -1028,7 +1714,8 @@ sravaka/tripitaka.baskets.1.contents.2	Khandhakas — monastic procedures
 sravaka/tripitaka.baskets.1.contents.3	Parivāra — summaries and analyses
 sravaka/tripitaka.baskets.2.name	Abhidhamma Piṭaka
 sravaka/tripitaka.baskets.2.native	The basket of higher doctrine
-sravaka/tripitaka.baskets.2.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.
+sravaka/tripitaka.baskets.2.art	basket-abhidharma
+sravaka/tripitaka.baskets.2.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, drawing out what the suttas teach. The Sarvāstivāda school had seven books of its own, which survive in full only in Chinese (T 1536–1544).
 sravaka/tripitaka.baskets.2.contents.0	Dhammasaṅgaṇī
 sravaka/tripitaka.baskets.2.contents.1	Vibhaṅga
 sravaka/tripitaka.baskets.2.contents.2	Dhātukathā
@@ -1133,11 +1820,17 @@ vajrayana/landing.sections.2.heading	The five awakenings of Sarvārthasiddhi
 vajrayana/landing.sections.2.body	In the Compendium of Truth, the bodhisattva Sarvārthasiddhi — Śākyamuni on the verge of buddhahood — is roused from meditation by all the Tathāgatas and awakened through five stages: he penetrates his own mind and sees it as a moon disc, naturally luminous; he generates the awakening mind within it; he beholds a vajra there and makes it firm, until the body, speech and mind of all Buddhas enter him and he is consecrated 'Vajradhātu' — Vairocana himself.
 vajrayana/landing.sections.2.citation	Sarvatathāgata-tattvasaṃgraha
 vajrayana/landing.sections.2.camera	face
+vajrayana/landing.sections.2.door.href	teachings.html#moon-vajra
+vajrayana/landing.sections.2.door.art	moon-vajra
+vajrayana/landing.sections.2.door.label	Yoga Tantra, the class this story belongs to
 vajrayana/landing.sections.3.eyebrow	Guhyasamāja
 vajrayana/landing.sections.3.heading	Vajradhara, holder of the vajra
 vajrayana/landing.sections.3.body	In the Guhyasamāja the one who teaches is no longer the man of history but Vajradhara, 'Holder of the Vajra', the Lord of the Body, Speech and Mind of all the Tathāgatas. He is the Buddha in his secret form, the single awakened nature from which every Buddha issues. To accomplish this tantra's yoga is to become like Vajradhara — awakened body, speech and mind made indivisible.
 vajrayana/landing.sections.3.citation	Guhyasamāja Tantra
 vajrayana/landing.sections.3.camera	hands
+vajrayana/landing.sections.3.door.href	tripitaka.html#basket-vidyadhara
+vajrayana/landing.sections.3.door.art	basket-vidyadhara
+vajrayana/landing.sections.3.door.label	The fourth basket, where the tantras are kept
 vajrayana/landing.sections.4.eyebrow	Kālacakra
 vajrayana/landing.sections.4.heading	Wheels of time, outer and inner
 vajrayana/landing.sections.4.body	The Wheel of Time sets outer and inner in correspondence. The outer wheel is the cosmos and its cycles — the turning of planets, seasons and years. The inner wheel is the body, whose channels, winds and drops move to the same rhythms. Through this tantra's yoga the practitioner works the inner wheel to master, and finally step beyond, time itself, aligning body and universe on a single maṇḍala.
@@ -1147,6 +1840,9 @@ vajrayana/landing.sections.5.eyebrow	The Fruit
 vajrayana/landing.sections.5.heading	Buddhahood in this very body
 vajrayana/landing.sections.5.body	What all this promises is speed. Where the sūtra path measures awakening in incalculable aeons, the Vajrayāna takes the fruit as the path — training in the body, speech and mind of a Buddha here and now — and so holds out buddhahood in this very body, within a single lifetime. Beneath the man, an emanation; beneath the emanation, the primordial Buddha who was never apart from the nature of mind.
 vajrayana/landing.sections.5.camera	full
+vajrayana/landing.sections.5.door.href	kayas.html
+vajrayana/landing.sections.5.door.art	moon-water
+vajrayana/landing.sections.5.door.label	The four bodies of a Buddha
 vajrayana/landing.sections.6.eyebrow	Presence
 vajrayana/landing.sections.6.heading	'Whoever thinks of me, I am in front of them'
 vajrayana/landing.sections.6.body	The Buddha's own promise — and, Jigme Khyentse Rinpoche insists, this is literally true, 'not just a word of kindness.' Nor does the medium matter: a printed image, a digital image such as the one before you, or the living Buddha himself carry the same blessing; what differs is our own openness. Met with an open mind, 'all the qualities of the Buddha can manifest in us.' A single moment's appreciation of infinite qualities is itself infinite, like a drop of water joined to the ocean — it 'will not evaporate until the entire ocean is dried up.'
@@ -1176,6 +1872,24 @@ vajrayana/landing.sections.7.frameAfter	'Whoever remembers these 108 auspicious 
 vajrayana/landing.sections.7.note	Names reproduced verbatim from Dale Todaro's annotated translation of the Sarvatathāgata-tattvasaṃgraha (section 4, 'Method of Consecration'); some spellings reflect that printed edition.
 vajrayana/landing.sections.7.citation	Sarvatathāgata-tattvasaṃgraha, §4
 vajrayana/landing.sections.7.camera	full
+vajrayana/landing.explore.0.page	marks
+vajrayana/landing.explore.0.art	footprint
+vajrayana/landing.explore.0.line	Thirty-two marks of a great being, and eighty minor ones
+vajrayana/landing.explore.1.page	deeds
+vajrayana/landing.explore.1.art	leaf
+vajrayana/landing.explore.1.line	Twelve deeds, one intention
+vajrayana/landing.explore.2.page	teachings
+vajrayana/landing.explore.2.art	mandala
+vajrayana/landing.explore.2.line	Four classes of tantra, and the three vows
+vajrayana/landing.explore.3.page	tripitaka
+vajrayana/landing.explore.3.art	basket-vidyadhara
+vajrayana/landing.explore.3.line	Four baskets, the fourth for the tantras
+vajrayana/landing.explore.4.page	travels
+vajrayana/landing.explore.4.art	route
+vajrayana/landing.explore.4.line	Thirteen places, from Swat to Japan
+vajrayana/landing.explore.5.page	kayas
+vajrayana/landing.explore.5.art	moon-water
+vajrayana/landing.explore.5.line	The four bodies of a Buddha
 vajrayana/marks.intro	The Vajrayāna inherits the thirty-two marks and eighty signs exactly as the Lalitavistara describes them; the tantras understand them as the perfections of the vajra body, though no mark-by-mark tantric reading is attested in our sources.
 vajrayana/marks.source	Lalitavistara Sūtra (Toh 95)
 vajrayana/marks.major.1.description	His feet are even and well-placed, resting flat and evenly upon the ground.
@@ -1298,52 +2012,293 @@ vajrayana/teachings.system.url	https://studybuddhism.com/en/advanced-studies/vaj
 vajrayana/teachings.system.note	Sarma fourfold classification, as presented by Study Buddhism
 vajrayana/teachings.sections.0.heading	Action Tantra
 vajrayana/teachings.sections.0.native	kriyā
-vajrayana/teachings.sections.0.body	The first class stresses outward action: ritual purity, cleanliness, fasting, mudrās, mantras and offerings. The practitioner relates to the deity as a servant to a lord, receiving accomplishment from a being visualised as superior to oneself. Outer conduct carries most of the weight here, with inner yoga still lightly developed.
+vajrayana/teachings.sections.0.art	vase
+vajrayana/teachings.sections.0.body.0	The Sanskrit word tantra means something stretched out, like the warp threads on a loom, and also a continuum without beginning or end. Its first class puts the stress on outward action: washing, clean food, fasting, mudrās, mantras and offerings.
+vajrayana/teachings.sections.0.body.1	In these texts the practitioner does not identify with the deity. They honour it as a servant honours a lord, and receive accomplishment from it. The mantra, though, is more than the deity’s name: the mantra is the deity. A rite shared by many of the texts is homa, offerings made into a consecrated fire.
+vajrayana/teachings.sections.0.body.2	Action tantras are the largest group of tantras in the Kangyur. Nor are they only for beginners. ‘Everybody does some kriya practice’, says Alexander Berzin of Tibetan practitioners. The texts are arranged by family:
+vajrayana/teachings.sections.0.contents.0	Tathāgata family: among them the Root Manual of the Rites of Mañjuśrī (Mañjuśrīmūlakalpa, Toh 543)
+vajrayana/teachings.sections.0.contents.1	Lotus family: rites of Amitābha, Avalokiteśvara and Hayagrīva, such as the Amoghapāśakalparāja (Toh 686)
+vajrayana/teachings.sections.0.contents.2	Vajra family: rites of Vajrapāṇi, such as the Bhūtaḍāmara Tantra (Toh 747)
+vajrayana/teachings.sections.0.contents.3	General tantras, for use with any of them, such as the Tantra of Subāhu’s Questions (Toh 805)
+vajrayana/teachings.sections.0.citation	Introduction to The Tantra of Subāhu’s Questions (Toh 805), 84000; Alexander Berzin, Study Buddhism
+vajrayana/teachings.sections.0.links.0.label	The Tantra of Subāhu’s Questions, Toh 805 →
+vajrayana/teachings.sections.0.links.0.url	https://84000.co/translation/toh805
+vajrayana/teachings.sections.0.links.1.label	What is tantra? →
+vajrayana/teachings.sections.0.links.1.url	https://studybuddhism.com/en/tibetan-buddhism/tantra/buddhist-tantra/what-is-tantra
 vajrayana/teachings.sections.1.heading	Conduct Tantra
 vajrayana/teachings.sections.1.native	caryā
-vajrayana/teachings.sections.1.body	Also called performance tantra, this class holds outer ritual and inner yoga in equal balance. The practitioner meets the deity not as a servant but as a companion, a near-equal. Its most celebrated text is the Mahāvairocana Sūtra, which pairs elaborate ritual with meditation on arising as the deity.
+vajrayana/teachings.sections.1.art	eight-petals
+vajrayana/teachings.sections.1.body.0	Also called performance tantra, this class holds outer ritual and inner yoga in equal balance. The practitioner meets the deity no longer as a servant but as a friend, a near-equal. Few texts belong to it, and it is probably the least practised of the four in Tibetan Buddhism.
+vajrayana/teachings.sections.1.body.1	In East Asia it is a different story, because of one text: the Mahāvairocana Sūtra (Toh 494 · T 848). In it Vajrapāṇi asks the Buddha Vairocana about the knowledge of an omniscient one. Vairocana answers: ‘The bodhi-mind is its cause, compassion is its root, and expedient means is its culmination.’ And what is awakening? ‘It means to know one’s mind as it really is.’
+vajrayana/teachings.sections.1.body.2	Its maṇḍala is called ‘Born of the Matrix of Great Compassion’. At the centre is a white lotus with eight petals, and from the middle of the flower Vairocana appears, golden and encircled with light.
+vajrayana/teachings.sections.1.body.3	Śubhakarasiṃha and his disciple Yixing translated the sūtra into Chinese in 724–5. Śīlendrabodhi and Kawa Paltsek put it into Tibetan before 812. Kūkai sailed to China in 804 to be instructed in it, and it became one of the two root scriptures of the Shingon school in Japan.
+vajrayana/teachings.sections.1.citation	The Vairocanābhisaṃbodhi Sutra, trans. Rolf W. Giebel (BDK, 2005); Alexander Berzin, Study Buddhism; Wikipedia, ‘Vairocanābhisaṃbodhi Sūtra’
+vajrayana/teachings.sections.1.links.0.label	Read the sūtra (BDK translation) →
+vajrayana/teachings.sections.1.links.0.url	https://purl.stanford.edu/sz056bp9370
+vajrayana/teachings.sections.1.links.1.label	The Blue-Clad Vajrapāṇi, Toh 498 →
+vajrayana/teachings.sections.1.links.1.url	https://84000.co/translation/toh498
 vajrayana/teachings.sections.2.heading	Yoga Tantra
 vajrayana/teachings.sections.2.native	yoga — incl. Tattvasaṃgraha, Sarvadurgatipariśodhana
-vajrayana/teachings.sections.2.body	Here inner yoga outweighs outward ritual. The practitioner meditates on being the deity, uniting method and wisdom through the four seals. Its root text is the Compendium of Truth of All the Tathāgatas (Tattvasaṃgraha); the Purification of All Bad Rebirths (Sarvadurgatipariśodhana) belongs here too, turning the same yoga to the welfare of the dead. These Yoga tantras are also the heart of East Asian esoteric Buddhism: received through Tang China and carried to Japan by Kūkai, they are maintained there by the Shingon school to this day.
+vajrayana/teachings.sections.2.art	moon-vajra
+vajrayana/teachings.sections.2.body.0	Here inner yoga outweighs outward ritual. The practitioner meditates on being the deity, uniting method and wisdom through the four seals: the great seal, the pledge seal, the dharma seal and the action seal.
+vajrayana/teachings.sections.2.body.1	The root text is the Compendium of Truth of All the Tathāgatas (Tattvasaṃgraha, Toh 479 · T 865, 882). It retells the awakening of the bodhisattva Sarvārthasiddhi in five stages. The Buddhas ask him how he can awaken without knowing their truth, and teach him to look within. ‘I see the form of a moon disc in my own mind’, he says. Then he sees a vajra standing in the moon. He is consecrated with the name Vajradhātu, and knows himself to be a Tathāgata.
+vajrayana/teachings.sections.2.body.2	The Purification of All Bad Rebirths (Sarvadurgatipariśodhana) turns the same yoga to the welfare of the dead. Indra asks what has become of a god who died seven days before. He has fallen into the Avīci hell, the Buddha answers, and teaches the rites that can free him. Gelug rituals for those who have died still draw on the Yoga tantras.
+vajrayana/teachings.sections.2.body.3	These tantras are also at the heart of East Asian esoteric Buddhism. Amoghavajra received their complete cycle in Sri Lanka in the 740s. Huiguo (746–805) is credited with joining their Vajradhātu maṇḍala to the Womb maṇḍala of the Mahāvairocana. His student Kūkai carried both to Japan, where the Shingon school maintains them to this day.
+vajrayana/teachings.sections.2.citation	Tattvasaṃgraha, trans. Dale Allen Todaro; Sarvadurgatipariśodhana Tantra, trans. Tadeusz Skorupski; Alexander Berzin, Study Buddhism; Wikipedia, ‘Mandala of the Two Realms’
+vajrayana/teachings.sections.2.links.0.label	How these tantras travelled →
+vajrayana/teachings.sections.2.links.0.url	travels.html
 vajrayana/teachings.sections.3.heading	Unexcelled Yoga Tantra
 vajrayana/teachings.sections.3.native	anuttarayoga — incl. Guhyasamāja, Kālacakra, Saṃvarodaya
-vajrayana/teachings.sections.3.body	The highest class works almost entirely within. Through the generation stage the practitioner arises as the deity; through the completion stage they work directly with the subtle body — its channels, winds and drops — to actualise the innate clear-light mind. The Guhyasamāja, Cakrasaṃvara (Saṃvarodaya) and Kālacakra tantras belong here.
+vajrayana/teachings.sections.3.art	mandala
+vajrayana/teachings.sections.3.body.0	The highest class works almost entirely within. Through the generation stage the practitioner arises as the deity, at the centre of its maṇḍala. Through the completion stage they work directly with the subtle body, its channels, winds and drops, to actualise the innate clear-light mind. Only this class works at that level.
+vajrayana/teachings.sections.3.body.1	It may be entered only through empowerment, from a qualified teacher, with the vows and pledges that come with it. That is why this page describes the texts and leaves the practices alone.
+vajrayana/teachings.sections.3.body.2	The Nyingma school, which keeps the earlier translations, counts six classes. Its three outer tantras match the first three on this page. Its three inner ones are Mahāyoga, whose most influential text is the Guhyagarbha; Anuyoga; and Atiyoga, the Great Perfection (Dzogchen).
+vajrayana/teachings.sections.3.body.3	The later schools often sort the unexcelled tantras into three:
+vajrayana/teachings.sections.3.contents.0	Father tantras, such as the Guhyasamāja (Toh 442 · T 885), in seventeen chapters
+vajrayana/teachings.sections.3.contents.1	Mother tantras, such as the Cakrasaṃvara cycle, to which the Saṃvarodaya belongs, and the Hevajra (Toh 417–418 · T 892), which the Sakya school counts as non-dual
+vajrayana/teachings.sections.3.contents.2	Non-dual tantras: above all the Kālacakra, the ‘wheel of time’, which treats the outer world, the inner body and the path that purifies both. Tradition holds that the Buddha gave it to Suchandra, king of Shambhala
+vajrayana/teachings.sections.3.citation	Alexander Berzin, Study Buddhism; Wikipedia, ‘Classes of Tantra in Tibetan Buddhism’, ‘Guhyasamāja Tantra’ and ‘Kalachakra’
+vajrayana/teachings.sections.3.links.0.label	The four classes compared →
+vajrayana/teachings.sections.3.links.0.url	https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-theory/the-differences-among-the-four-classes-of-tantra
+vajrayana/teachings.sections.4.heading	The Three Vows
+vajrayana/teachings.sections.4.native	trisaṃvara — sdom pa gsum
+vajrayana/teachings.sections.4.art	three-vows
+vajrayana/teachings.sections.4.body.0	A practitioner of tantra holds three sets of vows: individual liberation (prātimokṣa), the bodhisattva vows, and the vows of the vidyādhara, the holder of mantra. Bodhisattva vows are part of the empowerments of all four classes. Tantric vows come only with the two higher ones.
+vajrayana/teachings.sections.4.body.1	Tibetan masters have debated how the three live together in one person. For Lama Zhang and Ra Lotsāwa the tantric vow supersedes the others. For Sakya Paṇḍita, writing in the thirteenth century, all three coexist, and the vidyādhara vow is their synthesis.
+vajrayana/teachings.sections.4.body.2	A Tibetan monk is thus a monk by the Mūlasarvāstivāda Vinaya, a bodhisattva by his vow, and a tantric practitioner by his pledges, all at the same time.
+vajrayana/teachings.sections.4.contents.0	Prātimokṣa: eight kinds, from the layperson’s vows for a single day to full ordination, with over 250 precepts for monks and over 350 for nuns
+vajrayana/teachings.sections.4.contents.1	Bodhisattva: to refrain from harm, to gather virtue through the six perfections, and to serve others
+vajrayana/teachings.sections.4.contents.2	Vidyādhara: received through empowerment from a tantric master, with fourteen root downfalls. The first is disparaging one’s guru
+vajrayana/teachings.sections.4.citation	Sakya Paṇḍita, A Clear Differentiation of the Three Codes, as summarised by Luke Wagner; Alexander Berzin, Study Buddhism
+vajrayana/teachings.sections.4.links.0.label	The three vows →
+vajrayana/teachings.sections.4.links.0.url	https://www.tibetanbuddhistencyclopedia.com/en/wiki/The_Three_Vows_by_Luke_Wagner
+vajrayana/travels.title	Where the Teaching Travelled
+vajrayana/travels.intro	The tantras reached Tibet in two great waves, but they did not go only there. In the eighth century they crossed the sea by way of Sri Lanka, Java and the Tang court, and by the twelfth they were in the temples of the Khmer.
+vajrayana/travels.places.0.name	Swat, Pakistan
+vajrayana/travels.places.0.native	Udyāna — Oḍḍiyāna
+vajrayana/travels.places.0.map	swat
+vajrayana/travels.places.0.description.0	The Oḍḍiyāna of the tantras is usually identified with the Swat valley, though some scholars place it in Odisha. Tibetans know it as the birthplace of Padmasambhava and the land of Garab Dorje, from whom the Nyingma trace their Dzogchen lineage. According to Dudjom Rinpoche, the Mahāyoga and Anuyoga tantras were first revealed there.
+vajrayana/travels.places.0.description.1	The Chinese pilgrims saw the valley at two moments. Faxian spent a summer retreat here soon after 400 and reports five hundred monasteries, all of the Śrāvakayāna. Two centuries later Xuanzang writes that the monks are all of the Mahāyāna and ‘are specially adept in reciting incantations’, while the people ‘take the recitation of spells as their profession’. There had once been 1,400 monasteries along the river. Most were deserted by then.
+vajrayana/travels.places.0.description.2	The monks still kept five Vinaya traditions side by side: Dharmaguptaka, Mahīśāsaka, Kāśyapīya, Sarvāstivāda and Mahāsāṃghika. Rock carvings that are openly tantric appear in the valley in the seventh and eighth centuries.
+vajrayana/travels.places.0.citation	Faxian, Record of Buddhistic Kingdoms, chapter VIII; Xuanzang, Record of the Western Regions, fascicle III; Filigenzi (2015), cited in Journey to the West; Wikipedia, ‘Oddiyana’
+vajrayana/travels.places.0.links.0.label	Udyāna on the map →
+vajrayana/travels.places.0.links.0.url	https://journey.middlewaymusings.com/places/udyana/
+vajrayana/travels.places.0.links.1.label	Oḍḍiyāna →
+vajrayana/travels.places.0.links.1.url	https://en.wikipedia.org/wiki/Oddiyana
+vajrayana/travels.places.1.name	Nālandā, Bihar
+vajrayana/travels.places.1.native	the Vidyādhara Piṭaka
+vajrayana/travels.places.1.map	nalanda
+vajrayana/travels.places.1.description.0	Yijing lived at Nālandā for about ten years, among some three and a half thousand monks. He knew the mantra teachings as a basket of their own, the Vidyādhara Piṭaka, said to run to a hundred thousand verses, and notes that nobody could understand them until they were explained by word of mouth. He ‘regularly went to the altar’ to practise them and, by his own account, did not fully succeed.
+vajrayana/travels.places.1.description.1	Śubhakarasiṃha and Vajrabodhi, who took the tantras to China, both trained here. Śāntarakṣita and Kamalaśīla, who taught in Tibet, were Nālandā scholars too. From the middle of the eighth century the Pāla kings supported it, but their new monasteries probably drew some of its learned monks away.
+vajrayana/travels.places.1.description.2	It was burnt around 1200. About 1235 a Tibetan pilgrim, Dharmasvāmin, found it ‘largely damaged and deserted’, with a few monks still teaching.
+vajrayana/travels.places.1.citation	Yijing, Chinese Monks in India, trans. Lahiri; Wikipedia, ‘Nalanda mahavihara’ and ‘Kamalaśīla’
+vajrayana/travels.places.1.links.0.label	Nālandā on the map →
+vajrayana/travels.places.1.links.0.url	https://journey.middlewaymusings.com/nalanda/
+vajrayana/travels.places.1.links.1.label	Nālandā →
+vajrayana/travels.places.1.links.1.url	https://en.wikipedia.org/wiki/Nalanda_mahavihara
+vajrayana/travels.places.2.name	Bengal and Bihar
+vajrayana/travels.places.2.native	the Pāla monasteries
+vajrayana/travels.places.2.map	pala
+vajrayana/travels.places.2.description.0	The Pāla kings ruled Bengal and Bihar from the eighth century to the twelfth, and gave the Vajrayāna its great centres of study. Tibetan sources name five. Nālandā was the oldest. The other four were Pāla foundations, built on the idea of the maṇḍala. All were under the care of the state, and masters moved easily from one to the next.
+vajrayana/travels.places.2.description.1	This is where much of Tibet’s later wave comes from. Drokmi, the translator behind the Sakya school, received the Hevajra at Vikramaśīla from Ratnākaraśānti. Atiśa left from there for Tibet. Many texts now in the Kangyur and Tengyur were written or copied at Jagaddala.
+vajrayana/travels.places.2.contents.0	Vikramaśīla, just inside today’s Bihar: founded by King Dharmapāla around 800, with 208 cells, over a hundred teachers and about a thousand students. Tantra was its most important branch of study. It was destroyed around 1193.
+vajrayana/travels.places.2.contents.1	Somapura, in northern Bangladesh: seals found there name Dharmapāla too. Atiśa lived there, and Ratnākaraśānti was one of its elders. The terraced temple at its centre has been compared with those of Java and Cambodia.
+vajrayana/travels.places.2.contents.2	Odantapurī, a few miles from Nālandā: the model for Samye, the first monastery in Tibet.
+vajrayana/travels.places.2.contents.3	Jagaddala, near Somapura: the last to be founded, in the late eleventh century, and devoted to the Vajrayāna. Śākyaśrībhadra is said to have set out from here for Tibet in 1204.
+vajrayana/travels.places.2.citation	Wikipedia, ‘Vikramashila’, ‘Somapura Mahavihara’, ‘Jagaddala Mahavihara’, ‘Nalanda mahavihara’, ‘Samye’ and ‘Hevajra’
+vajrayana/travels.places.2.links.0.label	Vikramaśīla →
+vajrayana/travels.places.2.links.0.url	https://en.wikipedia.org/wiki/Vikramashila
+vajrayana/travels.places.2.links.1.label	Somapura →
+vajrayana/travels.places.2.links.1.url	https://en.wikipedia.org/wiki/Somapura_Mahavihara
+vajrayana/travels.places.2.links.2.label	Jagaddala →
+vajrayana/travels.places.2.links.2.url	https://en.wikipedia.org/wiki/Jagaddala_Mahavihara
+vajrayana/travels.places.3.name	Odisha, India
+vajrayana/travels.places.3.native	Ratnagiri · Udayagiri · Lalitagiri
+vajrayana/travels.places.3.map	odisha
+vajrayana/travels.places.3.description.0	Xuanzang found only the Mahāyāna here. Under the Bhauma-Kara kings, from the eighth century on, the monasteries of Odisha turned step by step to the Vajrayāna. Ratnagiri, Udayagiri and Lalitagiri, a few miles from each other, have maṇḍalas laid out in buildings and sculpture: the five Buddhas, with Vairocana or Akṣobhya at the centre, and bodhisattvas around them.
+vajrayana/travels.places.3.description.1	Umakanta Mishra argues that Odisha was an early centre of the tantras, and that monks carried these maṇḍalas from here to South-East and East Asia. He finds close parallels in Java. By one account Śubhakarasiṃha, who took the Mahāvairocana to China, had been a king in Odisha before he gave up the throne. Some scholars place Oḍḍiyāna itself here rather than in Swat.
+vajrayana/travels.places.3.contents.0	Ratnagiri: at its height from the seventh century to the tenth. Hundreds of small stūpas surround the great one, and 1,386 clay seals bear the name of the monastery. A Tibetan history connects it with the Kālacakra Tantra, and images of Kālacakra have been found there.
+vajrayana/travels.places.3.citation	Mishra, ‘Circulation of Buddhist Maṇḍalas in Maritime Asia’, in The Creative South (abstract and opening); Wikipedia, ‘Ratnagiri, Odisha’, ‘Bhauma-Kara dynasty’ and ‘Śubhakarasiṃha’
+vajrayana/travels.places.3.links.0.label	Maṇḍalas from Odisha to Java →
+vajrayana/travels.places.3.links.0.url	https://www.cambridge.org/core/books/creative-south/circulation-of-buddhist-mandalas-in-maritime-asia-epigraphic-and-iconographic-evidence-from-odisha-and-java-8th11th-century/E3C8A230226AA7CA2BD84A624A8C4FE8
+vajrayana/travels.places.3.links.1.label	Ratnagiri →
+vajrayana/travels.places.3.links.1.url	https://en.wikipedia.org/wiki/Ratnagiri,_Odisha
+vajrayana/travels.places.3.links.2.label	Uḍa on the map →
+vajrayana/travels.places.3.links.2.url	https://journey.middlewaymusings.com/places/uda/
+vajrayana/travels.places.4.name	Maharashtra, India
+vajrayana/travels.places.4.native	Ellora
+vajrayana/travels.places.4.map	ellora
+vajrayana/travels.places.4.description.0	Two of the Buddhist caves of Ellora are among the clearest early signs of the Vajrayāna in western India. Caves 11 and 12 are monasteries of three storeys, cut into the cliff. Maṇḍalas are carved on their walls, with goddesses and bodhisattvas. By the eighth century, then, the tantras were at home here.
+vajrayana/travels.places.4.description.1	The change can be followed from cave to cave. In Cave 10, from about 650, Tārā, Bhṛkuṭī and Mahāmāyūrī already stand beside Mañjuśrī and Avalokiteśvara. At Aurangabad, some thirty kilometres away, the caves of the sixth and seventh centuries hold all three layers: stūpas in the old Śrāvaka style, Mahāyāna carvings and Vajrayāna goddesses.
+vajrayana/travels.places.4.citation	Wikipedia, ‘Ellora Caves’ and ‘Aurangabad Caves’
+vajrayana/travels.places.4.links.0.label	The Ellora caves →
+vajrayana/travels.places.4.links.0.url	https://en.wikipedia.org/wiki/Ellora_Caves
+vajrayana/travels.places.4.links.1.label	The Aurangabad caves →
+vajrayana/travels.places.4.links.1.url	https://en.wikipedia.org/wiki/Aurangabad_Caves
+vajrayana/travels.places.5.name	Sri Lanka
+vajrayana/travels.places.5.native	Siṃhala
+vajrayana/travels.places.5.map	sri-lanka
+vajrayana/travels.places.5.description.0	Vajrabodhi (671–741) came as a pilgrim. He spent half a year at the Abhayagiri worshipping the Buddha’s Tooth, and climbed Adam’s Peak to venerate the footprint. On the voyage to China a typhoon cost him the full text of his main scripture, the Vajraśekhara.
+vajrayana/travels.places.5.description.1	When he died in 741, his student Amoghavajra sailed here to find the complete texts. An ācārya named Samantabhadra gave him the Vajraśekhara yoga in eighteen assemblies, the five-family abhiṣeka and more than five hundred Sanskrit texts. He was back in China by 746 or 747.
+vajrayana/travels.places.5.description.2	Around 840 an army from the Pāṇḍya kingdom of South India sacked Anurādhapura. The next king, Sena II, restored the primacy of the Mahāvihāra, and the island’s esoteric period came to a close.
+vajrayana/travels.places.5.contents.0	The dhāraṇī stones of the Abhayagiri: inscribed with a dhāraṇī sūtra that Amoghavajra translated (T 1022), and with elements from a maṇḍala of the Tattvasaṃgraha.
+vajrayana/travels.places.5.contents.1	Tiriyāy, on the east coast: the largest group of esoteric and Mahāyāna statues yet found on the island.
+vajrayana/travels.places.5.contents.2	Rajarata, the old heartland: ninth-century dhāraṇīs on stone, clay and copper, and bronze images of Tārā.
+vajrayana/travels.places.5.citation	Feixi’s stele for Amoghavajra (774), T 2120; Sundberg and Giebel, Pacific World, 3rd ser., 13 (2011); Sundberg, Pacific World, 3rd ser., 16 (2014); de Silva, A History of Sri Lanka (1981)
+vajrayana/travels.places.5.links.0.label	Sundberg and Giebel (2011) →
+vajrayana/travels.places.5.links.0.url	https://www.shin-ibs.edu/documents/pwj3-13/08Sundberg-Giebel.pdf
+vajrayana/travels.places.5.links.1.label	Sundberg (2014) →
+vajrayana/travels.places.5.links.1.url	https://www.shin-ibs.edu/documents/pwj3-16/04Sundberg.pdf
+vajrayana/travels.places.5.links.2.label	Siṃhala on the map →
+vajrayana/travels.places.5.links.2.url	https://journey.middlewaymusings.com/places/simhala/
+vajrayana/travels.places.6.name	China
+vajrayana/travels.places.6.native	Mijiao 密教
+vajrayana/travels.places.6.map	china
+vajrayana/travels.places.6.description.0	Three masters brought the tantras to the Tang court. Śubhakarasiṃha (637–735) arrived in 716 and, with the Chan monk Yixing, translated the Mahāvairocana (T 848) in 724–725. Vajrabodhi landed in 719 or 720 and gave China a first version of the Tattvasaṃgraha (T 866). His student Amoghavajra (705–774) translated it again (T 865), after his voyage to Sri Lanka.
+vajrayana/travels.places.6.description.1	Amoghavajra became one of the most powerful monks in Chinese history. He gave the emperor Suzong the consecration of a wheel-turning king, performed rites to protect the state, and saw the Jinge temple on Mount Wutai completed in 767 in honour of Mañjuśrī. When he died the court kept three days of mourning.
+vajrayana/travels.places.6.description.2	His student Huiguo (746–805) taught both cycles, the Womb and the Diamond maṇḍalas, at the Qinglong temple in Chang’an. Students came to him from Korea, Central Asia and Java. The tradition outlived the persecution of 845 and was still being handed down in the Song. In time its practices were absorbed by the other schools of Chinese Buddhism.
+vajrayana/travels.places.6.citation	T 848, 865, 866; Sundberg and Giebel (2011); Wikipedia, ‘Śubhakarasiṃha’, ‘Amoghavajra’, ‘Huiguo’ and ‘Chinese Esoteric Buddhism’
+vajrayana/travels.places.6.links.0.label	The East Asian esoteric canon →
+vajrayana/travels.places.6.links.0.url	tripitaka.html
+vajrayana/travels.places.6.links.1.label	Amoghavajra →
+vajrayana/travels.places.6.links.1.url	https://en.wikipedia.org/wiki/Amoghavajra
+vajrayana/travels.places.6.links.2.label	Chinese esoteric Buddhism →
+vajrayana/travels.places.6.links.2.url	https://en.wikipedia.org/wiki/Chinese_Esoteric_Buddhism
+vajrayana/travels.places.7.name	Japan
+vajrayana/travels.places.7.native	Shingon 真言
+vajrayana/travels.places.7.map	japan
+vajrayana/travels.places.7.description.0	Kūkai (774–835) had found the Mahāvairocana, but nobody in Japan could explain it to him. In 804 he sailed to China. Huiguo trained him intensively and passed on the teaching before he died in 805. Kūkai brought it home and founded Shingon, the school of mantra. What had dissolved into other schools in China was kept here as a tradition of its own, and it is still practised.
+vajrayana/travels.places.7.description.1	In 823 the emperor Saga put him in charge of Tō-ji, in today’s Kyoto. His mountain monastery on Kōya, settled in 819, was conceived as the two maṇḍalas laid out on the ground. The plateau and its ring of peaks are the lotus of the Womb, and the temple at the centre, Kongōbu-ji, is the Diamond. Some 120 temples stand there now.
+vajrayana/travels.places.7.description.2	Saichō (767–822) also brought esoteric practice back from China. His Tendai school has its own line of it.
+vajrayana/travels.places.7.citation	Wikipedia, ‘Kūkai’, ‘Huiguo’, ‘Tō-ji’, ‘Mount Kōya’ and ‘Chinese Esoteric Buddhism’
+vajrayana/travels.places.7.links.0.label	Kūkai →
+vajrayana/travels.places.7.links.0.url	https://en.wikipedia.org/wiki/K%C5%ABkai
+vajrayana/travels.places.7.links.1.label	Mount Kōya →
+vajrayana/travels.places.7.links.1.url	https://en.wikipedia.org/wiki/Mount_K%C5%8Dya
+vajrayana/travels.places.8.name	Java
+vajrayana/travels.places.8.native	Kalasan and Ratu Baka
+vajrayana/travels.places.8.map	java
+vajrayana/travels.places.8.description.0	An inscription of 778 records a temple to Tārā, with a monastery beside it, founded under the Śailendras at Kalasan. Another, set up four years later at Kelurak, tells of a shrine for Mañjuśrī. Sundberg describes it as deeply esoteric.
+vajrayana/travels.places.8.description.1	In 792 a third, at Ratu Baka, records the arrival of Sinhalese monks of the Abhayagiri. The road Amoghavajra had taken was open in both directions. At the great gate of the same site a piece of gold foil has been found, cut in the shape of a vajra and inscribed with a mantra.
+vajrayana/travels.places.8.description.2	Java also had a tantric manual of its own, the Sang Hyang Kamahāyānikan. It sets out the deities of the maṇḍala and the meditations that lead to buddhahood, and carries the name of King Sindok, who reigned from 929 to 947.
+vajrayana/travels.places.8.citation	Sundberg, Pacific World, 3rd ser., 16 (2014); Wikipedia, ‘Kalasan’, ‘Kelurak inscription’ and ‘Sanghyang Kamahayanikan’
+vajrayana/travels.places.8.links.0.label	The temple of Kalasan →
+vajrayana/travels.places.8.links.0.url	https://en.wikipedia.org/wiki/Kalasan
+vajrayana/travels.places.8.links.1.label	Sundberg (2014) →
+vajrayana/travels.places.8.links.1.url	https://www.shin-ibs.edu/documents/pwj3-16/04Sundberg.pdf
+vajrayana/travels.places.8.links.2.label	The Kamahāyānikan →
+vajrayana/travels.places.8.links.2.url	https://en.wikipedia.org/wiki/Sanghyang_Kamahayanikan
+vajrayana/travels.places.9.name	Thailand
+vajrayana/travels.places.9.native	Phimai
+vajrayana/travels.places.9.map	phimai
+vajrayana/travels.places.9.description.0	The sandstone temple of Phimai, on the Khorat Plateau, was built between 1080 and 1108. It was ‘the first tantric Buddhist sanctuary built on a royal scale in the ancient Khmer empire’, and stood at the end of the royal road from Angkor. An image of Trailokyavijaya, a figure of the Tattvasaṃgraha, was set up there in 1108.
+vajrayana/travels.places.9.description.1	The tantras were already known in the region. An inscription of 1066 from Sap Bak, near by, honours the five Buddhas, Vajrasattva as the sixth, and Śrī Samāja, the deity of the Guhyasamāja Tantra. It speaks of a line of tantric masters then in its fourth generation.
+vajrayana/travels.places.9.description.2	Conti reads the carved lintels around the inner sanctuary as the maṇḍalas of the Guhyasamāja and the Cakrasaṃvara, with rows of dancing yoginīs. A bronze Hevajra from the middle of the eleventh century shows that a third great tantra had its followers too.
+vajrayana/travels.places.9.citation	Conti, ‘Tantric Buddhism in Phimai’; Wikipedia, ‘Phimai Historical Park’
+vajrayana/travels.places.9.links.0.label	Tantric Buddhism in Phimai →
+vajrayana/travels.places.9.links.0.url	https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf
+vajrayana/travels.places.9.links.1.label	Phimai →
+vajrayana/travels.places.9.links.1.url	https://en.wikipedia.org/wiki/Phimai_Historical_Park
+vajrayana/travels.places.10.name	Cambodia
+vajrayana/travels.places.10.native	Angkor
+vajrayana/travels.places.10.map	cambodia
+vajrayana/travels.places.10.description.0	One of the first signs of the Vajrayāna at Angkor is the small temple of Bat Cuṃ, built around 953 and dedicated to Vajrapāṇi, the Buddha and Prajñāpāramitā. An inscription of 980 at Wat Sithor tells of the minister Kīrtipaṇḍita, who brought Buddhist texts from abroad, among them a commentary on the Tattvasaṃgraha. For the time being it was a private faith. The religion of the state was that of Śiva.
+vajrayana/travels.places.10.description.1	At the end of the twelfth century Jayavarman VII made tantric Buddhism, in Conti’s phrase, the ‘state religion’ of Angkor. He may have looked to Phimai, and he favoured the Hevajra Tantra. Bronze images survive of Hevajra dancing among his eight yoginīs. In the same centuries Drokmi took this tantra from India to Tibet, where it is still at the centre of Sakya practice.
+vajrayana/travels.places.10.description.2	It did not last. Jayavarman VIII, a follower of Śiva, had Buddhist images removed or defaced, and the country later turned to the Pali Theravāda.
+vajrayana/travels.places.10.citation	Conti, ‘Tantric Buddhism in Phimai’; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Hevajra’, ‘Jayavarman VII’ and ‘Buddhism in Cambodia’
+vajrayana/travels.places.10.links.0.label	Tantric Buddhism in Phimai →
+vajrayana/travels.places.10.links.0.url	https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf
+vajrayana/travels.places.10.links.1.label	Hevajra →
+vajrayana/travels.places.10.links.1.url	https://en.wikipedia.org/wiki/Hevajra
+vajrayana/travels.places.10.links.2.label	Redefining Tibetan Buddhism →
+vajrayana/travels.places.10.links.2.url	https://middlewaymusings.com/posts/redefining-tibetan-buddhism/
+vajrayana/travels.places.11.name	Tibet: the early wave
+vajrayana/travels.places.11.native	snga dar — the Nyingma, ‘ancient’ school
+vajrayana/travels.places.11.map	samye
+vajrayana/travels.places.11.description.0	In the eighth century King Tri Songdetsen invited Śāntarakṣita, and with him came Padmasambhava, to tame the forces that stood against the Dharma. Together they founded Samye. The monastery is itself a maṇḍala, after the plan of Odantapurī in India: a temple at the centre, a stūpa of a different colour on each of four sides, and a round wall enclosing them. Vimalamitra, Buddhaguhya and the Tibetan translator Vairotsana belong to the same founding time.
+vajrayana/travels.places.11.description.1	What was translated then is called the early translation (snga ’gyur), and those who hold it are the Nyingma. They have tantras of their own, the Old Tantras of the Kangyur. The one they study most is the Guhyagarbha, the ‘Secret Essence’, on which Vimalamitra wrote a commentary. Their highest teachings come in three classes: Mahāyoga, Anuyoga and Atiyoga. The last is the Great Perfection, Dzogchen.
+vajrayana/travels.places.11.description.2	In the ninth century King Langdarma turned against Buddhism. The monasteries suffered most, and some of the tantric lines went on out of sight. Other teachings had been hidden for safekeeping and came to light again from the eleventh century on, as treasures (terma). One of the early figures of this tradition, Nyangral Nyima Özer (1124–1192), wrote the first full life of Padmasambhava.
+vajrayana/travels.places.11.citation	Berzin, Study Buddhism; 84000, Old Tantras; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Samye’, ‘Padmasambhava’, ‘Guhyagarbha tantra’ and ‘Nyingma’
+vajrayana/travels.places.11.links.0.label	The early period →
+vajrayana/travels.places.11.links.0.url	https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-tibet/history-of-the-early-period-of-buddhism-bon-in-tibet/from-king-trisong-detsen-to-the-revival-of-buddhism
+vajrayana/travels.places.11.links.1.label	Samye →
+vajrayana/travels.places.11.links.1.url	https://en.wikipedia.org/wiki/Samye
+vajrayana/travels.places.11.links.2.label	The Old Tantras →
+vajrayana/travels.places.11.links.2.url	tripitaka.html
+vajrayana/travels.places.12.name	Tibet: the later wave
+vajrayana/travels.places.12.native	phyi dar — the Sarma, ‘new translation’ schools
+vajrayana/travels.places.12.map	sarma
+vajrayana/travels.places.12.description.0	A second wave began in the late tenth century, in the west. King Yeshe Ö sent Rinchen Zangpo (958–1055) and other young men to Kashmir to study. Rinchen Zangpo is said to have founded more than a hundred monasteries on his return. One of them, Tabo, dates from 996 and has been in use ever since. Atiśa arrived in 1042 and spent three years at Tholing, the king’s own foundation. The Kadam school grew from his students.
+vajrayana/travels.places.12.description.1	Throughout the eleventh century Tibetans crossed the mountains to India and Nepal, trained under the tantric masters, translated afresh and brought teachers home. The schools that grew from this wave are the Sarma. They differ mainly in which Indian lineage each one received. They order the tantras in four classes, with the Unexcelled Yoga Tantras at the summit.
+vajrayana/travels.places.12.description.2	Nowhere else were the tantras gathered on this scale. They have divisions of their own in the Kangyur, and the Tengyur adds more than two and a half thousand treatises on them (Toh 1180–3785).
+vajrayana/travels.places.12.contents.0	Sakya, ‘grey earth’: named after the ground where Khön Könchok Gyalpo built the monastery in 1073. He was a student of the translator Drokmi, who received the Path and Fruit (Lamdré) from Gayadhara. The teaching goes back to the Indian master Virūpa and is based on the Hevajra Tantra.
+vajrayana/travels.places.12.contents.1	Kagyu, ‘oral lineage’: Marpa (1012–1097) brought back the teachings of Nāropa and Maitrīpa, Mahāmudrā and the six yogas among them. They passed to Milarepa, and from him to Gampopa (1079–1153), who joined them with the Kadam training. The Karma, Drikung and Drukpa Kagyu descend from his students.
+vajrayana/travels.places.12.contents.2	Shangpa: Khyungpo Naljor travelled to India seven times and studied with two yoginīs, Niguma and Sukhasiddhi. The school is named after the Shang valley, where he had his monastery.
+vajrayana/travels.places.12.contents.3	Jonang: holds the Kālacakra as its main practice. It goes back to Yumo Mikyo Dorje and became widely known through Dolpopa in the fourteenth century. Its home today is in Amdo, in the north-east.
+vajrayana/travels.places.12.contents.4	Gelug, ‘tradition of virtue’: Tsongkhapa (1357–1419) and his students founded Ganden in 1409. He drew on many lineages, above all on Atiśa’s Kadam, which the school sees itself as continuing. The Dalai Lamas belong to it.
+vajrayana/travels.places.12.citation	Berzin, Study Buddhism; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Jonang Foundation; Wikipedia, ‘Rinchen Zangpo’, ‘Tabo Monastery’, ‘Tholing Monastery’, ‘Sakya’, ‘Kagyu’, ‘Shangpa Kagyu’, ‘Jonang’ and ‘Gelug’
+vajrayana/travels.places.12.links.0.label	The four classes of tantra →
+vajrayana/travels.places.12.links.0.url	teachings.html
+vajrayana/travels.places.12.links.1.label	The tantric basket →
+vajrayana/travels.places.12.links.1.url	tripitaka.html
+vajrayana/travels.places.12.links.2.label	Redefining Tibetan Buddhism →
+vajrayana/travels.places.12.links.2.url	https://middlewaymusings.com/posts/redefining-tibetan-buddhism/
+vajrayana/travels.places.12.links.3.label	Jonang Foundation →
+vajrayana/travels.places.12.links.3.url	https://jonangfoundation.org/history
+vajrayana/travels.note.heading	Follow the pilgrims
+vajrayana/travels.note.body	Some of the accounts on this page come from three Chinese monks who went to see for themselves: Faxian (travelling 399–414), Xuanzang (seventh century) and Yijing (635–713). Their routes, the places they describe and the people they met are mapped in full at <a href="https://journey.middlewaymusings.com" target="_blank" rel="noopener">Journey to the West</a>.
 vajrayana/tripitaka.title	The Four Baskets
-vajrayana/tripitaka.intro	The Vajrayāna carries everything the earlier vehicles gathered — the three baskets, expanded by the Mahāyāna — and adds a basket of its own: the tantric word of the Buddha, the Vidyādhara Piṭaka. Sections are marked by the vehicle that contributed them.
-vajrayana/tripitaka.system.name	84000 (Kangyur sections) · Study Buddhism (fourfold classification)
+vajrayana/tripitaka.intro	The Vajrayāna carries everything the earlier vehicles gathered — the three baskets, expanded by the Mahāyāna — and adds a basket of its own: the tantric word of the Buddha, the Vidyādhara Piṭaka. The Tibetan and Chinese canons hold much of the same literature in a different order, so their catalogue numbers are given side by side: Toh for the Tibetan, T for the Chinese. Sections are marked by the vehicle that contributed them.
+vajrayana/tripitaka.system.name	84000 (Kangyur sections) · CBETA (Chinese canon) · Study Buddhism (fourfold classification)
 vajrayana/tripitaka.system.url	https://84000.co/collections/kangyur
-vajrayana/tripitaka.system.note	tantric sections of the Degé Kangyur per 84000; four classes per studybuddhism.com
+vajrayana/tripitaka.system.note	tantric sections of the Degé Kangyur per 84000 (Toh); Taishō numbers of the Chinese canon per CBETA (T); four classes per studybuddhism.com
 vajrayana/tripitaka.baskets.0.name	Sūtra Piṭaka
 vajrayana/tripitaka.baskets.0.native	The basket of discourses
-vajrayana/tripitaka.baskets.0.origin	sravaka
-vajrayana/tripitaka.baskets.0.description	The discourse basket, inherited whole and vastly expanded: to the early collections the Mahāyāna adds the great sūtra sections of the Kangyur.
+vajrayana/tripitaka.baskets.0.art	basket-sutra
+vajrayana/tripitaka.baskets.0.description	The discourse basket, inherited whole and vastly expanded: to the early collections the Mahāyāna adds the great sūtras, gathered in the Tibetan Kangyur and in the Chinese canon.
 vajrayana/tripitaka.baskets.0.sections.0.name	The Nikāyas / Āgamas
-vajrayana/tripitaka.baskets.0.sections.0.native	the early discourses
+vajrayana/tripitaka.baskets.0.sections.0.native	the early discourses · T 1–151
 vajrayana/tripitaka.baskets.0.sections.0.origin	sravaka
 vajrayana/tripitaka.baskets.0.sections.0.description	The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.
-vajrayana/tripitaka.baskets.0.sections.0.contents.0	Dīgha Nikāya — long discourses
-vajrayana/tripitaka.baskets.0.sections.0.contents.1	Majjhima Nikāya — middle discourses
-vajrayana/tripitaka.baskets.0.sections.0.contents.2	Saṃyutta Nikāya — linked discourses
-vajrayana/tripitaka.baskets.0.sections.0.contents.3	Aṅguttara Nikāya — numbered discourses
+vajrayana/tripitaka.baskets.0.sections.0.contents.0	Dīgha Nikāya — long discourses · Dīrgha Āgama, T 1
+vajrayana/tripitaka.baskets.0.sections.0.contents.1	Majjhima Nikāya — middle discourses · Madhyama Āgama, T 26
+vajrayana/tripitaka.baskets.0.sections.0.contents.2	Saṃyutta Nikāya — linked discourses · Saṃyukta Āgama, T 99
+vajrayana/tripitaka.baskets.0.sections.0.contents.3	Aṅguttara Nikāya — numbered discourses · Ekottarika Āgama, T 125
 vajrayana/tripitaka.baskets.0.sections.0.contents.4	Khuddaka Nikāya — minor collection
 vajrayana/tripitaka.baskets.0.sections.1.name	Perfection of Wisdom
-vajrayana/tripitaka.baskets.0.sections.1.native	Prajñāpāramitā · Toh 8–30
+vajrayana/tripitaka.baskets.0.sections.1.native	Prajñāpāramitā · Toh 8–30 · T 220–261
 vajrayana/tripitaka.baskets.0.sections.1.origin	mahayana
 vajrayana/tripitaka.baskets.0.sections.1.description	The sūtras on the perfection of wisdom, from the vast Hundred Thousand Lines down to the brief Heart Sūtra. These are the core of the second turning: the emptiness of all phenomena, and the bodhisattva who trains in it without grasping.
+vajrayana/tripitaka.baskets.0.sections.1.contents.0	Twenty-Five Thousand Lines — Toh 9 · T 223
+vajrayana/tripitaka.baskets.0.sections.1.contents.1	Eight Thousand Lines — Toh 12 · T 224, first put into Chinese in 179 CE
+vajrayana/tripitaka.baskets.0.sections.1.contents.2	The Diamond Sūtra (Vajracchedikā) — Toh 16 · T 235
+vajrayana/tripitaka.baskets.0.sections.1.contents.3	The Heart Sūtra — Toh 21 · T 251
 vajrayana/tripitaka.baskets.0.sections.2.name	Ornaments of the Buddhas
-vajrayana/tripitaka.baskets.0.sections.2.native	Buddhāvataṃsaka · Toh 44
+vajrayana/tripitaka.baskets.0.sections.2.native	Buddhāvataṃsaka · Toh 44 · T 278–309
 vajrayana/tripitaka.baskets.0.sections.2.origin	mahayana
-vajrayana/tripitaka.baskets.0.sections.2.description	The single great Flower Ornament Sūtra, a Buddha's vision of reality in which all worlds interpenetrate and Vairocana pervades every atom. The cosmic scale of Mahāyāna buddhology gathered in one enormous text.
+vajrayana/tripitaka.baskets.0.sections.2.description	The single great Flower Ornament Sūtra, a Buddha’s vision of reality in which all worlds interpenetrate and Vairocana pervades every atom. The cosmic scale of Mahāyāna buddhology gathered in one enormous text. In China a whole school, the Huayan, took its name and its outlook from it.
+vajrayana/tripitaka.baskets.0.sections.2.contents.0	The Ten Bhūmis (Daśabhūmika) — Toh 44, chapter 31
+vajrayana/tripitaka.baskets.0.sections.2.contents.1	The Stem Array (Gaṇḍavyūha), the pilgrimage of Sudhana — Toh 44, chapter 45
 vajrayana/tripitaka.baskets.0.sections.3.name	Heap of Jewels
-vajrayana/tripitaka.baskets.0.sections.3.native	Ratnakūṭa · Toh 45–93
+vajrayana/tripitaka.baskets.0.sections.3.native	Ratnakūṭa · Toh 45–93 · T 310–373
 vajrayana/tripitaka.baskets.0.sections.3.origin	mahayana
 vajrayana/tripitaka.baskets.0.sections.3.description	A traditional gathering of forty-nine sūtras on diverse Mahāyāna themes — the bodhisattva's conduct, skilful means, the pure lands, and the nature of mind — collected under one heading.
+vajrayana/tripitaka.baskets.0.sections.3.contents.0	The Array of Amitābha (the longer Sukhāvatīvyūha) — Toh 49 · T 360
 vajrayana/tripitaka.baskets.0.sections.4.name	General Sūtra Section
-vajrayana/tripitaka.baskets.0.sections.4.native	Sūtra · Toh 94–359
+vajrayana/tripitaka.baskets.0.sections.4.native	Sūtra · Toh 94–359 · T 262–277, 374–847
 vajrayana/tripitaka.baskets.0.sections.4.origin	mahayana
-vajrayana/tripitaka.baskets.0.sections.4.description	The largest section: several hundred discourses that fall under no other heading, among them the Play in Full (Lalitavistara), the Golden Light and the Nirvāṇa Sūtra, alongside countless shorter teachings.
+vajrayana/tripitaka.baskets.0.sections.4.description	The largest section: several hundred discourses that fall under no other heading. The Chinese canon arranges them differently, giving the Lotus and the Nirvāṇa divisions of their own. One great sūtra is missing from this section. The Kangyur places the Golden Light among the Action Tantras (Toh 555–557), while the Chinese canon keeps it with the collected sūtras (T 663–665). Its longest Tibetan version was made chiefly from the Chinese of the pilgrim Yijing.
+vajrayana/tripitaka.baskets.0.sections.4.contents.0	The Play in Full (Lalitavistara) — Toh 95 · T 187
+vajrayana/tripitaka.baskets.0.sections.4.contents.1	Unraveling the Intent (Saṃdhinirmocana) — Toh 106 · T 676
+vajrayana/tripitaka.baskets.0.sections.4.contents.2	The Descent into Laṅka (Laṅkāvatāra) — Toh 107 · T 670–672
+vajrayana/tripitaka.baskets.0.sections.4.contents.3	The White Lotus of the Good Dharma (Lotus Sūtra) — Toh 113 · T 262
+vajrayana/tripitaka.baskets.0.sections.4.contents.4	The Display of the Pure Land of Sukhāvatī (the shorter Sukhāvatīvyūha) — Toh 115 · T 366
+vajrayana/tripitaka.baskets.0.sections.4.contents.5	The Great Parinirvāṇa — Toh 119–120 · T 374
+vajrayana/tripitaka.baskets.0.sections.4.contents.6	The Teaching of Vimalakīrti — Toh 176 · T 475
+vajrayana/tripitaka.baskets.0.sections.4.contents.7	The Contemplation of the Buddha of Limitless Life — T 365, preserved only in Chinese
 vajrayana/tripitaka.baskets.1.name	Vinaya Piṭaka
 vajrayana/tripitaka.baskets.1.native	The basket of discipline
+vajrayana/tripitaka.baskets.1.art	basket-vinaya
 vajrayana/tripitaka.baskets.1.origin	sravaka
 vajrayana/tripitaka.baskets.1.description	The discipline basket: the same monastic law, carried by each tradition in its own recension. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages — the Theravāda, the Mūlasarvāstivāda and the Dharmaguptaka.
 vajrayana/tripitaka.baskets.1.sections.0.name	Theravāda Vinaya
@@ -1355,21 +2310,55 @@ vajrayana/tripitaka.baskets.1.sections.0.contents.1	Bhikkhunī Vibhaṅga — nu
 vajrayana/tripitaka.baskets.1.sections.0.contents.2	Khandhakas — monastic procedures
 vajrayana/tripitaka.baskets.1.sections.0.contents.3	Parivāra — summaries and analyses
 vajrayana/tripitaka.baskets.1.sections.1.name	Mūlasarvāstivāda Vinaya
-vajrayana/tripitaka.baskets.1.sections.1.native	The North Indian recension · Toh 1–7
+vajrayana/tripitaka.baskets.1.sections.1.native	The North Indian recension · Toh 1–7 · T 1442–1459
 vajrayana/tripitaka.baskets.1.sections.1.origin	sravaka
-vajrayana/tripitaka.baskets.1.sections.1.description	The most extensive Vinaya to survive — at eighteen volumes it surpasses even the Theravāda recension. These seven texts open the Kangyur, setting out the vows, ordination and communal life the Buddha laid down for monks and nuns, and they govern ordination in Tibet, the Himalayas and Mongolia.
+vajrayana/tripitaka.baskets.1.sections.1.description	The most extensive Vinaya to survive, surpassing even the Theravāda recension. It opens the Kangyur as Toh 1 to 7 and fills thirteen volumes of the Degé edition; the first text alone has seventeen chapters. Tibetans group it into four scriptural divisions: the chapters on communal life, the account of how each vow arose, the minor matters, and the ultimate section. The Prātimokṣa Sūtras, the vows themselves as recited every fortnight, stand beside them. This Vinaya governs ordination in Tibet, the Himalayas and Mongolia. Yijing, who studied it in India, put much of it into Chinese as well.
+vajrayana/tripitaka.baskets.1.sections.1.contents.0	Chapters on Monastic Discipline (Vinayavastu) — Toh 1 · T 1444–1450
+vajrayana/tripitaka.baskets.1.sections.1.contents.1	The Prātimokṣa Sūtras — Toh 2 for monks, Toh 4 for nuns · T 1454–1455
+vajrayana/tripitaka.baskets.1.sections.1.contents.2	Detailed Explanations (Vinayavibhaṅga) — Toh 3 for monks, Toh 5 for nuns · T 1442–1443
+vajrayana/tripitaka.baskets.1.sections.1.contents.3	Minor Matters (Vinayakṣudrakavastu) — Toh 6 · T 1451
+vajrayana/tripitaka.baskets.1.sections.1.contents.4	The Ultimate Section (Vinayottaragrantha) — Toh 7, incomplete, and Toh 7a, complete · part in T 1452
+vajrayana/tripitaka.baskets.1.sections.1.chapters.label	The seventeen chapters of Toh 1
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.0	Going Forth (Pravrajyāvastu) · T 1444
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.1	The Restoration Rite (Poṣadhavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.2	Lifting Restrictions (Pravāraṇāvastu) · T 1446
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.3	The Rains (Varṣāvastu) · T 1445
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.4	Leather (Carmavastu) · T 1447
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.5	Medicines (Bhaiṣajyavastu) · T 1448
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.6	On the Robes (Cīvaravastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.7	On Turning Cloth into Robes (Kaṭhinavastu) · T 1449
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.8	On the Monks of Kauśāmbī (Kośāmbakavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.9	On Formal Acts (Karmavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.10	On a Group of Troublesome Monks (Pāṇḍulohitakavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.11	On Types of Person (Pudgalavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.12	On Penitents (Pārivāsikavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.13	On Suspending the Restoration Rites (Poṣadhasthāpanavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.14	On Shelter (Śayanāsanavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.15	On Disputes (Adhikaraṇavastu)
+vajrayana/tripitaka.baskets.1.sections.1.chapters.items.16	On Schisms in the Saṅgha (Saṅghabhedavastu) · T 1450
+vajrayana/tripitaka.baskets.1.sections.1.links.0.label	Read Toh 1–7 at 84000 →
+vajrayana/tripitaka.baskets.1.sections.1.links.0.url	https://84000.co/canon/discipline
 vajrayana/tripitaka.baskets.1.sections.2.name	Dharmaguptaka Vinaya
-vajrayana/tripitaka.baskets.1.sections.2.native	The North Indian recension · Sifen lü, the ‘Four-Part Vinaya’
+vajrayana/tripitaka.baskets.1.sections.2.native	The North Indian recension · Sifen lü 四分律, the ‘Four-Part Vinaya’ · T 1428
 vajrayana/tripitaka.baskets.1.sections.2.origin	sravaka
-vajrayana/tripitaka.baskets.1.sections.2.description	The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan.
+vajrayana/tripitaka.baskets.1.sections.2.description	The third surviving Vinaya, also North Indian in origin and also extensive, carried into Chinese translation as the Four-Part Vinaya. It governs monastic ordination throughout East Asia to this day — in China, Korea and Vietnam and among the Chinese communities of South-East Asia, and historically in Japan. Its great Chinese commentator, Daoxuan (596–667), held it to be ‘partially in accord with the greater vehicle’, and Chinese ordinations add the bodhisattva precepts to it.
+vajrayana/tripitaka.baskets.1.sections.2.links.0.label	On the bodhisattva precepts →
+vajrayana/tripitaka.baskets.1.sections.2.links.0.url	teachings.html
+vajrayana/tripitaka.baskets.1.sections.3.name	Vinayas Preserved in Chinese
+vajrayana/tripitaka.baskets.1.sections.3.native	T 1421, 1425, 1435
+vajrayana/tripitaka.baskets.1.sections.3.origin	sravaka
+vajrayana/tripitaka.baskets.1.sections.3.description	The Chinese canon also keeps the complete Vinayas of three schools whose ordination lines have ended. Faxian went to India in search of Vinaya texts, and he helped translate the Mahāsāṃghika code after his return.
+vajrayana/tripitaka.baskets.1.sections.3.contents.0	Mahīśāsaka, the ‘Five-Part Vinaya’ — T 1421
+vajrayana/tripitaka.baskets.1.sections.3.contents.1	Mahāsāṃghika — T 1425
+vajrayana/tripitaka.baskets.1.sections.3.contents.2	Sarvāstivāda, the ‘Ten Recitations’ — T 1435
 vajrayana/tripitaka.baskets.2.name	Abhidharma Piṭaka & Śāstras
 vajrayana/tripitaka.baskets.2.native	The basket of higher doctrine
-vajrayana/tripitaka.baskets.2.origin	sravaka
-vajrayana/tripitaka.baskets.2.description	The analytic basket, grown outward: to the seven early books the Mahāyāna adds the whole treatise literature of the Indian masters.
-vajrayana/tripitaka.baskets.2.sections.0.name	The Seven Books
-vajrayana/tripitaka.baskets.2.sections.0.native	Theravāda Abhidhamma
+vajrayana/tripitaka.baskets.2.art	basket-abhidharma
+vajrayana/tripitaka.baskets.2.description	The analytic basket, grown outward. Tibetan teachers call the treatises of the Śrāvakayāna the lower Abhidharma and those of the Mahāyāna the higher Abhidharma. The whole of the Tengyur, the ‘translated treatises’ of the Indian masters, is gathered here, together with its Chinese counterparts.
+vajrayana/tripitaka.baskets.2.sections.0.name	The Seven Books of the Theravāda
+vajrayana/tripitaka.baskets.2.sections.0.native	Theravāda Abhidhamma · Pali
 vajrayana/tripitaka.baskets.2.sections.0.origin	sravaka
-vajrayana/tripitaka.baskets.2.sections.0.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.
+vajrayana/tripitaka.baskets.2.sections.0.description	A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, drawing out what the suttas teach.
 vajrayana/tripitaka.baskets.2.sections.0.contents.0	Dhammasaṅgaṇī
 vajrayana/tripitaka.baskets.2.sections.0.contents.1	Vibhaṅga
 vajrayana/tripitaka.baskets.2.sections.0.contents.2	Dhātukathā
@@ -1377,22 +2366,70 @@ vajrayana/tripitaka.baskets.2.sections.0.contents.3	Puggalapaññatti
 vajrayana/tripitaka.baskets.2.sections.0.contents.4	Kathāvatthu
 vajrayana/tripitaka.baskets.2.sections.0.contents.5	Yamaka
 vajrayana/tripitaka.baskets.2.sections.0.contents.6	Paṭṭhāna
-vajrayana/tripitaka.baskets.2.sections.1.name	The Śāstras
-vajrayana/tripitaka.baskets.2.sections.1.native	Tengyur — the translated treatises
-vajrayana/tripitaka.baskets.2.sections.1.origin	mahayana
-vajrayana/tripitaka.baskets.2.sections.1.description	The treatises and commentaries of the great Indian masters — Nāgārjuna, Asaṅga, Vasubandhu and their heirs — which Tibet gathered as the Tengyur, the "translated treatises". Here the higher doctrine grows into the Madhyamaka and Yogācāra corpora.
+vajrayana/tripitaka.baskets.2.sections.1.name	Lower Abhidharma
+vajrayana/tripitaka.baskets.2.sections.1.native	mngon pa ’og ma · Toh 4086–4103 · T 1536–1563
+vajrayana/tripitaka.baskets.2.sections.1.origin	sravaka
+vajrayana/tripitaka.baskets.2.sections.1.description	The Tibetan name for the Abhidharma of the Śrāvakayāna as a whole. In Tibet and China this meant above all the Sarvāstivāda, who had seven books of their own. All seven survive in full only in Chinese; the Tengyur keeps part of one. Vasubandhu’s Treasury gathers the system into a single work, and it has been the main Abhidharma textbook of the Tibetan colleges since the fifteenth century.
+vajrayana/tripitaka.baskets.2.sections.1.contents.0	Saṅgītiparyāya — T 1536
+vajrayana/tripitaka.baskets.2.sections.1.contents.1	Dharmaskandha — T 1537
+vajrayana/tripitaka.baskets.2.sections.1.contents.2	Prajñaptiśāstra — T 1538 · part in Toh 4086–4088
+vajrayana/tripitaka.baskets.2.sections.1.contents.3	Vijñānakāya — T 1539
+vajrayana/tripitaka.baskets.2.sections.1.contents.4	Dhātukāya — T 1540
+vajrayana/tripitaka.baskets.2.sections.1.contents.5	Prakaraṇapāda — T 1541–1542
+vajrayana/tripitaka.baskets.2.sections.1.contents.6	Jñānaprasthāna — T 1543–1544
+vajrayana/tripitaka.baskets.2.sections.1.contents.7	Mahāvibhāṣā, the great commentary — T 1545
+vajrayana/tripitaka.baskets.2.sections.1.contents.8	The Treasury of Abhidharma (Abhidharmakośa), Vasubandhu — Toh 4089–4090 · T 1558–1559
+vajrayana/tripitaka.baskets.2.sections.2.name	Higher Abhidharma
+vajrayana/tripitaka.baskets.2.sections.2.native	mngon pa gong ma · Toh 3786–4085 · T 1564–1627
+vajrayana/tripitaka.baskets.2.sections.2.origin	mahayana
+vajrayana/tripitaka.baskets.2.sections.2.description	The Tibetan name for the treatises of the Mahāyāna as a whole: the Middle Way of Nāgārjuna and his heirs as much as the Yogācāra of Asaṅga and Vasubandhu. China received the same two traditions. ‘There are but two kinds of the so-called Mahāyāna,’ wrote Yijing in the record he sent home in 692. ‘First, the Mādhyamika; second, the Yoga.’
+vajrayana/tripitaka.baskets.2.sections.2.contents.0	Perfection of Wisdom treatises — Toh 3786–3823
+vajrayana/tripitaka.baskets.2.sections.2.contents.1	Middle Way (Madhyamaka) — Toh 3824–3980 · T 1564–1578
+vajrayana/tripitaka.baskets.2.sections.2.contents.2	Nāgārjuna, Fundamental Treatise on the Middle Way — Toh 3824 · T 1564
+vajrayana/tripitaka.baskets.2.sections.2.contents.3	Sūtra commentary — Toh 3981–4019
+vajrayana/tripitaka.baskets.2.sections.2.contents.4	Mind Only (Yogācāra) — Toh 4020–4085 · T 1579–1627
+vajrayana/tripitaka.baskets.2.sections.2.contents.5	The Levels of Spiritual Practice (Yogācārabhūmi) — Toh 4035 · T 1579
+vajrayana/tripitaka.baskets.2.sections.2.contents.6	Asaṅga, Compendium of Abhidharma (Abhidharmasamuccaya) — Toh 4049 · T 1605
+vajrayana/tripitaka.baskets.2.sections.2.citation	Yijing, A Record of the Buddhist Religion, trans. Takakusu (1896), p. 15
+vajrayana/tripitaka.baskets.2.sections.3.name	The Wider Tengyur
+vajrayana/tripitaka.baskets.2.sections.3.native	bstan ’gyur — the translated treatises
+vajrayana/tripitaka.baskets.2.sections.3.origin	mahayana
+vajrayana/tripitaka.baskets.2.sections.3.description	The rest of the treatise collection: hymns of praise, manuals of Vinaya, tales of the Buddha’s previous lives, letters of advice, logic, and the arts and sciences.
+vajrayana/tripitaka.baskets.2.sections.3.contents.0	Praises — Toh 1109–1179
+vajrayana/tripitaka.baskets.2.sections.3.contents.1	Vinaya treatises — Toh 4104–4149
+vajrayana/tripitaka.baskets.2.sections.3.contents.2	The Buddha’s previous lives — Toh 4150–4157
+vajrayana/tripitaka.baskets.2.sections.3.contents.3	Epistles — Toh 4158–4202
+vajrayana/tripitaka.baskets.2.sections.3.contents.4	Logic and epistemology — Toh 4203–4268
+vajrayana/tripitaka.baskets.2.sections.3.contents.5	Language, medicine, the arts and sciences — Toh 4269–4464
+vajrayana/tripitaka.baskets.2.sections.4.name	Tantra Treatises
+vajrayana/tripitaka.baskets.2.sections.4.native	Toh 1180–3785
+vajrayana/tripitaka.baskets.2.sections.4.origin	vajrayana
+vajrayana/tripitaka.baskets.2.sections.4.description	By number of texts the largest part of the Tengyur: commentaries, instructions and liturgies on the tantras by the Indian masters.
+vajrayana/tripitaka.baskets.2.sections.5.name	Chinese Treatises and Schools
+vajrayana/tripitaka.baskets.2.sections.5.native	T 1693–2025
+vajrayana/tripitaka.baskets.2.sections.5.origin	mahayana
+vajrayana/tripitaka.baskets.2.sections.5.description	The Chinese canon does not stop at translation. It also gathers what Chinese masters wrote: commentaries on the sūtras, and the works of the Vinaya, Tiantai, Huayan, Pure Land and Chan traditions.
+vajrayana/tripitaka.baskets.2.sections.5.contents.0	Vinaya — Daoxuan’s commentary on the Four-Part Vinaya, T 1804
+vajrayana/tripitaka.baskets.2.sections.5.contents.1	Tiantai — Zhiyi, The Great Calming and Contemplation, T 1911
+vajrayana/tripitaka.baskets.2.sections.5.contents.2	Huayan — Fazang, Treatise on the Five Teachings, T 1866
+vajrayana/tripitaka.baskets.2.sections.5.contents.3	Pure Land — Shandao’s commentary on the Contemplation Sūtra, T 1753; Tanluan, T 1819; Daochuo, T 1958
+vajrayana/tripitaka.baskets.2.sections.5.contents.4	Chan — The Platform Sūtra of the Sixth Patriarch, T 2008; The Blue Cliff Record, T 2003
+vajrayana/tripitaka.baskets.2.sections.5.contents.5	Chan monastic life — Baizhang’s Rules of Purity, in the Yuan-dynasty recension, T 2025
+vajrayana/tripitaka.baskets.2.sections.5.links.0.label	On Chan and Pure Land practice →
+vajrayana/tripitaka.baskets.2.sections.5.links.0.url	teachings.html
 vajrayana/tripitaka.baskets.3.name	Vidyādhara Piṭaka
 vajrayana/tripitaka.baskets.3.native	The basket of the awareness-holders — rig 'dzin sde snod
+vajrayana/tripitaka.baskets.3.art	basket-vidyadhara
 vajrayana/tripitaka.baskets.3.origin	vajrayana
 vajrayana/tripitaka.baskets.3.description	The tantric word of the Buddha, held as a basket of its own — the collection the pilgrim Yijing already reported as the Vidyādhara Piṭaka. Its divisions follow the tantric sections of the Degé Kangyur. Nor is the tantric canon only Tibetan: the East Asian esoteric transmission, carried from Tang China to Japan by Kūkai and maintained by the Shingon school, preserves the Mahāvairocana and Tattvasaṃgraha cycles to this day.
 vajrayana/tripitaka.baskets.3.sections.0.name	Tantra Collection
 vajrayana/tripitaka.baskets.3.sections.0.native	rgyud 'bum
 vajrayana/tripitaka.baskets.3.sections.0.origin	vajrayana
 vajrayana/tripitaka.baskets.3.sections.0.description	The main body of the Kangyur's tantras. The Sarma schools sort them into four ascending classes — action, conduct, yoga and unexcelled yoga — graded by how far each moves from outer ritual towards inner yoga.
-vajrayana/tripitaka.baskets.3.sections.0.contents.0	Action tantra (kriyā)
-vajrayana/tripitaka.baskets.3.sections.0.contents.1	Conduct tantra (caryā)
-vajrayana/tripitaka.baskets.3.sections.0.contents.2	Yoga tantra (incl. Tattvasaṃgraha, Sarvadurgatipariśodhana)
-vajrayana/tripitaka.baskets.3.sections.0.contents.3	Unexcelled yoga tantra (incl. Guhyasamāja, Saṃvarodaya)
+vajrayana/tripitaka.baskets.3.sections.0.contents.0	Action tantra (kriyā), incl. the Golden Light (Suvarṇaprabhāsa) — Toh 555–557 · T 663–665
+vajrayana/tripitaka.baskets.3.sections.0.contents.1	Conduct tantra (caryā), incl. the Mahāvairocana — Toh 494 · T 848
+vajrayana/tripitaka.baskets.3.sections.0.contents.2	Yoga tantra, incl. the Tattvasaṃgraha — Toh 479 · T 865, 882 — and the Sarvadurgatipariśodhana
+vajrayana/tripitaka.baskets.3.sections.0.contents.3	Unexcelled yoga tantra, incl. the Guhyasamāja — Toh 442 · T 885 — the Hevajra — Toh 417–418 · T 892 — and the Saṃvarodaya
 vajrayana/tripitaka.baskets.3.sections.1.name	Kālacakra
 vajrayana/tripitaka.baskets.3.sections.1.native	Wheel of Time
 vajrayana/tripitaka.baskets.3.sections.1.origin	vajrayana
@@ -1405,3 +2442,13 @@ vajrayana/tripitaka.baskets.3.sections.3.name	Incantations
 vajrayana/tripitaka.baskets.3.sections.3.native	dhāraṇī
 vajrayana/tripitaka.baskets.3.sections.3.origin	vajrayana
 vajrayana/tripitaka.baskets.3.sections.3.description	Mnemonic incantations that condense a teaching or a protection into a formula for recitation. Shared with the sūtra tradition, they are gathered here as the compact, spoken edge of the tantric word.
+vajrayana/tripitaka.baskets.3.sections.4.name	The East Asian Esoteric Canon
+vajrayana/tripitaka.baskets.3.sections.4.native	Mijiao 密教 · T 848–1420
+vajrayana/tripitaka.baskets.3.sections.4.origin	vajrayana
+vajrayana/tripitaka.baskets.3.sections.4.description	The Chinese canon has its own esoteric division, built up at the Tang court in the eighth century. Śubhakarasiṃha translated the Mahāvairocana Sūtra in 724–725. Amoghavajra brought the Vajraśekhara corpus from Sri Lanka, where he had received it in the 740s. The Shingon school of Japan rests on these two cycles.
+vajrayana/tripitaka.baskets.3.sections.4.contents.0	Mahāvairocana Sūtra, trans. Śubhakarasiṃha and Yixing — T 848
+vajrayana/tripitaka.baskets.3.sections.4.contents.1	Tattvasaṃgraha, first part, trans. Amoghavajra — T 865
+vajrayana/tripitaka.baskets.3.sections.4.contents.2	Ritual manual of the Vajraśekhara, trans. Vajrabodhi — T 866
+vajrayana/tripitaka.baskets.3.sections.4.contents.3	Outline of the eighteen assemblies, Amoghavajra — T 869
+vajrayana/tripitaka.baskets.3.sections.4.links.0.label	How these texts travelled →
+vajrayana/tripitaka.baskets.3.sections.4.links.0.url	travels.html

@@ -1,13 +1,13 @@
 {
-  "intro": "El Vajrayāna hereda las treinta y dos marcas y los ochenta signos exactamente tal como los describe el Lalitavistara; los tantras los entienden como las perfecciones del cuerpo de vajra, aunque nuestras fuentes no atestiguan una lectura tántrica marca por marca.",
+  "intro": "El Vajrayāna hereda las treinta y dos marcas y las ochenta señales exactamente tal como las describe el Lalitavistara; los tantras las entienden como las perfecciones del cuerpo de vajra, aunque nuestras fuentes no atestiguan una lectura tántrica marca por marca.",
   "source": "Lalitavistara Sūtra (Toh 95)",
   "major": {
     "1": {
-      "description": "Sus pies son parejos y bien asentados, y descansan planos y uniformes sobre el suelo.",
+      "description": "Sus pies son uniformes y están bien asentados, apoyándose planos y por igual sobre el suelo.",
       "meaning": null
     },
     "2": {
-      "description": "En las palmas de sus manos de largos dedos y en las plantas de sus pies de largos dedos hay hermosas ruedas de mil radios, cada una con centro y llanta.",
+      "description": "En las palmas de sus manos y en las plantas de sus pies, de dedos largos, hay hermosas ruedas de mil radios, cada una con centro y llanta.",
       "meaning": null
     },
     "3": {
@@ -15,7 +15,7 @@
       "meaning": null
     },
     "4": {
-      "description": "Los dedos de sus manos y de sus pies son largos.",
+      "description": "Sus dedos de manos y pies son largos.",
       "meaning": null
     },
     "5": {
@@ -23,7 +23,7 @@
       "meaning": null
     },
     "6": {
-      "description": "Los dedos de sus manos y de sus pies están unidos por una fina membrana.",
+      "description": "Sus dedos de manos y pies están unidos por una fina membrana.",
       "meaning": null
     },
     "7": {
@@ -35,11 +35,11 @@
       "meaning": null
     },
     "9": {
-      "description": "Cuando está de pie, erguido, sus manos le llegan a las rodillas.",
+      "description": "Cuando se yergue, sus manos le llegan a las rodillas.",
       "meaning": null
     },
     "10": {
-      "description": "Sus partes íntimas están bien recogidas en su vaina.",
+      "description": "Sus partes íntimas están bien recogidas.",
       "meaning": null
     },
     "11": {
@@ -63,7 +63,7 @@
       "meaning": null
     },
     "16": {
-      "description": "Siete partes de su cuerpo son bien redondeadas y llenas.",
+      "description": "Siete partes de su cuerpo están bien redondeadas y son plenas.",
       "meaning": null
     },
     "17": {
@@ -71,15 +71,15 @@
       "meaning": null
     },
     "18": {
-      "description": "Su pecho es ancho y lleno.",
+      "description": "Su pecho es ancho y pleno.",
       "meaning": null
     },
     "19": {
-      "description": "La envergadura de sus brazos y su estatura son iguales, como el árbol de baniano.",
+      "description": "La envergadura de sus brazos y su estatura son iguales, como el baniano.",
       "meaning": null
     },
     "20": {
-      "description": "Sus hombros son bien redondeados.",
+      "description": "Sus hombros están bien redondeados.",
       "meaning": null
     },
     "21": {
@@ -142,31 +142,31 @@
       "description": "Sus uñas son brillantes."
     },
     "4": {
-      "description": "Los dedos de sus manos y de sus pies son redondeados."
+      "description": "Sus dedos de manos y pies son redondeados."
     },
     "5": {
-      "description": "Los dedos de sus manos y de sus pies son largos."
+      "description": "Sus dedos de manos y pies son largos."
     },
     "6": {
-      "description": "Los dedos de sus manos y de sus pies son bien proporcionados."
+      "description": "Sus dedos de manos y pies están bien proporcionados."
     },
     "7": {
       "description": "Sus venas no sobresalen."
     },
     "8": {
-      "description": "Los huesos de sus tobillos no sobresalen."
+      "description": "Sus tobillos no sobresalen."
     },
     "9": {
       "description": "Sus articulaciones no son visibles."
     },
     "10": {
-      "description": "Sus pies son parejos."
+      "description": "Sus pies son uniformes."
     },
     "11": {
       "description": "Sus talones son anchos."
     },
     "12": {
-      "description": "Las líneas de sus manos son parejas."
+      "description": "Las líneas de sus manos son uniformes."
     },
     "13": {
       "description": "Las líneas de sus manos son nítidas."
@@ -196,16 +196,16 @@
       "description": "Sus brazos son largos."
     },
     "22": {
-      "description": "Su cuerpo es de una limpieza excelente."
+      "description": "Su cuerpo es sumamente limpio."
     },
     "23": {
       "description": "Su cuerpo es suave."
     },
     "24": {
-      "description": "Su cuerpo no muestra miedo ni vacilación."
+      "description": "Su cuerpo no muestra ni miedo ni vacilación."
     },
     "25": {
-      "description": "Su cuerpo es bien proporcionado."
+      "description": "Su cuerpo está bien proporcionado."
     },
     "26": {
       "description": "Su cuerpo es heroico."
@@ -214,7 +214,7 @@
       "description": "Su cuerpo es hermoso."
     },
     "28": {
-      "description": "Su cuerpo es de porte sereno."
+      "description": "Su cuerpo está bien compuesto."
     },
     "29": {
       "description": "Sus rótulas son anchas, grandes y bien desarrolladas."
@@ -229,16 +229,16 @@
       "description": "Su cuerpo es recto."
     },
     "33": {
-      "description": "Su cuerpo es de buena estructura."
+      "description": "Su cuerpo está bien estructurado."
     },
     "34": {
       "description": "Su ombligo es profundo."
     },
     "35": {
-      "description": "Su ombligo no es torcido."
+      "description": "Su ombligo no está torcido."
     },
     "36": {
-      "description": "Su ombligo se estrecha en espiral."
+      "description": "Su ombligo se estrecha con gracia."
     },
     "37": {
       "description": "Como un sabio, su conducta es muy pura."
@@ -247,7 +247,7 @@
       "description": "Es extraordinariamente atractivo."
     },
     "39": {
-      "description": "Su aspecto es puro."
+      "description": "Su apariencia es pura."
     },
     "40": {
       "description": "Resplandece con una luz que disipa la oscuridad."
@@ -256,13 +256,13 @@
       "description": "Se mueve con el andar sereno de un elefante."
     },
     "42": {
-      "description": "Se mueve con el paso de un león."
+      "description": "Se mueve con la zancada de un león."
     },
     "43": {
       "description": "Se mueve con el paso de un gran toro."
     },
     "44": {
-      "description": "Se mueve con el deslizarse de un cisne."
+      "description": "Se mueve con la elegancia de un cisne."
     },
     "45": {
       "description": "Sus pasos siempre giran hacia la derecha."
@@ -271,7 +271,7 @@
       "description": "Sus costados son redondeados."
     },
     "47": {
-      "description": "Sus costados son bien proporcionados."
+      "description": "Sus costados están bien proporcionados."
     },
     "48": {
       "description": "Sus costados son rectos."
@@ -280,16 +280,16 @@
       "description": "Su cintura es esbelta, como la curva de un arco."
     },
     "50": {
-      "description": "Su cuerpo está libre de manchas y de lunares oscuros."
+      "description": "Su cuerpo está libre de imperfecciones y manchas oscuras."
     },
     "51": {
-      "description": "Sus caninos son redondeados."
+      "description": "Sus dientes caninos son redondeados."
     },
     "52": {
-      "description": "Sus caninos son afilados y bien espaciados."
+      "description": "Sus caninos son afilados y están bien espaciados."
     },
     "53": {
-      "description": "Su nariz es elegantemente alta."
+      "description": "Su nariz es alta y elegante."
     },
     "54": {
       "description": "Sus ojos son claros."
@@ -310,7 +310,7 @@
       "description": "Sus ojos se asemejan a lotos azules."
     },
     "60": {
-      "description": "Sus cejas son parejas."
+      "description": "Sus cejas son uniformes."
     },
     "61": {
       "description": "Sus cejas son espesas."
@@ -322,16 +322,16 @@
       "description": "Sus cejas son continuas."
     },
     "64": {
-      "description": "Sus cejas se afinan en las puntas."
+      "description": "Sus cejas se afinan hacia los extremos."
     },
     "65": {
-      "description": "Sus mejillas son llenas."
+      "description": "Tiene las mejillas llenas."
     },
     "66": {
-      "description": "Sus mejillas son parejas."
+      "description": "Sus mejillas son uniformes."
     },
     "67": {
-      "description": "Sus mejillas son sin tacha."
+      "description": "Sus mejillas no tienen imperfecciones."
     },
     "68": {
       "description": "Sus mejillas están libres de todo rubor de agresividad."
@@ -343,7 +343,7 @@
       "description": "Entre sus cejas hay un mechón de vello perfecto."
     },
     "71": {
-      "description": "Su rostro y su frente son bien proporcionados."
+      "description": "Su rostro y su frente están bien proporcionados."
     },
     "72": {
       "description": "Su cabeza es grande."
@@ -352,7 +352,7 @@
       "description": "Su cabello es negro."
     },
     "74": {
-      "description": "Su cabello es parejo."
+      "description": "Su cabello es uniforme."
     },
     "75": {
       "description": "Su cabello es fragante."

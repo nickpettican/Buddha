@@ -36,6 +36,7 @@ const LIGHTING = {
 // dist multiplies the model's max dimension. Tuned by eye against the scan.
 export const ANCHORS = {
   full:      { y: 0.52, dist: 1.1 },
+  whole:     { y: 0.52, dist: 2.3 }, // landing's closing scene: room around him for the links
   crown:     { y: 0.97, dist: 0.18 },
   brow:      { y: 0.91, dist: 0.16 },
   eyes:      { y: 0.90, dist: 0.16 },

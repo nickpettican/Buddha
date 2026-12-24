@@ -44,7 +44,12 @@
       "heading": "Twelve deeds, one intention",
       "body": "Everything that follows is display. Birth, the mastery of the arts, the life in the palace, the great departure, the years of striving, the awakening and the first teaching unfold as twelve deeds — a single, deliberate demonstration. A being who had long since perfected the path enacts each stage so that others can see the way and walk it. The striving is real, and it is also shown, for the sake of those watching.",
       "citation": "Lalitavistara Sūtra",
-      "camera": "torso"
+      "camera": "torso",
+      "door": {
+        "href": "deeds.html",
+        "art": "leaf",
+        "label": "Follow all twelve deeds"
+      }
     },
     {
       "eyebrow": "The Golden Light",
@@ -58,14 +63,24 @@
       "heading": "Vairocana, pervading all worlds",
       "body": "In the Flower Ornament Sūtra the Buddha is Vairocana, whose body fills the cosmos. His body pervades all lands in the ten directions; in every single atom he sets up a seat of awakening, and within each atom whole oceans of worlds are held. This is the Buddha seen without limit — not one figure in history but the ground of all worlds, present entire in the smallest mote of dust.",
       "citation": "Avataṃsaka Sūtra",
-      "camera": "crown"
+      "camera": "crown",
+      "door": {
+        "href": "travels.html#afghanistan",
+        "art": "route",
+        "label": "To Bamiyan, where Vairocana stood in the cliff"
+      }
     },
     {
       "eyebrow": "The Vow",
       "heading": "For as long as space endures",
       "body": "The sūtra culminates in the vow of Samantabhadra, the bodhisattva of all-good practice. His aspiration to honour the Buddhas and free every being is boundless and inexhaustible as space itself. As long as worlds and beings remain — and they never come to an end — his practice does not cease. This is the Mahāyāna intention at its fullest reach: awakening undertaken for everyone, without limit in space or time.",
       "citation": "Avataṃsaka Sūtra",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "teachings.html#boat",
+        "art": "boat",
+        "label": "The bodhisattva’s path"
+      }
     },
     {
       "eyebrow": "His Compassion",
@@ -80,6 +95,38 @@
       "body": "The Buddha 'appeared as a human being on this earth' — he spoke and taught in human languages, and recollecting him remains a practice open to anyone: merely 'hearing the word Buddha, recollecting the name Buddha… far surpasses anything mundane that one can ever do.' The instruction is given with the very image before you — Śākyamuni 'seated under the Bodhi tree, on a seat of kuśa grass, his right hand touching the ground, his left hand in the meditation mudrā, his eyes fixed upon you, a faint smile on his lips.' Then simply 'watch the Buddha watching you.'",
       "citation": "Do Tulku Rinpoche, oral teaching on recollecting the Buddha",
       "camera": "eyes"
+    }
+  ],
+  "explore": [
+    {
+      "page": "marks",
+      "art": "footprint",
+      "line": "Thirty-two marks of a great being, and eighty minor ones"
+    },
+    {
+      "page": "deeds",
+      "art": "leaf",
+      "line": "Twelve deeds, one intention"
+    },
+    {
+      "page": "teachings",
+      "art": "deer-wheel",
+      "line": "Three turnings of the wheel, the path and its vows"
+    },
+    {
+      "page": "tripitaka",
+      "art": "basket-sutra",
+      "line": "Three baskets, in the Tibetan and Chinese canons"
+    },
+    {
+      "page": "travels",
+      "art": "route",
+      "line": "Fifteen places, from Afghanistan to Japan"
+    },
+    {
+      "page": "kayas",
+      "art": "moon-water",
+      "line": "The three bodies of a Buddha"
     }
   ]
 }

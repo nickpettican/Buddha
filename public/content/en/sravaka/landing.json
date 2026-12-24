@@ -30,21 +30,36 @@
       "heading": "Under the Bodhi tree",
       "body": "At Uruvelā he found delightful country by a clear-flowing river and sat down, resolved. Being himself subject to birth he sought and reached the unborn; subject to death, he reached the deathless. 'Knowledge and vision arose in me: my release is unshakeable, this is my last birth, there is now no further becoming.' What he had found was deep, hard to see, peaceful and subtle, beyond the reach of mere reasoning, to be known by the wise for themselves.",
       "citation": "Ariyapariyesanā Sutta (MN 26)",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "deeds.html",
+        "art": "leaf",
+        "label": "The four great events of his life"
+      }
     },
     {
       "eyebrow": "The Teacher",
       "heading": "Setting the wheel in motion",
       "body": "He set the supreme Wheel of Dhamma rolling at Isipatana and taught across the rest of a long life, holding nothing back: 'I have taught the Dhamma without making any distinction between secret and public teachings; the Realized One has no closed fist of a tutor.' He named no successor. Instead he left his followers the teaching itself: 'Live as your own island, your own refuge, with the teaching as your refuge, and no other.'",
       "citation": "Mahāparinibbāna Sutta (DN 16)",
-      "camera": "hands"
+      "camera": "hands",
+      "door": {
+        "href": "teachings.html",
+        "art": "wheel",
+        "label": "What he taught, in seven sets"
+      }
     },
     {
       "eyebrow": "The Final Nibbāna",
       "heading": "All conditioned things are impermanent",
       "body": "At Kusinārā, lying between two sal trees, he gave his last words: 'Come now, mendicants, I say to you: conditions fall apart; persist with diligence.' Then, passing up and down through the meditative absorptions, he was fully quenched. As the earth shook, Sakka spoke the truth the Buddha had lived and taught: 'Conditions are impermanent, their nature is to rise and fall; having arisen, they cease — their stilling is blissful.'",
       "citation": "Mahāparinibbāna Sutta (DN 16)",
-      "camera": "full"
+      "camera": "full",
+      "door": {
+        "href": "tripitaka.html",
+        "art": "basket-sutra",
+        "label": "The three baskets that keep his words"
+      }
     },
     {
       "eyebrow": "Recollecting Him",
@@ -52,6 +67,33 @@
       "body": "The Buddha 'appeared as a human being on this earth' — he spoke and taught in human languages, and recollecting him remains a practice open to anyone: merely 'hearing the word Buddha, recollecting the name Buddha… far surpasses anything mundane that one can ever do.' The instruction is given with the very image before you — Śākyamuni 'seated under the Bodhi tree, on a seat of kuśa grass, his right hand touching the ground, his left hand in the meditation mudrā, his eyes fixed upon you, a faint smile on his lips.' Then simply 'watch the Buddha watching you.'",
       "citation": "Do Tulku Rinpoche, oral teaching on recollecting the Buddha",
       "camera": "eyes"
+    }
+  ],
+  "explore": [
+    {
+      "page": "marks",
+      "art": "footprint",
+      "line": "Thirty-two marks of a great being, and eighty minor ones"
+    },
+    {
+      "page": "deeds",
+      "art": "leaf",
+      "line": "Four great events, from Lumbinī to Kusinārā"
+    },
+    {
+      "page": "teachings",
+      "art": "wheel",
+      "line": "Thirty-seven wings to awakening, in seven sets"
+    },
+    {
+      "page": "tripitaka",
+      "art": "basket-sutra",
+      "line": "The three baskets of the Pali Canon"
+    },
+    {
+      "page": "travels",
+      "art": "route",
+      "line": "Nine places, from Sri Lanka to China"
     }
   ]
 }

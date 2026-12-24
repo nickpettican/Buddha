@@ -1,0 +1,337 @@
+{
+  "title": "Where the Teaching Travelled",
+  "intro": "The tantras reached Tibet in two great waves, but they did not go only there. In the eighth century they crossed the sea by way of Sri Lanka, Java and the Tang court, and by the twelfth they were in the temples of the Khmer.",
+  "places": [
+    {
+      "name": "Swat, Pakistan",
+      "native": "Udyāna — Oḍḍiyāna",
+      "map": "swat",
+      "description": [
+        "The Oḍḍiyāna of the tantras is usually identified with the Swat valley, though some scholars place it in Odisha. Tibetans know it as the birthplace of Padmasambhava and the land of Garab Dorje, from whom the Nyingma trace their Dzogchen lineage. According to Dudjom Rinpoche, the Mahāyoga and Anuyoga tantras were first revealed there.",
+        "The Chinese pilgrims saw the valley at two moments. Faxian spent a summer retreat here soon after 400 and reports five hundred monasteries, all of the Śrāvakayāna. Two centuries later Xuanzang writes that the monks are all of the Mahāyāna and ‘are specially adept in reciting incantations’, while the people ‘take the recitation of spells as their profession’. There had once been 1,400 monasteries along the river. Most were deserted by then.",
+        "The monks still kept five Vinaya traditions side by side: Dharmaguptaka, Mahīśāsaka, Kāśyapīya, Sarvāstivāda and Mahāsāṃghika. Rock carvings that are openly tantric appear in the valley in the seventh and eighth centuries."
+      ],
+      "citation": "Faxian, Record of Buddhistic Kingdoms, chapter VIII; Xuanzang, Record of the Western Regions, fascicle III; Filigenzi (2015), cited in Journey to the West; Wikipedia, ‘Oddiyana’",
+      "links": [
+        {
+          "label": "Udyāna on the map →",
+          "url": "https://journey.middlewaymusings.com/places/udyana/"
+        },
+        {
+          "label": "Oḍḍiyāna →",
+          "url": "https://en.wikipedia.org/wiki/Oddiyana"
+        }
+      ]
+    },
+    {
+      "name": "Nālandā, Bihar",
+      "native": "the Vidyādhara Piṭaka",
+      "map": "nalanda",
+      "description": [
+        "Yijing lived at Nālandā for about ten years, among some three and a half thousand monks. He knew the mantra teachings as a basket of their own, the Vidyādhara Piṭaka, said to run to a hundred thousand verses, and notes that nobody could understand them until they were explained by word of mouth. He ‘regularly went to the altar’ to practise them and, by his own account, did not fully succeed.",
+        "Śubhakarasiṃha and Vajrabodhi, who took the tantras to China, both trained here. Śāntarakṣita and Kamalaśīla, who taught in Tibet, were Nālandā scholars too. From the middle of the eighth century the Pāla kings supported it, but their new monasteries probably drew some of its learned monks away.",
+        "It was burnt around 1200. About 1235 a Tibetan pilgrim, Dharmasvāmin, found it ‘largely damaged and deserted’, with a few monks still teaching."
+      ],
+      "citation": "Yijing, Chinese Monks in India, trans. Lahiri; Wikipedia, ‘Nalanda mahavihara’ and ‘Kamalaśīla’",
+      "links": [
+        {
+          "label": "Nālandā on the map →",
+          "url": "https://journey.middlewaymusings.com/nalanda/"
+        },
+        {
+          "label": "Nālandā →",
+          "url": "https://en.wikipedia.org/wiki/Nalanda_mahavihara"
+        }
+      ]
+    },
+    {
+      "name": "Bengal and Bihar",
+      "native": "the Pāla monasteries",
+      "map": "pala",
+      "description": [
+        "The Pāla kings ruled Bengal and Bihar from the eighth century to the twelfth, and gave the Vajrayāna its great centres of study. Tibetan sources name five. Nālandā was the oldest. The other four were Pāla foundations, built on the idea of the maṇḍala. All were under the care of the state, and masters moved easily from one to the next.",
+        "This is where much of Tibet’s later wave comes from. Drokmi, the translator behind the Sakya school, received the Hevajra at Vikramaśīla from Ratnākaraśānti. Atiśa left from there for Tibet. Many texts now in the Kangyur and Tengyur were written or copied at Jagaddala."
+      ],
+      "contents": [
+        "Vikramaśīla, just inside today’s Bihar: founded by King Dharmapāla around 800, with 208 cells, over a hundred teachers and about a thousand students. Tantra was its most important branch of study. It was destroyed around 1193.",
+        "Somapura, in northern Bangladesh: seals found there name Dharmapāla too. Atiśa lived there, and Ratnākaraśānti was one of its elders. The terraced temple at its centre has been compared with those of Java and Cambodia.",
+        "Odantapurī, a few miles from Nālandā: the model for Samye, the first monastery in Tibet.",
+        "Jagaddala, near Somapura: the last to be founded, in the late eleventh century, and devoted to the Vajrayāna. Śākyaśrībhadra is said to have set out from here for Tibet in 1204."
+      ],
+      "citation": "Wikipedia, ‘Vikramashila’, ‘Somapura Mahavihara’, ‘Jagaddala Mahavihara’, ‘Nalanda mahavihara’, ‘Samye’ and ‘Hevajra’",
+      "links": [
+        {
+          "label": "Vikramaśīla →",
+          "url": "https://en.wikipedia.org/wiki/Vikramashila"
+        },
+        {
+          "label": "Somapura →",
+          "url": "https://en.wikipedia.org/wiki/Somapura_Mahavihara"
+        },
+        {
+          "label": "Jagaddala →",
+          "url": "https://en.wikipedia.org/wiki/Jagaddala_Mahavihara"
+        }
+      ]
+    },
+    {
+      "name": "Odisha, India",
+      "native": "Ratnagiri · Udayagiri · Lalitagiri",
+      "map": "odisha",
+      "description": [
+        "Xuanzang found only the Mahāyāna here. Under the Bhauma-Kara kings, from the eighth century on, the monasteries of Odisha turned step by step to the Vajrayāna. Ratnagiri, Udayagiri and Lalitagiri, a few miles from each other, have maṇḍalas laid out in buildings and sculpture: the five Buddhas, with Vairocana or Akṣobhya at the centre, and bodhisattvas around them.",
+        "Umakanta Mishra argues that Odisha was an early centre of the tantras, and that monks carried these maṇḍalas from here to South-East and East Asia. He finds close parallels in Java. By one account Śubhakarasiṃha, who took the Mahāvairocana to China, had been a king in Odisha before he gave up the throne. Some scholars place Oḍḍiyāna itself here rather than in Swat."
+      ],
+      "contents": [
+        "Ratnagiri: at its height from the seventh century to the tenth. Hundreds of small stūpas surround the great one, and 1,386 clay seals bear the name of the monastery. A Tibetan history connects it with the Kālacakra Tantra, and images of Kālacakra have been found there."
+      ],
+      "citation": "Mishra, ‘Circulation of Buddhist Maṇḍalas in Maritime Asia’, in The Creative South (abstract and opening); Wikipedia, ‘Ratnagiri, Odisha’, ‘Bhauma-Kara dynasty’ and ‘Śubhakarasiṃha’",
+      "links": [
+        {
+          "label": "Maṇḍalas from Odisha to Java →",
+          "url": "https://www.cambridge.org/core/books/creative-south/circulation-of-buddhist-mandalas-in-maritime-asia-epigraphic-and-iconographic-evidence-from-odisha-and-java-8th11th-century/E3C8A230226AA7CA2BD84A624A8C4FE8"
+        },
+        {
+          "label": "Ratnagiri →",
+          "url": "https://en.wikipedia.org/wiki/Ratnagiri,_Odisha"
+        },
+        {
+          "label": "Uḍa on the map →",
+          "url": "https://journey.middlewaymusings.com/places/uda/"
+        }
+      ]
+    },
+    {
+      "name": "Maharashtra, India",
+      "native": "Ellora",
+      "map": "ellora",
+      "description": [
+        "Two of the Buddhist caves of Ellora are among the clearest early signs of the Vajrayāna in western India. Caves 11 and 12 are monasteries of three storeys, cut into the cliff. Maṇḍalas are carved on their walls, with goddesses and bodhisattvas. By the eighth century, then, the tantras were at home here.",
+        "The change can be followed from cave to cave. In Cave 10, from about 650, Tārā, Bhṛkuṭī and Mahāmāyūrī already stand beside Mañjuśrī and Avalokiteśvara. At Aurangabad, some thirty kilometres away, the caves of the sixth and seventh centuries hold all three layers: stūpas in the old Śrāvaka style, Mahāyāna carvings and Vajrayāna goddesses."
+      ],
+      "citation": "Wikipedia, ‘Ellora Caves’ and ‘Aurangabad Caves’",
+      "links": [
+        {
+          "label": "The Ellora caves →",
+          "url": "https://en.wikipedia.org/wiki/Ellora_Caves"
+        },
+        {
+          "label": "The Aurangabad caves →",
+          "url": "https://en.wikipedia.org/wiki/Aurangabad_Caves"
+        }
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "native": "Siṃhala",
+      "map": "sri-lanka",
+      "description": [
+        "Vajrabodhi (671–741) came as a pilgrim. He spent half a year at the Abhayagiri worshipping the Buddha’s Tooth, and climbed Adam’s Peak to venerate the footprint. On the voyage to China a typhoon cost him the full text of his main scripture, the Vajraśekhara.",
+        "When he died in 741, his student Amoghavajra sailed here to find the complete texts. An ācārya named Samantabhadra gave him the Vajraśekhara yoga in eighteen assemblies, the five-family abhiṣeka and more than five hundred Sanskrit texts. He was back in China by 746 or 747.",
+        "Around 840 an army from the Pāṇḍya kingdom of South India sacked Anurādhapura. The next king, Sena II, restored the primacy of the Mahāvihāra, and the island’s esoteric period came to a close."
+      ],
+      "contents": [
+        "The dhāraṇī stones of the Abhayagiri: inscribed with a dhāraṇī sūtra that Amoghavajra translated (T 1022), and with elements from a maṇḍala of the Tattvasaṃgraha.",
+        "Tiriyāy, on the east coast: the largest group of esoteric and Mahāyāna statues yet found on the island.",
+        "Rajarata, the old heartland: ninth-century dhāraṇīs on stone, clay and copper, and bronze images of Tārā."
+      ],
+      "citation": "Feixi’s stele for Amoghavajra (774), T 2120; Sundberg and Giebel, Pacific World, 3rd ser., 13 (2011); Sundberg, Pacific World, 3rd ser., 16 (2014); de Silva, A History of Sri Lanka (1981)",
+      "links": [
+        {
+          "label": "Sundberg and Giebel (2011) →",
+          "url": "https://www.shin-ibs.edu/documents/pwj3-13/08Sundberg-Giebel.pdf"
+        },
+        {
+          "label": "Sundberg (2014) →",
+          "url": "https://www.shin-ibs.edu/documents/pwj3-16/04Sundberg.pdf"
+        },
+        {
+          "label": "Siṃhala on the map →",
+          "url": "https://journey.middlewaymusings.com/places/simhala/"
+        }
+      ]
+    },
+    {
+      "name": "China",
+      "native": "Mijiao 密教",
+      "map": "china",
+      "description": [
+        "Three masters brought the tantras to the Tang court. Śubhakarasiṃha (637–735) arrived in 716 and, with the Chan monk Yixing, translated the Mahāvairocana (T 848) in 724–725. Vajrabodhi landed in 719 or 720 and gave China a first version of the Tattvasaṃgraha (T 866). His student Amoghavajra (705–774) translated it again (T 865), after his voyage to Sri Lanka.",
+        "Amoghavajra became one of the most powerful monks in Chinese history. He gave the emperor Suzong the consecration of a wheel-turning king, performed rites to protect the state, and saw the Jinge temple on Mount Wutai completed in 767 in honour of Mañjuśrī. When he died the court kept three days of mourning.",
+        "His student Huiguo (746–805) taught both cycles, the Womb and the Diamond maṇḍalas, at the Qinglong temple in Chang’an. Students came to him from Korea, Central Asia and Java. The tradition outlived the persecution of 845 and was still being handed down in the Song. In time its practices were absorbed by the other schools of Chinese Buddhism."
+      ],
+      "citation": "T 848, 865, 866; Sundberg and Giebel (2011); Wikipedia, ‘Śubhakarasiṃha’, ‘Amoghavajra’, ‘Huiguo’ and ‘Chinese Esoteric Buddhism’",
+      "links": [
+        {
+          "label": "The East Asian esoteric canon →",
+          "url": "tripitaka.html"
+        },
+        {
+          "label": "Amoghavajra →",
+          "url": "https://en.wikipedia.org/wiki/Amoghavajra"
+        },
+        {
+          "label": "Chinese esoteric Buddhism →",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Esoteric_Buddhism"
+        }
+      ]
+    },
+    {
+      "name": "Japan",
+      "native": "Shingon 真言",
+      "map": "japan",
+      "description": [
+        "Kūkai (774–835) had found the Mahāvairocana, but nobody in Japan could explain it to him. In 804 he sailed to China. Huiguo trained him intensively and passed on the teaching before he died in 805. Kūkai brought it home and founded Shingon, the school of mantra. What had dissolved into other schools in China was kept here as a tradition of its own, and it is still practised.",
+        "In 823 the emperor Saga put him in charge of Tō-ji, in today’s Kyoto. His mountain monastery on Kōya, settled in 819, was conceived as the two maṇḍalas laid out on the ground. The plateau and its ring of peaks are the lotus of the Womb, and the temple at the centre, Kongōbu-ji, is the Diamond. Some 120 temples stand there now.",
+        "Saichō (767–822) also brought esoteric practice back from China. His Tendai school has its own line of it."
+      ],
+      "citation": "Wikipedia, ‘Kūkai’, ‘Huiguo’, ‘Tō-ji’, ‘Mount Kōya’ and ‘Chinese Esoteric Buddhism’",
+      "links": [
+        {
+          "label": "Kūkai →",
+          "url": "https://en.wikipedia.org/wiki/K%C5%ABkai"
+        },
+        {
+          "label": "Mount Kōya →",
+          "url": "https://en.wikipedia.org/wiki/Mount_K%C5%8Dya"
+        }
+      ]
+    },
+    {
+      "name": "Java",
+      "native": "Kalasan and Ratu Baka",
+      "map": "java",
+      "description": [
+        "An inscription of 778 records a temple to Tārā, with a monastery beside it, founded under the Śailendras at Kalasan. Another, set up four years later at Kelurak, tells of a shrine for Mañjuśrī. Sundberg describes it as deeply esoteric.",
+        "In 792 a third, at Ratu Baka, records the arrival of Sinhalese monks of the Abhayagiri. The road Amoghavajra had taken was open in both directions. At the great gate of the same site a piece of gold foil has been found, cut in the shape of a vajra and inscribed with a mantra.",
+        "Java also had a tantric manual of its own, the Sang Hyang Kamahāyānikan. It sets out the deities of the maṇḍala and the meditations that lead to buddhahood, and carries the name of King Sindok, who reigned from 929 to 947."
+      ],
+      "citation": "Sundberg, Pacific World, 3rd ser., 16 (2014); Wikipedia, ‘Kalasan’, ‘Kelurak inscription’ and ‘Sanghyang Kamahayanikan’",
+      "links": [
+        {
+          "label": "The temple of Kalasan →",
+          "url": "https://en.wikipedia.org/wiki/Kalasan"
+        },
+        {
+          "label": "Sundberg (2014) →",
+          "url": "https://www.shin-ibs.edu/documents/pwj3-16/04Sundberg.pdf"
+        },
+        {
+          "label": "The Kamahāyānikan →",
+          "url": "https://en.wikipedia.org/wiki/Sanghyang_Kamahayanikan"
+        }
+      ]
+    },
+    {
+      "name": "Thailand",
+      "native": "Phimai",
+      "map": "phimai",
+      "description": [
+        "The sandstone temple of Phimai, on the Khorat Plateau, was built between 1080 and 1108. It was ‘the first tantric Buddhist sanctuary built on a royal scale in the ancient Khmer empire’, and stood at the end of the royal road from Angkor. An image of Trailokyavijaya, a figure of the Tattvasaṃgraha, was set up there in 1108.",
+        "The tantras were already known in the region. An inscription of 1066 from Sap Bak, near by, honours the five Buddhas, Vajrasattva as the sixth, and Śrī Samāja, the deity of the Guhyasamāja Tantra. It speaks of a line of tantric masters then in its fourth generation.",
+        "Conti reads the carved lintels around the inner sanctuary as the maṇḍalas of the Guhyasamāja and the Cakrasaṃvara, with rows of dancing yoginīs. A bronze Hevajra from the middle of the eleventh century shows that a third great tantra had its followers too."
+      ],
+      "citation": "Conti, ‘Tantric Buddhism in Phimai’; Wikipedia, ‘Phimai Historical Park’",
+      "links": [
+        {
+          "label": "Tantric Buddhism in Phimai →",
+          "url": "https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf"
+        },
+        {
+          "label": "Phimai →",
+          "url": "https://en.wikipedia.org/wiki/Phimai_Historical_Park"
+        }
+      ]
+    },
+    {
+      "name": "Cambodia",
+      "native": "Angkor",
+      "map": "cambodia",
+      "description": [
+        "One of the first signs of the Vajrayāna at Angkor is the small temple of Bat Cuṃ, built around 953 and dedicated to Vajrapāṇi, the Buddha and Prajñāpāramitā. An inscription of 980 at Wat Sithor tells of the minister Kīrtipaṇḍita, who brought Buddhist texts from abroad, among them a commentary on the Tattvasaṃgraha. For the time being it was a private faith. The religion of the state was that of Śiva.",
+        "At the end of the twelfth century Jayavarman VII made tantric Buddhism, in Conti’s phrase, the ‘state religion’ of Angkor. He may have looked to Phimai, and he favoured the Hevajra Tantra. Bronze images survive of Hevajra dancing among his eight yoginīs. In the same centuries Drokmi took this tantra from India to Tibet, where it is still at the centre of Sakya practice.",
+        "It did not last. Jayavarman VIII, a follower of Śiva, had Buddhist images removed or defaced, and the country later turned to the Pali Theravāda."
+      ],
+      "citation": "Conti, ‘Tantric Buddhism in Phimai’; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Hevajra’, ‘Jayavarman VII’ and ‘Buddhism in Cambodia’",
+      "links": [
+        {
+          "label": "Tantric Buddhism in Phimai →",
+          "url": "https://cdn.angkordatabase.asia/libs/docs/publications/tantric-buddhism-in-phimai-a-new-reading-of-its-iconographic-message/Tantric_Buddhism_in_Phimai.pdf"
+        },
+        {
+          "label": "Hevajra →",
+          "url": "https://en.wikipedia.org/wiki/Hevajra"
+        },
+        {
+          "label": "Redefining Tibetan Buddhism →",
+          "url": "https://middlewaymusings.com/posts/redefining-tibetan-buddhism/"
+        }
+      ]
+    },
+    {
+      "name": "Tibet: the early wave",
+      "native": "snga dar — the Nyingma, ‘ancient’ school",
+      "map": "samye",
+      "description": [
+        "In the eighth century King Tri Songdetsen invited Śāntarakṣita, and with him came Padmasambhava, to tame the forces that stood against the Dharma. Together they founded Samye. The monastery is itself a maṇḍala, after the plan of Odantapurī in India: a temple at the centre, a stūpa of a different colour on each of four sides, and a round wall enclosing them. Vimalamitra, Buddhaguhya and the Tibetan translator Vairotsana belong to the same founding time.",
+        "What was translated then is called the early translation (snga ’gyur), and those who hold it are the Nyingma. They have tantras of their own, the Old Tantras of the Kangyur. The one they study most is the Guhyagarbha, the ‘Secret Essence’, on which Vimalamitra wrote a commentary. Their highest teachings come in three classes: Mahāyoga, Anuyoga and Atiyoga. The last is the Great Perfection, Dzogchen.",
+        "In the ninth century King Langdarma turned against Buddhism. The monasteries suffered most, and some of the tantric lines went on out of sight. Other teachings had been hidden for safekeeping and came to light again from the eleventh century on, as treasures (terma). One of the early figures of this tradition, Nyangral Nyima Özer (1124–1192), wrote the first full life of Padmasambhava."
+      ],
+      "citation": "Berzin, Study Buddhism; 84000, Old Tantras; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Wikipedia, ‘Samye’, ‘Padmasambhava’, ‘Guhyagarbha tantra’ and ‘Nyingma’",
+      "links": [
+        {
+          "label": "The early period →",
+          "url": "https://studybuddhism.com/en/advanced-studies/history-culture/buddhism-in-tibet/history-of-the-early-period-of-buddhism-bon-in-tibet/from-king-trisong-detsen-to-the-revival-of-buddhism"
+        },
+        {
+          "label": "Samye →",
+          "url": "https://en.wikipedia.org/wiki/Samye"
+        },
+        {
+          "label": "The Old Tantras →",
+          "url": "tripitaka.html"
+        }
+      ]
+    },
+    {
+      "name": "Tibet: the later wave",
+      "native": "phyi dar — the Sarma, ‘new translation’ schools",
+      "map": "sarma",
+      "description": [
+        "A second wave began in the late tenth century, in the west. King Yeshe Ö sent Rinchen Zangpo (958–1055) and other young men to Kashmir to study. Rinchen Zangpo is said to have founded more than a hundred monasteries on his return. One of them, Tabo, dates from 996 and has been in use ever since. Atiśa arrived in 1042 and spent three years at Tholing, the king’s own foundation. The Kadam school grew from his students.",
+        "Throughout the eleventh century Tibetans crossed the mountains to India and Nepal, trained under the tantric masters, translated afresh and brought teachers home. The schools that grew from this wave are the Sarma. They differ mainly in which Indian lineage each one received. They order the tantras in four classes, with the Unexcelled Yoga Tantras at the summit.",
+        "Nowhere else were the tantras gathered on this scale. They have divisions of their own in the Kangyur, and the Tengyur adds more than two and a half thousand treatises on them (Toh 1180–3785)."
+      ],
+      "contents": [
+        "Sakya, ‘grey earth’: named after the ground where Khön Könchok Gyalpo built the monastery in 1073. He was a student of the translator Drokmi, who received the Path and Fruit (Lamdré) from Gayadhara. The teaching goes back to the Indian master Virūpa and is based on the Hevajra Tantra.",
+        "Kagyu, ‘oral lineage’: Marpa (1012–1097) brought back the teachings of Nāropa and Maitrīpa, Mahāmudrā and the six yogas among them. They passed to Milarepa, and from him to Gampopa (1079–1153), who joined them with the Kadam training. The Karma, Drikung and Drukpa Kagyu descend from his students.",
+        "Shangpa: Khyungpo Naljor travelled to India seven times and studied with two yoginīs, Niguma and Sukhasiddhi. The school is named after the Shang valley, where he had his monastery.",
+        "Jonang: holds the Kālacakra as its main practice. It goes back to Yumo Mikyo Dorje and became widely known through Dolpopa in the fourteenth century. Its home today is in Amdo, in the north-east.",
+        "Gelug, ‘tradition of virtue’: Tsongkhapa (1357–1419) and his students founded Ganden in 1409. He drew on many lineages, above all on Atiśa’s Kadam, which the school sees itself as continuing. The Dalai Lamas belong to it."
+      ],
+      "citation": "Berzin, Study Buddhism; Middle Way Musings, ‘Redefining Tibetan Buddhism’; Jonang Foundation; Wikipedia, ‘Rinchen Zangpo’, ‘Tabo Monastery’, ‘Tholing Monastery’, ‘Sakya’, ‘Kagyu’, ‘Shangpa Kagyu’, ‘Jonang’ and ‘Gelug’",
+      "links": [
+        {
+          "label": "The four classes of tantra →",
+          "url": "teachings.html"
+        },
+        {
+          "label": "The tantric basket →",
+          "url": "tripitaka.html"
+        },
+        {
+          "label": "Redefining Tibetan Buddhism →",
+          "url": "https://middlewaymusings.com/posts/redefining-tibetan-buddhism/"
+        },
+        {
+          "label": "Jonang Foundation →",
+          "url": "https://jonangfoundation.org/history"
+        }
+      ]
+    }
+  ],
+  "note": {
+    "heading": "Follow the pilgrims",
+    "body": "Some of the accounts on this page come from three Chinese monks who went to see for themselves: Faxian (travelling 399–414), Xuanzang (seventh century) and Yijing (635–713). Their routes, the places they describe and the people they met are mapped in full at <a href=\"https://journey.middlewaymusings.com\" target=\"_blank\" rel=\"noopener\">Journey to the West</a>."
+  }
+}

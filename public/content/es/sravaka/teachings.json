@@ -1,6 +1,6 @@
 {
   "title": "Lo que el Buda enseñó",
-  "intro": "En la víspera de su muerte, el Buda resumió su propia enseñanza en treinta y siete cualidades agrupadas en siete conjuntos — las alas del despertar. Ese resumen, y no uno posterior, organiza esta página.",
+  "intro": "En la víspera de su muerte, el Buda resumió su propia enseñanza en treinta y siete cualidades agrupadas en siete conjuntos: las alas del despertar. Ese resumen, y no uno posterior, organiza esta página.",
   "source": "Mahāparinibbāna Sutta (DN 16)",
   "system": {
     "name": "Las 37 alas del despertar (bodhipakkhiyā dhammā)",
@@ -11,41 +11,195 @@
     {
       "heading": "Cuatro establecimientos de la atención plena",
       "native": "cattāro satipaṭṭhānā",
-      "body": "Un mendicante medita observando un aspecto del cuerpo, luego de las sensaciones, luego de la mente, luego de los principios — atento, consciente y con atención plena, habiendo dejado de lado la codicia y el desagrado por el mundo. Esta cuádruple atención plena es el terreno al que el Buda volvió cuando dijo a Ānanda que viviera como 'tu propia isla', haciendo de la enseñanza un refugio mediante la observación directa y presente, y no mediante la creencia."
+      "art": "island",
+      "body": [
+        "Un mendicante medita observando un aspecto del cuerpo, luego de las sensaciones, luego de la mente, luego de los principios: atento, consciente y con atención plena, habiendo dejado de lado la codicia y el desagrado por el mundo. El Buda llama a los cuatro «el camino hacia la convergencia». Su propósito es «purificar a los seres sintientes, superar la pena y el llanto, poner fin al dolor y la tristeza, descubrir el sistema y realizar la extinción».",
+        "La promesa que los acompaña es directa. Quien los desarrolle durante siete años, o incluso durante siete días, puede esperar uno de dos resultados: «la iluminación en esta misma vida o, si queda algún residuo, el no retorno».",
+        "Volvió a ellos cerca del final de su vida. Tras recuperarse de una enfermedad, dijo a Ānanda que viviera «como tu propia isla, tu propio refugio, sin ningún otro refugio», y explicó que eso se hace mediante estas mismas cuatro prácticas. Otros discursos añaden sus propias imágenes. Una codorniz solo está a salvo del halcón entre los terrones de su campo arado. Y alguien obligado a llevar un cuenco de aceite lleno hasta el borde entre una multitud y una bailarina famosa, con un hombre armado con una espada a su espalda, no apartaría la vista de él ni un momento."
+      ],
+      "contents": [
+        "Cuerpo: la respiración, las posturas, los movimientos cotidianos, las partes del cuerpo, los elementos y la descomposición de un cadáver en el osario",
+        "Sensaciones: agradables, dolorosas y neutras",
+        "Mente: con o sin codicia, odio y engaño; dispersa o inmersa; liberada o aún no liberada",
+        "Principios: los obstáculos, los agregados, los campos sensoriales, los factores del despertar y las cuatro verdades"
+      ],
+      "citation": "MN 10; DN 16; SN 47.6; SN 47.20, según la trad. inglesa de Bhikkhu Sujato",
+      "links": [
+        {
+          "label": "Leer MN 10 (en inglés) →",
+          "url": "https://suttacentral.net/mn10/en/sujato"
+        },
+        {
+          "label": "El cuenco de aceite, SN 47.20 (en inglés) →",
+          "url": "https://suttacentral.net/sn47.20/en/sujato"
+        }
+      ]
     },
     {
       "heading": "Cuatro esfuerzos rectos",
       "native": "cattāro sammappadhānā",
-      "body": "El esfuerzo que guarda y hace crecer la mente: prevenir los estados insanos que aún no han surgido, abandonar los que ya han surgido, suscitar los estados sanos aún no surgidos, y mantener y madurar los ya presentes. Es el esfuerzo recto visto de cerca — un cuidado constante y deliberado de lo que el corazón acoge y de lo que deja caer."
+      "art": "harp",
+      "body": [
+        "El esfuerzo que guarda y hace crecer la mente: prevenir los estados insanos que aún no han surgido, abandonar los que ya han surgido, suscitar los estados sanos aún no surgidos, y mantener y madurar los ya presentes. Es el esfuerzo recto visto de cerca, un cuidado constante de lo que el corazón acoge y de lo que deja caer.",
+        "El esfuerzo puede pecar tanto por exceso como por defecto. Soṇa, uno de los monjes más enérgicos, estaba a punto de abandonar el entrenamiento. El Buda le recordó el arpa que solía tocar. Solo resonaba cuando sus cuerdas no estaban «ni demasiado tensas ni demasiado flojas, sino fijadas en una tensión uniforme». Del mismo modo, «cuando la energía es demasiado fuerte, lleva a la inquietud. Cuando la energía es demasiado floja, lleva a la pereza».",
+        "Otro discurso nombra los cuatro como los esfuerzos de «refrenar, abandonar, desarrollar y preservar», y asigna a cada uno su propio campo de acción:"
+      ],
+      "contents": [
+        "Refrenar: guardar los sentidos, para no aferrarse a lo que se ve, se oye o se piensa",
+        "Abandonar: no tolerar un pensamiento sensual, malicioso o cruel una vez surgido",
+        "Desarrollar: hacer crecer los siete factores del despertar",
+        "Preservar: cuidar un objeto de meditación que ha llegado a ser una buena base para la inmersión"
+      ],
+      "citation": "SN 45.8; AN 4.14; AN 6.55, según la trad. inglesa de Bhikkhu Sujato",
+      "links": [
+        {
+          "label": "El refrenamiento, AN 4.14 (en inglés) →",
+          "url": "https://suttacentral.net/an4.14/en/sujato"
+        },
+        {
+          "label": "Soṇa y el arpa, AN 6.55 (en inglés) →",
+          "url": "https://suttacentral.net/an6.55/en/sujato"
+        }
+      ]
     },
     {
       "heading": "Cuatro bases del poder espiritual",
       "native": "cattāro iddhipādā",
-      "body": "Cuatro bases sobre las que se construye el poder meditativo: el entusiasmo (chanda), la energía (viriya), la mente (citta) y la indagación (vīmaṃsā), cada una unida a la inmersión y al esfuerzo activo. El Buda dijo a Ānanda que quien hubiera desarrollado plenamente estas cuatro podría, si se le pidiera, permanecer durante un eón; él las había desarrollado por completo, y las nombró entre las cosas que cultivar para que la enseñanza perdurara."
+      "art": "flight",
+      "body": [
+        "Cuatro bases sobre las que se construye el poder meditativo: el entusiasmo (chanda), la energía (viriya), la mente (citta) y la indagación (vīmaṃsā), cada una unida a la inmersión y al esfuerzo activo. Cada una debe mantenerse en equilibrio. «Mi entusiasmo no será ni demasiado laxo ni demasiado tenso», reflexiona quien medita. «Y no estará ni constreñido por dentro ni disperso por fuera».",
+        "Los discursos describen con viveza lo que puede seguir: «volar por el cielo con las piernas cruzadas como un ave; tocar y acariciar con la mano el sol y la luna». Pero la lista no se detiene en los prodigios. Continúa con el recuerdo de vidas pasadas y termina con la libertad que trae «el fin de las impurezas».",
+        "Un brahmán llamado Uṇṇābha vio aquí un problema: ¿cómo se puede abandonar el deseo por medio del deseo? Ānanda le preguntó si alguna vez había querido ir andando al parque. Así era, y una vez que llegaba, el deseo desaparecía. El deseo de perfección se desvanece del mismo modo, cuando se alcanza la perfección.",
+        "Cerca del final de su vida, el Buda dijo a Ānanda que quien ha desarrollado las cuatro puede, si lo desea, «vivir todo el lapso de vida que le corresponde o lo que quede de ella» (la palabra pali, kappa, se traduce a menudo como «eón»). Él mismo las había desarrollado por completo, y las incluyó entre las prácticas que han de cultivarse para que la enseñanza perdure."
+      ],
+      "citation": "SN 51.20; SN 51.11; SN 51.15; DN 16, según la trad. inglesa de Bhikkhu Sujato",
+      "links": [
+        {
+          "label": "Análisis de las bases, SN 51.20 (en inglés) →",
+          "url": "https://suttacentral.net/sn51.20/en/sujato"
+        },
+        {
+          "label": "El paseo al parque, SN 51.15 (en inglés) →",
+          "url": "https://suttacentral.net/sn51.15/en/sujato"
+        }
+      ]
     },
     {
       "heading": "Cinco facultades",
       "native": "pañca indriyāni",
-      "body": "Cinco facultades que, desarrolladas y equilibradas, maduran en el despertar: la fe (saddhā), la energía (viriya), la atención plena (sati), la inmersión (samādhi) y la sabiduría (paññā). La fe da impulso y la sabiduría da visión; la atención plena mantiene a ambas en equilibrio. Afinadas entre sí, llevan al practicante desde la primera confianza hasta el conocimiento liberador."
+      "art": "roof",
+      "body": [
+        "Cinco facultades que, desarrolladas y equilibradas, maduran en el despertar. La fe da impulso y la sabiduría da visión. Afinadas entre sí, llevan al practicante desde la primera confianza hasta el conocimiento liberador.",
+        "La sabiduría ocupa entre ellas un lugar especial. En una casa, las vigas no quedan firmes hasta que se coloca en su sitio la cumbrera; del mismo modo, las otras cuatro solo se vuelven «estables y fijas» cuando ha surgido el conocimiento noble. Y así como la huella de cualquier criatura que camina cabe en la del elefante, la sabiduría es «el mejor de los pasos que llevan al despertar».",
+        "El comentarista Buddhaghosa explica cómo equilibrarlas. La fe se empareja con la sabiduría, y la energía con la inmersión. Una fe fuerte con una sabiduría débil confía sin fundamento; una sabiduría fuerte con una fe débil deriva en astucia, y es tan difícil de curar como una enfermedad causada por la medicina. Solo la atención plena nunca es excesiva. Hace falta en todas partes, «como un condimento de sal en todas las salsas»."
+      ],
+      "contents": [
+        "Fe (saddhā): confianza en el despertar del Buda",
+        "Energía (viriya): abandonar lo insano y adoptar lo sano, sin aflojar",
+        "Atención plena (sati): atención aguda, con la capacidad de recordar lo que se dijo e hizo hace mucho tiempo",
+        "Inmersión (samādhi): una mente unificada, y las cuatro absorciones",
+        "Sabiduría (paññā): comprensión del surgir y el cesar, y de las cuatro verdades"
+      ],
+      "citation": "SN 48.10; SN 48.52; SN 48.54, según la trad. inglesa de Bhikkhu Sujato; Buddhaghosa, Visuddhimagga IV.45–49, según la de Bhikkhu Ñāṇamoli",
+      "links": [
+        {
+          "label": "Definición de las cinco, SN 48.10 (en inglés) →",
+          "url": "https://suttacentral.net/sn48.10/en/sujato"
+        },
+        {
+          "label": "La cumbrera, SN 48.52 (en inglés) →",
+          "url": "https://suttacentral.net/sn48.52/en/sujato"
+        },
+        {
+          "label": "El camino de la purificación (PDF, en inglés) →",
+          "url": "https://www.accesstoinsight.org/lib/authors/nanamoli/PathofPurification2011.pdf"
+        }
+      ]
     },
     {
       "heading": "Cinco poderes",
       "native": "pañca balāni",
-      "body": "Las mismas cinco — fe, energía, atención plena, inmersión y sabiduría — pero ya tan firmes que sus opuestos no pueden sacudirlas. Como facultades todavía se están cultivando; como poderes se han vuelto inquebrantables, y ya no las derriban la duda, la pereza, el olvido, la distracción o la confusión. La lista nombra un mismo conjunto de fuerzas dos veces, en dos profundidades de madurez."
+      "art": "mountain",
+      "body": [
+        "Las mismas cinco —fe, energía, atención plena, inmersión y sabiduría—, pero ya tan firmes que sus opuestos no pueden sacudirlas. Buddhaghosa traza así la distinción: como facultades vencen la falta de fe, la ociosidad, la negligencia, la distracción y la confusión; como poderes no pueden ser vencidas por ellas.",
+        "¿Son entonces dos listas o una? En Sāketa el propio Buda planteó la pregunta. Imaginemos un río con una isla en medio. Si se mira el agua al este y al oeste de la isla, hay una sola corriente; si se mira al norte y al sur, hay dos. Del mismo modo, «la facultad de la fe es el poder de la fe, y el poder de la fe es la facultad de la fe», y así con las otras cuatro.",
+        "Soṇa, una vez completado su propio entrenamiento, dio una imagen de la mente a la que nada vence: «una montaña que fuera una sola masa sólida de roca, sin grietas ni huecos». Pueden llegarle tormentas desde los cuatro puntos cardinales, y no tiembla.",
+        "¿Dónde hay que buscar cada poder? Un breve discurso responde:"
+      ],
+      "contents": [
+        "Fe: en los cuatro factores de la entrada en la corriente",
+        "Energía: en los cuatro esfuerzos rectos",
+        "Atención plena: en los cuatro tipos de meditación de la atención plena",
+        "Inmersión: en las cuatro absorciones",
+        "Sabiduría: en las cuatro nobles verdades"
+      ],
+      "citation": "SN 48.43; AN 5.15; AN 6.55, según la trad. inglesa de Bhikkhu Sujato; Visuddhimagga XXII.37",
+      "links": [
+        {
+          "label": "El río y la isla, SN 48.43 (en inglés) →",
+          "url": "https://suttacentral.net/sn48.43/en/sujato"
+        },
+        {
+          "label": "Dónde ver los poderes, AN 5.15 (en inglés) →",
+          "url": "https://suttacentral.net/an5.15/en/sujato"
+        }
+      ]
     },
     {
       "heading": "Siete factores del despertar",
       "native": "satta bojjhaṅgā",
-      "body": "Siete factores que se despliegan hacia el despertar: la atención plena, la investigación de los principios, la energía, el arrobamiento, la tranquilidad, la inmersión y la ecuanimidad. La atención plena observa; la investigación examina lo que aquella encuentra; la energía sostiene el trabajo; el arrobamiento y la tranquilidad lo refinan; la inmersión recoge la mente; la ecuanimidad la mantiene serena. El Buda señaló su cultivo como marca de una comunidad que puede esperar crecimiento y no declive."
+      "art": "fire",
+      "body": [
+        "Atención plena, investigación de los principios, energía, arrobamiento, tranquilidad, inmersión y ecuanimidad. Cada uno nace del anterior. Alguien oye la enseñanza y la tiene presente; la examina con sabiduría; su energía se despierta, y le sigue el arrobamiento; el cuerpo y la mente se tranquilizan; la mente se asienta en la inmersión; y vela por ella con ecuanimidad.",
+        "Son también un conjunto de herramientas que han de usarse en el momento oportuno. Una mente aletargada es como un fuego pequeño: necesita la hierba seca de la investigación, la energía y el arrobamiento. Una mente inquieta es como una gran hoguera, y la calman la tranquilidad, la inmersión y la ecuanimidad. «Pero la atención plena, digo yo, siempre es útil».",
+        "Los discursos hablan de ellos también como medicina. Cuando Mahākassapa yacía gravemente enfermo, el Buda lo visitó y le recitó los siete factores, y se recuperó. Cuando fue el Buda quien enfermó, pidió a Mahācunda que los recitara, y también él sanó. En sus últimos meses los nombró entre las cosas por las que una comunidad puede esperar crecimiento, y no declive."
+      ],
+      "citation": "SN 46.3; SN 46.53; SN 46.14; SN 46.16; DN 16, según la trad. inglesa de Bhikkhu Sujato",
+      "links": [
+        {
+          "label": "El fuego, SN 46.53 (en inglés) →",
+          "url": "https://suttacentral.net/sn46.53/en/sujato"
+        },
+        {
+          "label": "Cómo cada uno lleva al siguiente, SN 46.3 (en inglés) →",
+          "url": "https://suttacentral.net/sn46.3/en/sujato"
+        }
+      ]
     },
     {
       "heading": "El Noble Óctuple Sendero",
       "native": "ariya aṭṭhaṅgika magga",
-      "body": "Visión recta e intención recta; palabra recta, acción recta y modo de vida recto; esfuerzo recto, atención plena recta e inmersión recta — sabiduría, conducta y meditación entrenadas como una sola. Este sendero recoge los otros seis conjuntos y los completa. En su última noche, el Buda dijo al asceta errante Subhadda que dondequiera que se encuentre este sendero, allí se encuentran verdaderos ascetas, y que los sistemas que carecen de él están vacíos de ellos."
+      "art": "wheel",
+      "body": [
+        "El Buda no pretendió haber inventado este sendero. Había encontrado «un antiguo sendero, una antigua ruta recorrida por budas plenamente despiertos en el pasado». Se comparó con alguien que halla un viejo camino en el bosque, lo sigue hasta una ciudad en ruinas y se lo cuenta al rey, que la hace reconstruir hasta que vuelve a llenarse de gente.",
+        "La monja Dhammadinnā ordenó sus ocho partes en tres entrenamientos. La palabra, la acción y el modo de vida rectos pertenecen a la ética; el esfuerzo, la atención plena y la inmersión rectos, a la meditación; la visión y la intención rectas, a la sabiduría. Los otros seis conjuntos de esta página encuentran su lugar dentro de él.",
+        "No se recorre a solas. Cuando Ānanda dijo que los buenos amigos son la mitad de la vida espiritual, el Buda lo corrigió: «Los buenos amigos, compañeros y allegados son la totalidad de la vida espiritual». En su última noche dijo al asceta errante Subhadda que hay verdaderos ascetas dondequiera que se encuentre este sendero, y en ningún otro lugar."
+      ],
+      "contents": [
+        "Visión recta: conocer el sufrimiento, su origen, su cesación y el camino hacia su cesación",
+        "Intención recta: renuncia, buena voluntad y no dañar",
+        "Palabra recta: evitar el habla falsa, difamatoria, áspera o sin sentido",
+        "Acción recta: no matar, no robar, no faltar a la castidad",
+        "Modo de vida recto: abandonar las formas incorrectas de ganarse la vida",
+        "Esfuerzo recto: los cuatro esfuerzos anteriores",
+        "Atención plena recta: los cuatro establecimientos anteriores",
+        "Inmersión recta: las cuatro absorciones"
+      ],
+      "citation": "SN 45.8; SN 12.65; MN 44; SN 45.2; DN 16, según la trad. inglesa de Bhikkhu Sujato",
+      "links": [
+        {
+          "label": "Análisis del sendero, SN 45.8 (en inglés) →",
+          "url": "https://suttacentral.net/sn45.8/en/sujato"
+        },
+        {
+          "label": "La ciudad antigua, SN 12.65 (en inglés) →",
+          "url": "https://suttacentral.net/sn12.65/en/sujato"
+        }
+      ]
     }
   ],
   "epigraph": {
-    "text": "'Todas las cosas siguen causas y condiciones… la intención es suprema, la motivación es suprema.'",
+    "text": "«Todas las cosas siguen causas y condiciones… la intención es suprema, la motivación es suprema».",
     "citation": "La enseñanza del Buda en una sola línea, tal como la resume Do Tulku Rinpoche"
   }
 }

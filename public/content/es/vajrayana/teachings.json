@@ -5,29 +5,121 @@
   "system": {
     "name": "Las cuatro clases de tantra",
     "url": "https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-theory/the-differences-among-the-four-classes-of-tantra",
-    "note": "Clasificación cuádruple Sarma, tal como la presenta Study Buddhism"
+    "note": "clasificación cuádruple Sarma, tal como la presenta Study Buddhism"
   },
   "sections": [
     {
       "heading": "Tantra de acción",
       "native": "kriyā",
-      "body": "La primera clase pone el acento en la acción externa: pureza ritual, limpieza, ayuno, mudrās, mantras y ofrendas. El practicante se relaciona con la deidad como un sirviente con su señor, recibiendo el logro de un ser visualizado como superior a uno mismo. La conducta externa lleva aquí la mayor parte del peso, con el yoga interno aún poco desarrollado."
+      "art": "vase",
+      "body": [
+        "La palabra sánscrita tantra significa algo extendido, como los hilos de la urdimbre en un telar, y también un continuo sin principio ni fin. Su primera clase pone el acento en la acción externa: lavados, comida limpia, ayuno, mudrās, mantras y ofrendas.",
+        "En estos textos el practicante no se identifica con la deidad. La honra como un sirviente honra a su señor, y recibe de ella el logro. El mantra, sin embargo, es más que el nombre de la deidad: el mantra es la deidad. Un rito común a muchos de los textos es el homa, ofrendas vertidas en un fuego consagrado.",
+        "Los tantras de acción son el grupo más numeroso de tantras del Kangyur. Tampoco son solo para principiantes. «Todo el mundo hace alguna práctica de kriya», dice Alexander Berzin de los practicantes tibetanos. Los textos se ordenan por familias:"
+      ],
+      "contents": [
+        "Familia tathāgata: entre ellos, el Manual raíz de los ritos de Mañjuśrī (Mañjuśrīmūlakalpa, Toh 543)",
+        "Familia del loto: ritos de Amitābha, Avalokiteśvara y Hayagrīva, como el Amoghapāśakalparāja (Toh 686)",
+        "Familia del vajra: ritos de Vajrapāṇi, como el Bhūtaḍāmara Tantra (Toh 747)",
+        "Tantras generales, para usar con cualquiera de ellas, como el Tantra de las preguntas de Subāhu (Toh 805)"
+      ],
+      "citation": "Introducción a The Tantra of Subāhu’s Questions (Toh 805), 84000; Alexander Berzin, Study Buddhism",
+      "links": [
+        {
+          "label": "El Tantra de las preguntas de Subāhu, Toh 805 (en inglés) →",
+          "url": "https://84000.co/translation/toh805"
+        },
+        {
+          "label": "¿Qué es el tantra? (en inglés) →",
+          "url": "https://studybuddhism.com/en/tibetan-buddhism/tantra/buddhist-tantra/what-is-tantra"
+        }
+      ]
     },
     {
       "heading": "Tantra de conducta",
       "native": "caryā",
-      "body": "Llamada también tantra de ejecución, esta clase mantiene el ritual externo y el yoga interno en igual equilibrio. El practicante se encuentra con la deidad no como un sirviente, sino como un compañero, casi un igual. Su texto más célebre es el Mahāvairocana Sūtra, que une un ritual elaborado con la meditación en surgir como la deidad."
+      "art": "eight-petals",
+      "body": [
+        "Llamada también tantra de ejecución, esta clase mantiene el ritual externo y el yoga interno en igual equilibrio. El practicante ya no se encuentra con la deidad como un sirviente, sino como un amigo, casi un igual. Pocos textos pertenecen a ella, y es probablemente la menos practicada de las cuatro en el budismo tibetano.",
+        "En Asia oriental la historia es otra, a causa de un solo texto: el Mahāvairocana Sūtra (Toh 494 · T 848). En él Vajrapāṇi pregunta al Buda Vairocana por el conocimiento de un omnisciente. Vairocana responde: «La mente de bodhi es su causa, la compasión es su raíz, y los medios hábiles son su culminación». ¿Y qué es el despertar? «Significa conocer la propia mente tal como realmente es».",
+        "Su maṇḍala se llama «Nacido de la Matriz de la Gran Compasión». En el centro hay un loto blanco de ocho pétalos, y del corazón de la flor aparece Vairocana, dorado y rodeado de luz.",
+        "Śubhakarasiṃha y su discípulo Yixing tradujeron el sūtra al chino en 724–725. Śīlendrabodhi y Kawa Paltsek lo vertieron al tibetano antes de 812. Kūkai viajó a China en 804 para recibir instrucción en él, y llegó a ser una de las dos escrituras raíz de la escuela Shingon en Japón."
+      ],
+      "citation": "The Vairocanābhisaṃbodhi Sutra, trad. inglesa de Rolf W. Giebel (BDK, 2005); Alexander Berzin, Study Buddhism; Wikipedia, «Vairocanābhisaṃbodhi Sūtra»",
+      "links": [
+        {
+          "label": "Leer el sūtra, traducción de BDK (en inglés) →",
+          "url": "https://purl.stanford.edu/sz056bp9370"
+        },
+        {
+          "label": "Vajrapāṇi de vestiduras azules, Toh 498 (en inglés) →",
+          "url": "https://84000.co/translation/toh498"
+        }
+      ]
     },
     {
       "heading": "Tantra de yoga",
       "native": "yoga — incl. Tattvasaṃgraha, Sarvadurgatipariśodhana",
-      "body": "Aquí el yoga interno pesa más que el ritual externo. El practicante medita en ser la deidad, uniendo método y sabiduría mediante los cuatro sellos. Su texto raíz es el Compendio de la verdad de todos los Tathāgatas (Tattvasaṃgraha); la Purificación de todos los malos renacimientos (Sarvadurgatipariśodhana) también pertenece aquí, volcando el mismo yoga al bienestar de los difuntos. Estos tantras de yoga son además el corazón del budismo esotérico de Asia Oriental: recibidos a través de la China Tang y llevados a Japón por Kūkai, la escuela Shingon los mantiene allí hasta hoy."
+      "art": "moon-vajra",
+      "body": [
+        "Aquí el yoga interno pesa más que el ritual externo. El practicante medita en ser la deidad, uniendo método y sabiduría mediante los cuatro sellos: el gran sello, el sello del compromiso, el sello del dharma y el sello de la acción.",
+        "El texto raíz es el Compendio de la verdad de todos los Tathāgatas (Tattvasaṃgraha, Toh 479 · T 865, 882). Vuelve a narrar el despertar del bodhisattva Sarvārthasiddhi en cinco etapas. Los budas le preguntan cómo puede despertar sin conocer su verdad, y le enseñan a mirar hacia dentro. «Veo la forma de un disco lunar en mi propia mente», dice. Después ve un vajra erguido en la luna. Es consagrado con el nombre de Vajradhātu, y se reconoce como un Tathāgata.",
+        "La Purificación de todos los malos renacimientos (Sarvadurgatipariśodhana) orienta el mismo yoga hacia el bienestar de los difuntos. Indra pregunta qué ha sido de un dios que murió siete días antes. Ha caído en el infierno Avīci, responde el Buda, y enseña los ritos que pueden liberarlo. Los rituales Gelug para quienes han muerto siguen basándose en los tantras de yoga.",
+        "Estos tantras están también en el corazón del budismo esotérico de Asia oriental. Amoghavajra recibió su ciclo completo en Sri Lanka en la década de 740. A Huiguo (746–805) se le atribuye haber unido su maṇḍala Vajradhātu con el maṇḍala de la Matriz, del Mahāvairocana. Su discípulo Kūkai llevó ambos a Japón, donde la escuela Shingon los mantiene hasta hoy."
+      ],
+      "citation": "Tattvasaṃgraha, trad. inglesa de Dale Allen Todaro; Sarvadurgatipariśodhana Tantra, trad. inglesa de Tadeusz Skorupski; Alexander Berzin, Study Buddhism; Wikipedia, «Mandala of the Two Realms»",
+      "links": [
+        {
+          "label": "Cómo viajaron estos tantras →",
+          "url": "travels.html"
+        }
+      ]
     },
     {
       "heading": "Tantra de yoga insuperable",
       "native": "anuttarayoga — incl. Guhyasamāja, Kālacakra, Saṃvarodaya",
-      "body": "La clase más alta trabaja casi por entero en el interior. Mediante la fase de generación el practicante surge como la deidad; mediante la fase de culminación trabaja directamente con el cuerpo sutil — sus canales, vientos y gotas — para actualizar la mente innata de luz clara. Los tantras Guhyasamāja, Cakrasaṃvara (Saṃvarodaya) y Kālacakra pertenecen aquí.",
+      "art": "mandala",
+      "body": [
+        "La clase más alta trabaja casi por entero en el interior. Mediante la fase de generación el practicante surge como la deidad, en el centro de su maṇḍala. Mediante la fase de culminación trabaja directamente con el cuerpo sutil, sus canales, vientos y gotas, para actualizar la mente innata de luz clara. Solo esta clase trabaja en ese nivel.",
+        "Solo se entra en ella mediante la iniciación de un maestro cualificado, con los votos y compromisos que conlleva. Por eso esta página describe los textos y deja aparte las prácticas.",
+        "La escuela Nyingma, que conserva las traducciones antiguas, cuenta seis clases. Sus tres tantras externos corresponden a los tres primeros de esta página. Los tres internos son Mahāyoga, cuyo texto más influyente es el Guhyagarbha; Anuyoga; y Atiyoga, la Gran Perfección (Dzogchen).",
+        "Las escuelas posteriores suelen dividir los tantras insuperables en tres:"
+      ],
+      "contents": [
+        "Tantras padre, como el Guhyasamāja (Toh 442 · T 885), en diecisiete capítulos",
+        "Tantras madre, como el ciclo de Cakrasaṃvara, al que pertenece el Saṃvarodaya, y el Hevajra (Toh 417–418 · T 892), que la escuela Sakya cuenta como no dual",
+        "Tantras no duales: ante todo el Kālacakra, la «rueda del tiempo», que trata del mundo exterior, el cuerpo interior y el camino que purifica ambos. La tradición sostiene que el Buda lo dio a Suchandra, rey de Shambhala"
+      ],
+      "citation": "Alexander Berzin, Study Buddhism; Wikipedia, «Classes of Tantra in Tibetan Buddhism», «Guhyasamāja Tantra» y «Kalachakra»",
+      "links": [
+        {
+          "label": "Comparación de las cuatro clases (en inglés) →",
+          "url": "https://studybuddhism.com/en/advanced-studies/vajrayana/tantra-theory/the-differences-among-the-four-classes-of-tantra"
+        }
+      ],
       "restricted": true
+    },
+    {
+      "heading": "Los tres votos",
+      "native": "trisaṃvara — sdom pa gsum",
+      "art": "three-vows",
+      "body": [
+        "Quien practica el tantra mantiene tres conjuntos de votos: los de liberación individual (prātimokṣa), los del bodhisattva y los del vidyādhara, el portador del mantra. Los votos del bodhisattva forman parte de las iniciaciones de las cuatro clases. Los votos tántricos solo acompañan a las dos superiores.",
+        "Los maestros tibetanos han debatido cómo conviven los tres en una misma persona. Para Lama Zhang y Ra Lotsāwa, el voto tántrico prevalece sobre los demás. Para Sakya Paṇḍita, que escribió en el siglo XIII, los tres coexisten, y el voto del vidyādhara es su síntesis.",
+        "Un monje tibetano es así monje por el Vinaya Mūlasarvāstivāda, bodhisattva por su voto y practicante tántrico por sus compromisos, todo al mismo tiempo."
+      ],
+      "contents": [
+        "Prātimokṣa: ocho tipos, desde los votos laicos de un solo día hasta la ordenación plena, con más de 250 preceptos para los monjes y más de 350 para las monjas",
+        "Bodhisattva: abstenerse de dañar, reunir virtud mediante las seis perfecciones y servir a los demás",
+        "Vidyādhara: recibido mediante la iniciación de un maestro tántrico, con catorce caídas raíz. La primera es menospreciar al propio gurú"
+      ],
+      "citation": "Sakya Paṇḍita, A Clear Differentiation of the Three Codes, según el resumen de Luke Wagner; Alexander Berzin, Study Buddhism",
+      "links": [
+        {
+          "label": "Los tres votos (en inglés) →",
+          "url": "https://www.tibetanbuddhistencyclopedia.com/en/wiki/The_Three_Vows_by_Luke_Wagner"
+        }
+      ]
     }
   ]
 }

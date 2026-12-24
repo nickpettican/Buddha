@@ -30,8 +30,13 @@ export function loadShared(name) {
   return localised(`shared/${name}`);
 }
 
-// Render helper: descriptions still pending extraction render as a quiet note.
+// Render helper: a line drawing, e.g. 'drawings.svg#wheel'.
+export const drawing = (href) => `<svg class="outline" aria-hidden="true"><use href="${href}"/></svg>`;
+
+// Render helper: one paragraph, or an array of them. Descriptions still pending
+// extraction render as a quiet note.
 export function text(value, pendingLabel = t('pending')) {
+  if (Array.isArray(value)) return value.map((v) => text(v, pendingLabel)).join('');
   return value
     ? `<p>${value}</p>`
     : `<p class="pending">${pendingLabel}</p>`;

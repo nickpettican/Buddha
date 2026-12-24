@@ -1,65 +1,85 @@
 {
   "title": "El Tripiṭaka",
-  "intro": "El Mahāyāna no deja de lado el canon temprano. Conserva las tres cestas y vierte más en cada una: la cesta de los discursos se ensancha con las grandes secciones de sūtras del Kangyur, y la doctrina superior crece hasta convertirse en los śāstras del Tengyur. Las secciones están marcadas según el vehículo que las aportó.",
+  "intro": "El Mahāyāna no deja de lado el canon temprano. Conserva las tres cestas y añade aún más a cada una: la cesta de los discursos se ensancha con las grandes secciones de sūtras del Kangyur, y la doctrina superior crece hasta convertirse en los śāstras del Tengyur. Los cánones tibetano y chino contienen en buena parte la misma literatura en distinto orden, así que sus números de catálogo se dan uno junto al otro: Toh para el tibetano, T para el chino. Las secciones están marcadas según el vehículo que las aportó.",
   "source": null,
   "system": {
-    "name": "SuttaCentral (tres cestas) · 84000 (Kangyur y Tengyur)",
+    "name": "SuttaCentral (tres cestas) · 84000 (Kangyur y Tengyur) · CBETA (canon chino)",
     "url": "https://84000.co/collection",
-    "note": "el Tipiṭaka heredado según SuttaCentral, ampliado con las secciones del Kangyur de Degé y los números de Tohoku según 84000"
+    "note": "los números Toh siguen el catálogo Tōhoku del canon de Degé, según 84000; los números T siguen la edición Taishō del canon chino, según CBETA"
   },
   "baskets": [
     {
       "name": "Sūtra Piṭaka",
       "native": "La cesta de los discursos",
-      "origin": "sravaka",
-      "description": "La cesta de los discursos, heredada íntegra y enormemente ampliada: a las colecciones tempranas el Mahāyāna añade las grandes secciones de sūtras del Kangyur.",
+      "art": "basket-sutra",
+      "description": "La cesta de los discursos, heredada íntegra y enormemente ampliada: a las colecciones tempranas el Mahāyāna añade los grandes sūtras, reunidos en el Kangyur tibetano y en el canon chino.",
       "sections": [
         {
           "name": "Los Nikāyas / Āgamas",
-          "native": "los discursos tempranos",
+          "native": "los discursos tempranos · T 1–151",
           "origin": "sravaka",
-          "description": "Los discursos del Buda y de sus discípulos cercanos, reunidos en cinco nikāyas por extensión, tema, asunto y número. Transmiten la enseñanza en diálogo, símil y verso. SuttaCentral sitúa cada discurso junto a sus paralelos en los āgamas chinos y otras colecciones tempranas, de modo que el lector puede comparar cómo una misma enseñanza descendió por distintas líneas de transmisión.",
+          "description": "Los discursos del Buda y de sus discípulos cercanos, reunidos en cinco nikāyas según su longitud, tema, materia y número. Transmiten la enseñanza en forma de diálogo, símil y verso. SuttaCentral sitúa cada discurso junto a sus paralelos en los āgamas chinos y otras colecciones tempranas, de modo que el lector puede comparar cómo una misma enseñanza llegó por distintas líneas de transmisión.",
           "contents": [
-            "Dīgha Nikāya — discursos largos",
-            "Majjhima Nikāya — discursos medios",
-            "Saṃyutta Nikāya — discursos conectados",
-            "Aṅguttara Nikāya — discursos numerados",
+            "Dīgha Nikāya — discursos largos · Dīrgha Āgama, T 1",
+            "Majjhima Nikāya — discursos medios · Madhyama Āgama, T 26",
+            "Saṃyutta Nikāya — discursos conectados · Saṃyukta Āgama, T 99",
+            "Aṅguttara Nikāya — discursos numerados · Ekottarika Āgama, T 125",
             "Khuddaka Nikāya — colección menor"
           ]
         },
         {
           "name": "La perfección de la sabiduría",
-          "native": "Prajñāpāramitā · Toh 8–30",
+          "native": "Prajñāpāramitā · Toh 8–30 · T 220–261",
           "origin": "mahayana",
           "description": "Los sūtras sobre la perfección de la sabiduría, desde las vastas Cien Mil Líneas hasta el breve Sūtra del Corazón. Son el núcleo del segundo giro: la vacuidad de todos los fenómenos, y el bodhisattva que se entrena en ella sin aferrarse.",
-          "contents": []
+          "contents": [
+            "Veinticinco Mil Líneas — Toh 9 · T 223",
+            "Ocho Mil Líneas — Toh 12 · T 224, vertido por primera vez al chino en 179 e. c.",
+            "El Sūtra del Diamante (Vajracchedikā) — Toh 16 · T 235",
+            "El Sūtra del Corazón — Toh 21 · T 251"
+          ]
         },
         {
-          "name": "Ornamentos de los Budas",
-          "native": "Buddhāvataṃsaka · Toh 44",
+          "name": "Ornamentos de los budas",
+          "native": "Buddhāvataṃsaka · Toh 44 · T 278–309",
           "origin": "mahayana",
-          "description": "El único gran Sūtra del Ornamento Floral, la visión que un Buda tiene de la realidad, en la que todos los mundos se interpenetran y Vairocana impregna cada átomo. La escala cósmica de la budología del Mahāyāna reunida en un solo texto enorme.",
-          "contents": []
+          "description": "El único gran Sūtra del Ornamento Floral, la visión que un buda tiene de la realidad, en la que todos los mundos se interpenetran y Vairocana impregna cada átomo. La escala cósmica de la budología del Mahāyāna reunida en un solo texto enorme. En China toda una escuela, la Huayan, tomó de él su nombre y su visión.",
+          "contents": [
+            "Los diez bhūmis (Daśabhūmika) — Toh 44, capítulo 31",
+            "El Gaṇḍavyūha, la peregrinación de Sudhana — Toh 44, capítulo 45"
+          ]
         },
         {
           "name": "Cúmulo de Joyas",
-          "native": "Ratnakūṭa · Toh 45–93",
+          "native": "Ratnakūṭa · Toh 45–93 · T 310–373",
           "origin": "mahayana",
           "description": "Una recopilación tradicional de cuarenta y nueve sūtras sobre diversos temas del Mahāyāna (la conducta del bodhisattva, los medios hábiles, las tierras puras y la naturaleza de la mente) reunidos bajo un solo epígrafe.",
-          "contents": []
+          "contents": [
+            "El despliegue de Amitābha (el Sukhāvatīvyūha largo) — Toh 49 · T 360"
+          ]
         },
         {
           "name": "Sección general de sūtras",
-          "native": "Sūtra · Toh 94–359",
+          "native": "Sūtra · Toh 94–359 · T 262–277, 374–847",
           "origin": "mahayana",
-          "description": "La sección más amplia: varios cientos de discursos que no encajan bajo ningún otro epígrafe, entre ellos El juego en su plenitud (Lalitavistara), la Luz Dorada y el Nirvāṇa Sūtra, junto a incontables enseñanzas más breves.",
-          "contents": []
+          "description": "La sección más amplia: varios cientos de discursos que no encajan bajo ningún otro epígrafe. El canon chino los ordena de otro modo y da divisiones propias al Loto y al Nirvāṇa. Falta un gran sūtra en esta sección: el Kangyur sitúa la Luz Dorada entre los tantras de acción (Toh 555–557), mientras que el canon chino la conserva con los sūtras reunidos (T 663–665). Su versión tibetana más larga se hizo sobre todo a partir del chino del peregrino Yijing.",
+          "contents": [
+            "El juego en su plenitud (Lalitavistara) — Toh 95 · T 187",
+            "Desentrañar la intención (Saṃdhinirmocana) — Toh 106 · T 676",
+            "El descenso a Laṅka (Laṅkāvatāra) — Toh 107 · T 670–672",
+            "El loto blanco del buen Dharma (Sūtra del Loto) — Toh 113 · T 262",
+            "El despliegue de la tierra pura de Sukhāvatī (el Sukhāvatīvyūha breve) — Toh 115 · T 366",
+            "El gran Parinirvāṇa — Toh 119–120 · T 374",
+            "La enseñanza de Vimalakīrti — Toh 176 · T 475",
+            "La contemplación del Buda de Vida Ilimitada — T 365, conservado solo en chino"
+          ]
         }
       ]
     },
     {
       "name": "Vinaya Piṭaka",
       "native": "La cesta de la disciplina",
+      "art": "basket-vinaya",
       "origin": "sravaka",
       "description": "La cesta de la disciplina: la misma ley monástica, transmitida por cada tradición en su propia recensión. De las numerosas escuelas de Vinaya del budismo temprano, solo tres sobreviven como linajes vivos de ordenación: la Theravāda, la Mūlasarvāstivāda y la Dharmaguptaka.",
       "sections": [
@@ -67,7 +87,7 @@
           "name": "Vinaya Theravāda",
           "native": "La recensión del sur de la India · Pali",
           "origin": "sravaka",
-          "description": "La formación y la vida comunitaria de los monásticos: los preceptos para monjes y monjas, cada uno con el incidente que lo ocasionó, junto con los procedimientos de ordenación, los días de observancia y la resolución de disputas. Esta recensión del sur de la India, conservada en pali, rige hoy la ordenación en Sri Lanka y en el sudeste asiático continental.",
+          "description": "La formación y la vida comunitaria monásticas: los preceptos para monjes y monjas, cada uno con el incidente que lo ocasionó, junto con los procedimientos de ordenación, los días de observancia y la resolución de disputas. Esta recensión del sur de la India, conservada en pali, rige hoy la ordenación en Sri Lanka y en el sudeste asiático continental.",
           "contents": [
             "Bhikkhu Vibhaṅga — reglas de los monjes",
             "Bhikkhunī Vibhaṅga — reglas de las monjas",
@@ -77,31 +97,82 @@
         },
         {
           "name": "Vinaya Mūlasarvāstivāda",
-          "native": "La recensión del norte de la India · Toh 1–7",
+          "native": "La recensión del norte de la India · Toh 1–7 · T 1442–1459",
           "origin": "sravaka",
-          "description": "El Vinaya más extenso que sobrevive: con dieciocho volúmenes supera incluso a la recensión theravāda. Estos siete textos abren el Kangyur, exponiendo los votos, la ordenación y la vida comunitaria que el Buda estableció para monjes y monjas, y rigen la ordenación en el Tíbet, los Himalayas y Mongolia.",
-          "contents": []
+          "description": "El Vinaya más extenso que sobrevive, por encima incluso de la recensión Theravāda. Abre el Kangyur como Toh 1 a 7 y llena trece volúmenes de la edición de Degé; solo el primer texto tiene diecisiete capítulos. Los tibetanos lo agrupan en cuatro divisiones: los capítulos sobre la vida comunitaria, el relato de cómo surgió cada voto, los asuntos menores y la sección última. Junto a ellas están los Prātimokṣa Sūtras, los votos mismos tal como se recitan cada quincena. Este Vinaya rige la ordenación en el Tíbet, el Himalaya y Mongolia. Yijing, que lo estudió en la India, vertió también buena parte de él al chino.",
+          "contents": [
+            "Capítulos sobre la disciplina monástica (Vinayavastu) — Toh 1 · T 1444–1450",
+            "Los Prātimokṣa Sūtras — Toh 2 para monjes, Toh 4 para monjas · T 1454–1455",
+            "Explicaciones detalladas (Vinayavibhaṅga) — Toh 3 para monjes, Toh 5 para monjas · T 1442–1443",
+            "Asuntos menores (Vinayakṣudrakavastu) — Toh 6 · T 1451",
+            "La sección última (Vinayottaragrantha) — Toh 7, incompleta, y Toh 7a, completa · parte en T 1452"
+          ],
+          "chapters": {
+            "label": "Los diecisiete capítulos de Toh 1",
+            "items": [
+              "La salida del hogar (Pravrajyāvastu) · T 1444",
+              "El rito de restauración (Poṣadhavastu)",
+              "El levantamiento de las restricciones (Pravāraṇāvastu) · T 1446",
+              "Las lluvias (Varṣāvastu) · T 1445",
+              "El cuero (Carmavastu) · T 1447",
+              "Las medicinas (Bhaiṣajyavastu) · T 1448",
+              "Los hábitos (Cīvaravastu)",
+              "La conversión de la tela en hábitos (Kaṭhinavastu) · T 1449",
+              "Los monjes de Kauśāmbī (Kośāmbakavastu)",
+              "Los actos formales (Karmavastu)",
+              "Un grupo de monjes conflictivos (Pāṇḍulohitakavastu)",
+              "Los tipos de persona (Pudgalavastu)",
+              "Los penitentes (Pārivāsikavastu)",
+              "La suspensión de los ritos de restauración (Poṣadhasthāpanavastu)",
+              "El alojamiento (Śayanāsanavastu)",
+              "Las disputas (Adhikaraṇavastu)",
+              "Los cismas en el Saṅgha (Saṅghabhedavastu) · T 1450"
+            ]
+          },
+          "links": [
+            {
+              "label": "Leer Toh 1–7 en 84000 (en inglés) →",
+              "url": "https://84000.co/canon/discipline"
+            }
+          ]
         },
         {
           "name": "Vinaya Dharmaguptaka",
-          "native": "La recensión del norte de la India · Sifen lü, el ‘Vinaya en cuatro partes’",
+          "native": "La recensión del norte de la India · Sifen lü 四分律, el «Vinaya en cuatro partes» · T 1428",
           "origin": "sravaka",
-          "description": "El tercer Vinaya superviviente, también originario del norte de la India y también extenso, llevado a la traducción china como el Vinaya en cuatro partes. Rige la ordenación monástica en toda Asia oriental hasta el día de hoy (en China, Corea y Vietnam y entre las comunidades chinas del sudeste asiático) e históricamente en Japón.",
-          "contents": []
+          "description": "El tercer Vinaya superviviente, también originario del norte de la India y también extenso, llevado a la traducción china como el Vinaya en cuatro partes. Rige la ordenación monástica en toda Asia oriental hasta el día de hoy (en China, Corea y Vietnam y entre las comunidades chinas del sudeste asiático) e históricamente en Japón. Su gran comentarista chino, Daoxuan (596–667), lo consideraba «parcialmente acorde con el gran vehículo», y las ordenaciones chinas le añaden los preceptos del bodhisattva.",
+          "contents": [],
+          "links": [
+            {
+              "label": "Sobre los preceptos del bodhisattva →",
+              "url": "teachings.html"
+            }
+          ]
+        },
+        {
+          "name": "Vinayas conservados en chino",
+          "native": "T 1421, 1425, 1435",
+          "origin": "sravaka",
+          "description": "El canon chino conserva también los Vinayas completos de tres escuelas cuyos linajes de ordenación se han extinguido. Faxian viajó a la India en busca de textos de Vinaya y, a su regreso, ayudó a traducir el código de la escuela Mahāsāṃghika.",
+          "contents": [
+            "Mahīśāsaka, el «Vinaya en cinco partes» — T 1421",
+            "Mahāsāṃghika — T 1425",
+            "Sarvāstivāda, las «Diez recitaciones» — T 1435"
+          ]
         }
       ]
     },
     {
       "name": "Abhidharma Piṭaka y Śāstras",
       "native": "La cesta de la doctrina superior",
-      "origin": "sravaka",
-      "description": "La cesta analítica, crecida hacia fuera: a los siete libros tempranos el Mahāyāna añade toda la literatura de tratados de los maestros indios.",
+      "art": "basket-abhidharma",
+      "description": "La cesta analítica, que se expande hacia fuera. Los maestros tibetanos llaman Abhidharma inferior a los tratados del Śrāvakayāna y Abhidharma superior a los del Mahāyāna. Aquí se reúne todo el Tengyur, los «tratados traducidos» de los maestros indios, junto con sus equivalentes chinos.",
       "sections": [
         {
-          "name": "Los siete libros",
-          "native": "Abhidhamma Theravāda",
+          "name": "Los siete libros del Theravāda",
+          "native": "Abhidhamma Theravāda · Pali",
           "origin": "sravaka",
-          "description": "Un análisis sistemático que subyace a los discursos, descomponiendo la experiencia en sus fenómenos constituyentes (dhammas) y cartografiando sus relaciones condicionadas. Cada escuela temprana formuló el suyo; el Abhidhamma theravāda es el que se conserva completo en pali, posterior a los suttas en su forma y desarrollando lo que estos enseñan.",
+          "description": "Un análisis sistemático que subyace a los discursos, descomponiendo la experiencia en sus fenómenos constituyentes (dhammas) y cartografiando sus relaciones condicionadas. Cada escuela temprana formuló el suyo; el Abhidhamma Theravāda es el que se conserva completo en pali y desarrolla lo que enseñan los suttas.",
           "contents": [
             "Dhammasaṅgaṇī",
             "Vibhaṅga",
@@ -113,11 +184,71 @@
           ]
         },
         {
-          "name": "Los Śāstras",
-          "native": "Tengyur — los tratados traducidos",
+          "name": "Abhidharma inferior",
+          "native": "mngon pa ’og ma · Toh 4086–4103 · T 1536–1563",
+          "origin": "sravaka",
+          "description": "El nombre tibetano del Abhidharma del Śrāvakayāna en su conjunto. En el Tíbet y en China esto significó ante todo la escuela Sarvāstivāda, que tenía siete libros propios. Los siete sobreviven completos solo en chino; el Tengyur conserva parte de uno. El Tesoro de Vasubandhu reúne el sistema en una sola obra y es el principal manual de Abhidharma de los colegios tibetanos desde el siglo XV.",
+          "contents": [
+            "Saṅgītiparyāya — T 1536",
+            "Dharmaskandha — T 1537",
+            "Prajñaptiśāstra — T 1538 · parte en Toh 4086–4088",
+            "Vijñānakāya — T 1539",
+            "Dhātukāya — T 1540",
+            "Prakaraṇapāda — T 1541–1542",
+            "Jñānaprasthāna — T 1543–1544",
+            "Mahāvibhāṣā, el gran comentario — T 1545",
+            "El Tesoro del Abhidharma (Abhidharmakośa), Vasubandhu — Toh 4089–4090 · T 1558–1559"
+          ]
+        },
+        {
+          "name": "Abhidharma superior",
+          "native": "mngon pa gong ma · Toh 3786–4085 · T 1564–1627",
           "origin": "mahayana",
-          "description": "Los tratados y comentarios de los grandes maestros indios (Nāgārjuna, Asaṅga, Vasubandhu y sus herederos), que el Tíbet reunió como el Tengyur, los \"tratados traducidos\". Aquí la doctrina superior crece hasta formar los corpus del Madhyamaka y del Yogācāra.",
-          "contents": []
+          "description": "El nombre tibetano de los tratados del Mahāyāna en su conjunto: tanto el Camino Medio de Nāgārjuna y sus herederos como el Yogācāra de Asaṅga y Vasubandhu. China recibió las mismas dos tradiciones. «Solo hay dos clases del llamado Mahāyāna», escribió Yijing en el registro que envió a su país en 692. «Primero, el Mādhyamika; segundo, el Yoga».",
+          "contents": [
+            "Tratados de la Perfección de la Sabiduría — Toh 3786–3823",
+            "Camino Medio (Madhyamaka) — Toh 3824–3980 · T 1564–1578",
+            "Nāgārjuna, Tratado fundamental del Camino Medio — Toh 3824 · T 1564",
+            "Comentario de sūtras — Toh 3981–4019",
+            "Solo Mente (Yogācāra) — Toh 4020–4085 · T 1579–1627",
+            "Los niveles de la práctica espiritual (Yogācārabhūmi) — Toh 4035 · T 1579",
+            "Asaṅga, Compendio de Abhidharma (Abhidharmasamuccaya) — Toh 4049 · T 1605"
+          ],
+          "citation": "Yijing, A Record of the Buddhist Religion, trad. inglesa de Takakusu (1896), p. 15"
+        },
+        {
+          "name": "El resto del Tengyur",
+          "native": "bstan ’gyur — los tratados traducidos",
+          "origin": "mahayana",
+          "description": "El resto de la colección de tratados: himnos de alabanza, manuales de Vinaya, relatos de las vidas anteriores del Buda, cartas de consejo, lógica, y las artes y ciencias.",
+          "contents": [
+            "Alabanzas — Toh 1109–1179",
+            "Tratados de Vinaya — Toh 4104–4149",
+            "Las vidas anteriores del Buda — Toh 4150–4157",
+            "Epístolas — Toh 4158–4202",
+            "Lógica y epistemología — Toh 4203–4268",
+            "Lengua, medicina, artes y ciencias — Toh 4269–4464"
+          ]
+        },
+        {
+          "name": "Tratados y escuelas de China",
+          "native": "T 1693–2025",
+          "origin": "mahayana",
+          "description": "El canon chino no se detiene en la traducción. Reúne también lo que escribieron los maestros chinos: comentarios a los sūtras y las obras de las tradiciones Vinaya, Tiantai, Huayan, Tierra Pura y Chan.",
+          "contents": [
+            "Vinaya — comentario de Daoxuan al Vinaya en cuatro partes, T 1804",
+            "Tiantai — Zhiyi, La gran calma y contemplación, T 1911",
+            "Huayan — Fazang, Tratado de las cinco enseñanzas, T 1866",
+            "Tierra Pura — comentario de Shandao al Sūtra de la Contemplación, T 1753; Tanluan, T 1819; Daochuo, T 1958",
+            "Chan — El Sūtra del Estrado del Sexto Patriarca, T 2008; El registro del Acantilado Azul, T 2003",
+            "Vida monástica Chan — las Reglas de Pureza de Baizhang, en la recensión de la dinastía Yuan, T 2025"
+          ],
+          "links": [
+            {
+              "label": "Sobre la práctica del Chan y de la Tierra Pura →",
+              "url": "teachings.html"
+            }
+          ]
         }
       ]
     }

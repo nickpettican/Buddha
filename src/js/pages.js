@@ -1,6 +1,6 @@
-// Shared renderer for the flat content pages: deeds, teachings, tripitaka, kayas.
+// Shared renderer for the flat content pages: deeds, teachings, tripitaka, travels, kayas.
 import { initChrome, getMode, setMode, MODES } from './mode.js';
-import { loadContent, text } from './content.js';
+import { loadContent, text, drawing } from './content.js';
 import { veil, initTantraGate } from './tantra.js';
 import { t } from './lang.js';
 
@@ -13,13 +13,35 @@ const YANA_ORDER = ['sravaka', 'mahayana', 'vajrayana'];
 const badge = (origin) =>
   `<span class="origin-badge origin-${origin}">${MODES[origin].label}</span>`;
 
+// Optional card extras: a collapsible list, a citation, onward links.
+const extras = (c) => `
+    ${c.chapters ? `<details class="chapters"><summary>${c.chapters.label}</summary>
+      <ol>${c.chapters.items.map((i) => `<li>${i}</li>`).join('')}</ol></details>` : ''}
+    ${c.citation ? `<p class="citation">${c.citation}</p>` : ''}
+    ${c.links ? `<p class="links">${c.links.map((l) =>
+      `<a href="${l.url}"${/^https?:/.test(l.url) ? ' target="_blank" rel="noopener"' : ''}>${l.label}</a>`).join('')}</p>` : ''}`;
+
+const list = (items) => (items?.length ? `<ul>${items.map((i) => `<li>${i}</li>`).join('')}</ul>` : '');
+
+// One card per row: line drawing and name on the left, text on the right.
+// The drawing's id is also the card's, so other pages can link to it.
+const rowCard = (art, name, native, body) => `
+  <article class="card row-card" id="${art.split('#')[1]}">
+    <header>
+      ${drawing(art)}
+      <div><h3>${name}</h3>${native ? `<p class="native">${native}</p>` : ''}</div>
+    </header>
+    <div>${body}</div>
+  </article>`;
+
 const sectionCard = (s) => `
   <article class="card">
     ${s.origin ? badge(s.origin) : ''}
     <h3>${s.name}</h3>
     ${s.native ? `<p class="native">${s.native}</p>` : ''}
     ${text(s.description)}
-    ${s.contents?.length ? `<ul>${s.contents.map((c) => `<li>${c}</li>`).join('')}</ul>` : ''}
+    ${list(s.contents)}
+    ${extras(s)}
   </article>`;
 
 const note = (n) => (n ? `
@@ -75,32 +97,36 @@ const RENDERERS = {
       </blockquote>` : ''}
       ${layers.join('')}
       <div class="card-grid">
-        ${d.sections.map((s) => `
-          <article class="card">
-            <h3>${s.heading}</h3>
-            ${s.native ? `<p class="native">${s.native}</p>` : ''}
-            ${veil(text(s.body), s.restricted)}
-          </article>`).join('')}
+        ${d.sections.map((s) => rowCard(`drawings.svg#${s.art}`, s.heading, s.native,
+          veil(text(s.body) + list(s.contents), s.restricted) + extras(s))).join('')}
       </div>`;
   },
   tripitaka(d) {
     const baskets = d.baskets.map((b) => {
       if (!b.sections) return null; // simple card, collected below
       return `
-        <section class="basket origin-line-${b.origin || 'sravaka'}">
+        <section class="basket origin-line-${b.origin || 'sravaka'}" id="${b.art}">
           <header class="basket-head">
-            ${b.origin ? badge(b.origin) : ''}
-            <h2>${b.name}</h2>
-            ${b.native ? `<p class="native">${b.native}</p>` : ''}
-            ${b.description ? `<p class="basket-desc">${b.description}</p>` : ''}
+            ${drawing(`drawings.svg#${b.art}`)}
+            <div>
+              ${b.origin ? badge(b.origin) : ''}
+              <h2>${b.name}</h2>
+              ${b.native ? `<p class="native">${b.native}</p>` : ''}
+              ${b.description ? `<p class="basket-desc">${b.description}</p>` : ''}
+            </div>
           </header>
           <div class="card-grid">${b.sections.map(sectionCard).join('')}</div>
         </section>`;
     });
     const simple = d.baskets.filter((b) => !b.sections);
     return `
-      ${simple.length ? `<div class="card-grid">${simple.map(sectionCard).join('')}</div>` : ''}
+      ${simple.length ? `<div class="card-grid">${simple.map((b) => rowCard(`drawings.svg#${b.art}`, b.name, b.native,
+        text(b.description) + list(b.contents) + extras(b))).join('')}</div>` : ''}
       ${baskets.filter(Boolean).join('')}`;
+  },
+  travels(d) {
+    return `<div class="card-grid">${d.places.map((p) => rowCard(`outlines.svg#${p.map}`, p.name, p.native,
+      text(p.description) + list(p.contents) + extras(p))).join('')}</div>${note(d.note)}`;
   },
   kayas(d) {
     if (d.unavailable) {
@@ -143,3 +169,10 @@ async function render() {
 
 window.addEventListener('modechange', render);
 await render();
+// The cards arrive after the browser has looked for the #hash, so look again,
+// and once more when the web fonts have changed the height of the cards above.
+const toHash = () => document.getElementById(location.hash.slice(1))?.scrollIntoView({ behavior: 'instant' });
+if (location.hash) {
+  toHash();
+  document.fonts.ready.then(toHash);
+}

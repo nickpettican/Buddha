@@ -62,13 +62,13 @@
     },
     {
       "n": 11,
-      "name": "Tez de matiz dorado",
+      "name": "Tez de tono dorado",
       "native": "suvarṇa-varṇa",
       "anchor": "full"
     },
     {
       "n": 12,
-      "name": "Piel tan fina que el polvo no se adhiere",
+      "name": "Piel tan fina que no se le adhiere el polvo",
       "native": "sūkṣma-cchavi",
       "anchor": "torso"
     },
@@ -158,19 +158,19 @@
     },
     {
       "n": 27,
-      "name": "Lengua larga y esbelta",
+      "name": "Lengua larga y fina",
       "native": "prabhūta-jihvā",
       "anchor": "mouth"
     },
     {
       "n": 28,
-      "name": "Voz como la de Brahmā, como el ave karavīka",
+      "name": "Voz como la de Brahmā, como la del ave karavīka",
       "native": "brahma-svara",
       "anchor": "throat"
     },
     {
       "n": 29,
-      "name": "Ojos de azul profundo",
+      "name": "Ojos de un azul profundo",
       "native": "abhinīla-netra",
       "anchor": "eyes"
     },
@@ -301,7 +301,7 @@
     },
     {
       "n": 22,
-      "name": "Un cuerpo de limpieza excelente",
+      "name": "Un cuerpo sumamente limpio",
       "anchor": "full"
     },
     {
@@ -411,7 +411,7 @@
     },
     {
       "n": 44,
-      "name": "El vuelo descendente de un cisne",
+      "name": "El planeo de un cisne",
       "anchor": "full"
     },
     {
@@ -456,7 +456,7 @@
     },
     {
       "n": 53,
-      "name": "Una nariz elegantemente alta",
+      "name": "Una nariz alta y elegante",
       "anchor": "face"
     },
     {
@@ -596,8 +596,8 @@
     }
   ],
   "note": {
-    "heading": "La semejanza más cercana",
-    "body": "Do Tulku Rinpoche habla de la estatua tenida por la más parecida a Śākyamuni en vida: hecha a partir de la memoria de una anciana que había visto al Buda antes de su muerte — ella falleció antes de terminarla, dejando un dedo del pie incompleto. Por lo demás, cualquier imagen sirve: los Budas redondeados de Japón y Taiwán, el Buda tailandés con túnicas 'ceñidas a su cuerpo', el Buda nepalí y tibetano de ojos alargados que 'simbolizan la sabiduría'.",
+    "heading": "La imagen más fiel",
+    "body": "Do Tulku Rinpoche habla de la estatua considerada la más parecida a como era Śākyamuni en vida: realizada a partir del recuerdo de una anciana que había visto al Buda antes de su muerte; falleció antes de terminarla y dejó un dedo del pie inacabado. Por lo demás, cualquier imagen sirve: los budas redondeados de Japón y Taiwán, el buda tailandés con túnicas «ceñidas a su cuerpo», o el buda nepalí y tibetano de ojos alargados que «simbolizan la sabiduría».",
     "citation": "Do Tulku Rinpoche, enseñanza oral"
   }
 }

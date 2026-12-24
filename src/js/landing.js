@@ -1,5 +1,5 @@
 import { initChrome, getMode, MODES } from './mode.js';
-import { loadContent, text } from './content.js';
+import { loadContent, text, drawing } from './content.js';
 import { t } from './lang.js';
 import { createViewer } from './viewer.js';
 import { veil, initTantraGate } from './tantra.js';
@@ -14,7 +14,7 @@ const viewer = await createViewer(wrap, { withTree: true });
 // Slow idle orbit drift so the statue never feels frozen.
 let drift = 0;
 const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)').matches;
-if (!reducedMotion) viewer.onFrame(() => { drift += 0.00012; });
+if (!reducedMotion) viewer.onFrame(() => { drift = (drift + 0.00012) % (2 * Math.PI); });
 
 // Scroll-driven camera: one pose per section, interpolate between them.
 let poses = [];
@@ -31,7 +31,9 @@ function applyScroll() {
   const s = k * k * (3 - 2 * k); // smoothstep between keyframes
   _p.lerpVectors(poses[i].pos, poses[i + 1].pos, s);
   _t.lerpVectors(poses[i].target, poses[i + 1].target, s);
-  viewer.setPose(_p.applyAxisAngle(new THREE.Vector3(0, 1, 0), drift), _t);
+  // Unwind the drift on the way into the closing scene, so he ends face on.
+  const turn = i === poses.length - 2 ? drift * (1 - s) : drift;
+  viewer.setPose(_p.applyAxisAngle(new THREE.Vector3(0, 1, 0), turn), _t);
 }
 addEventListener('scroll', applyScroll, { passive: true });
 viewer.onFrame(applyScroll);
@@ -69,18 +71,21 @@ async function render() {
           <h2>${s.heading}</h2>
           ${sectionBody(s)}
           ${s.citation ? `<p class="citation">${s.citation}</p>` : ''}
+          ${s.door ? `<a class="door" href="${s.door.href}">${drawing(`drawings.svg#${s.door.art}`)}<span>${s.door.label} →</span></a>` : ''}
         </div>
       </section>`).join('')}
-    <section data-camera="face">
-      <div class="panel">
-        <h2>${t('goDeeper')}</h2>
-        <p>${t('goDeeperBody')}</p>
-      </div>
+    <section class="closing" data-camera="whole">
+      <h2>${t('goDeeper')}</h2>
+      <ul class="halo" style="--n:${data.explore.length}">
+        ${data.explore.map((x, i) => `
+          <li style="--i:${i}"><a href="${x.page}.html">${drawing(`drawings.svg#${x.art}`)}
+            <span><strong>${t(`nav.${x.page}`)}</strong>${x.line}</span></a></li>`).join('')}
+      </ul>
     </section>`;
 
   computePoses();
   observers.splice(0).forEach((o) => o.disconnect());
-  narrative.querySelectorAll('.panel').forEach(observePanel);
+  narrative.querySelectorAll('.panel, .halo').forEach(observePanel);
   initTantraGate(narrative);
   applyScroll();
 }
@@ -118,7 +123,8 @@ function computePoses() {
   poses[0].pos.x -= heroShift;
   poses[0].target.x -= heroShift;
   narrative.querySelectorAll('section[data-camera]').forEach((sec, i) => {
-    poses.push(viewer.poseFor(sec.dataset.camera, azimuths[(i + 1) % azimuths.length]));
+    const azimuth = sec.classList.contains('closing') ? 0 : azimuths[(i + 1) % azimuths.length];
+    poses.push(viewer.poseFor(sec.dataset.camera, azimuth));
   });
 }
 addEventListener('resize', computePoses);

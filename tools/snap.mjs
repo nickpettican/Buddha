@@ -22,6 +22,7 @@ for (const mode of modes) {
   for (const p of pages) {
     await page.evaluateOnNewDocument((m, l) => {
       localStorage.setItem('yana', m);
+      localStorage.setItem('cookies', 'no');
       localStorage.setItem('lang', l);
     }, mode, process.env.SNAP_LANG || 'en');
     await page.goto(`http://localhost:5199/${p}`, { waitUntil: 'networkidle0', timeout: 60000 });

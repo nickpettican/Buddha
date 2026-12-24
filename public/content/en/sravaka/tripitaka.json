@@ -11,18 +11,20 @@
     {
       "name": "Sutta Piṭaka",
       "native": "The basket of discourses",
-      "description": "The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas and other early collections, so a reader can compare how one teaching came down different lines of transmission.",
+      "art": "basket-sutra",
+      "description": "The discourses of the Buddha and his close disciples, gathered into five nikāyas by length, theme, topic and number. These carry the teaching in dialogue, simile and verse. SuttaCentral sets each discourse beside its parallels in the Chinese āgamas (numbered T, after the Taishō edition) and other early collections, so a reader can compare how one teaching came down different lines of transmission.",
       "contents": [
-        "Dīgha Nikāya — long discourses",
-        "Majjhima Nikāya — middle discourses",
-        "Saṃyutta Nikāya — linked discourses",
-        "Aṅguttara Nikāya — numbered discourses",
+        "Dīgha Nikāya — long discourses · Dīrgha Āgama, T 1",
+        "Majjhima Nikāya — middle discourses · Madhyama Āgama, T 26",
+        "Saṃyutta Nikāya — linked discourses · Saṃyukta Āgama, T 99",
+        "Aṅguttara Nikāya — numbered discourses · Ekottarika Āgama, T 125",
         "Khuddaka Nikāya — minor collection"
       ]
     },
     {
       "name": "Vinaya Piṭaka",
       "native": "The basket of discipline",
+      "art": "basket-vinaya",
       "description": "The training and communal life of monastics: the precepts for monks and nuns, each with the incident that occasioned it, together with the procedures of ordination, the observance days and the settling of disputes. Of the many Vinaya schools of early Buddhism, only three survive as living ordination lineages: this South Indian Theravāda recension, and the North Indian Mūlasarvāstivāda and Dharmaguptaka recensions kept by the northern traditions.",
       "contents": [
         "Bhikkhu Vibhaṅga — monks' rules",
@@ -34,7 +36,8 @@
     {
       "name": "Abhidhamma Piṭaka",
       "native": "The basket of higher doctrine",
-      "description": "A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, later than the suttas in form and drawing out what they teach.",
+      "art": "basket-abhidharma",
+      "description": "A systematic analysis underlying the discourses, breaking experience into its constituent phenomena (dhammas) and mapping their conditioned relations. Each early school framed its own; the Theravāda Abhidhamma is the one preserved complete in Pali, drawing out what the suttas teach. The Sarvāstivāda school had seven books of its own, which survive in full only in Chinese (T 1536–1544).",
       "contents": [
         "Dhammasaṅgaṇī",
         "Vibhaṅga",

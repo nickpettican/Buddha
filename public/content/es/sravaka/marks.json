@@ -3,7 +3,7 @@
   "source": "Lakkhaṇa Sutta (DN 30); Milindaṭīkā (ochenta señales menores)",
   "major": {
     "1": {
-      "description": "Apoya el pie con firmeza y uniformidad, lo levanta de manera uniforme y toca el suelo por igual con toda la planta.",
+      "description": "Apoya el pie de manera uniforme, lo levanta de manera uniforme y toca el suelo por igual con toda la planta.",
       "meaning": "El fruto de vidas constantes en la conducta hábil: buenas acciones de cuerpo, palabra y mente, generosidad, observancia de los preceptos, honra a los padres y a los mayores. Como señal significa que ningún enemigo, interno o externo, puede detenerlo."
     },
     "2": {
@@ -11,7 +11,7 @@
       "meaning": "El fruto de haber traído seguridad y felicidad a muchos, disipando su miedo y dando con liberalidad. Presagia un gran séquito."
     },
     "3": {
-      "description": "Sus talones son alargados y largos.",
+      "description": "Sus talones son extendidos y largos.",
       "meaning": "El fruto de renunciar a matar, deponer la vara y la espada, y vivir con compasión hacia todos los seres. Presagia larga vida."
     },
     "4": {
@@ -28,7 +28,7 @@
     },
     "7": {
       "description": "Los empeines de sus pies son arqueados y altos.",
-      "meaning": "El fruto de un habla con sentido y con principios que enseñó y benefició a muchos. Presagia que llega a ser el primero entre los seres."
+      "meaning": "El fruto de un habla plena de sentido y de principios que enseñó y benefició a muchos. Presagia que llega a ser el primero entre los seres."
     },
     "8": {
       "description": "Sus pantorrillas son redondeadas como las de un antílope.",
@@ -43,7 +43,7 @@
       "meaning": "El fruto de reunir a familiares, amigos y compañeros largamente separados. Presagia muchos hijos heroicos."
     },
     "11": {
-      "description": "Es de color dorado; su piel brilla como el oro lustroso.",
+      "description": "Su tez es dorada; su piel brilla como el oro lustroso.",
       "meaning": "El fruto de un temple sereno ante la crítica, y de regalos de telas finas y suaves. Presagia la obtención de vestiduras finas."
     },
     "12": {
@@ -71,7 +71,7 @@
       "meaning": "El fruto de desear y procurar el bienestar de los demás y su libertad frente al declive. Presagia que nunca decae en ningún logro."
     },
     "18": {
-      "description": "Está lleno entre los hombros, sin hueco alguno.",
+      "description": "El espacio entre sus hombros es pleno, sin hueco alguno.",
       "meaning": "El fruto de buscar la prosperidad de los demás; señal de no decaer jamás."
     },
     "19": {
@@ -83,7 +83,7 @@
       "meaning": "El fruto de desear el bienestar de los demás y su libertad frente al declive."
     },
     "21": {
-      "description": "Su sentido del gusto es insuperable; papilas gustativas elevadas en su garganta distribuyen el sabor por igual.",
+      "description": "Su sentido del gusto es insuperable; unas papilas gustativas elevadas en su garganta distribuyen el sabor por igual.",
       "meaning": "El fruto de no haber dañado nunca a los seres con puño, piedra, vara ni espada. Presagia enfermedades escasas y un cuerpo apto para la meditación."
     },
     "22": {
@@ -107,7 +107,7 @@
       "meaning": "El fruto de un modo de vida honesto; señal de un séquito puro."
     },
     "27": {
-      "description": "Su lengua es grande, larga y esbelta.",
+      "description": "Su lengua es amplia, larga y fina.",
       "meaning": "El fruto de un habla amable, grata y sincera. Presagia una voz convincente y persuasiva."
     },
     "28": {
@@ -138,9 +138,9 @@
       "description": "Sus dedos están juntos, sin espacios entre ellos."
     },
     "2": {
-      "name": "Dedos graduados",
+      "name": "Dedos que se afinan gradualmente",
       "anchor": "hands",
-      "description": "Sus dedos se afinan de manera uniforme, cada uno graduado respecto al siguiente."
+      "description": "Sus dedos se afinan de manera uniforme, en proporción gradual unos con otros."
     },
     "3": {
       "name": "Dedos redondeados",
@@ -148,9 +148,9 @@
       "description": "Sus dedos son redondeados."
     },
     "4": {
-      "name": "Uñas de color cobre",
+      "name": "Uñas de color cobrizo",
       "anchor": "hands",
-      "description": "Sus uñas son del color del cobre."
+      "description": "Sus uñas son de color cobrizo."
     },
     "5": {
       "name": "Uñas prominentes",
@@ -198,9 +198,9 @@
       "description": "Sus miembros se inclinan a la derecha."
     },
     "14": {
-      "name": "Rótulas encantadoras por todos lados",
+      "name": "Rótulas armoniosas por todos lados",
       "anchor": "legs",
-      "description": "Sus rótulas son encantadoras desde cualquier lado."
+      "description": "Sus rótulas son armoniosas desde cualquier lado."
     },
     "15": {
       "name": "Genitales completos",
@@ -223,7 +223,7 @@
       "description": "Su ombligo gira a la derecha."
     },
     "19": {
-      "name": "Muslos como un plátano",
+      "name": "Muslos como el tallo de un plátano",
       "anchor": "legs",
       "description": "Sus muslos son hermosos, como el tallo de un plátano."
     },
@@ -233,7 +233,7 @@
       "description": "Sus brazos tienen la forma de la trompa de Erāvaṇa, el gran elefante."
     },
     "21": {
-      "name": "Miembros graduados",
+      "name": "Miembros que se afinan gradualmente",
       "anchor": "full",
       "description": "Sus miembros se afinan de manera uniforme."
     },
@@ -258,7 +258,7 @@
       "description": "Ningún miembro es demasiado grande ni demasiado pequeño."
     },
     "26": {
-      "name": "Miembros nada torpes",
+      "name": "Miembros ágiles y sin pesadez",
       "anchor": "full",
       "description": "Sus miembros son ágiles y nunca torpes."
     },
@@ -268,7 +268,7 @@
       "description": "Sus miembros están libres de manchas e imperfecciones."
     },
     "28": {
-      "name": "Miembros graduados y agradables",
+      "name": "Miembros armoniosos y agradables",
       "anchor": "full",
       "description": "Sus miembros son de formas uniformes y agradables."
     },
@@ -340,7 +340,7 @@
     "42": {
       "name": "Líneas bien formadas en las manos",
       "anchor": "hands",
-      "description": "Las líneas de sus manos son bien formadas y agradables."
+      "description": "Las líneas de sus manos están bien formadas y son agradables."
     },
     "43": {
       "name": "Un cuerpo proporcionado",
@@ -350,7 +350,7 @@
     "44": {
       "name": "Mejillas llenas",
       "anchor": "face",
-      "description": "Sus mejillas son llenas."
+      "description": "Tiene las mejillas llenas."
     },
     "45": {
       "name": "Ojos largos y grandes",
@@ -395,7 +395,7 @@
     "53": {
       "name": "Una cabeza con forma de parasol",
       "anchor": "crown",
-      "description": "Su cabeza es encantadora, con forma de parasol."
+      "description": "Su cabeza es hermosa, con forma de parasol."
     },
     "54": {
       "name": "Una frente amplia y radiante",
@@ -530,7 +530,7 @@
     "80": {
       "name": "Un halo enjoyado",
       "anchor": "full",
-      "description": "Porta un hermoso halo, como una guirnalda de luz enjoyada."
+      "description": "Lo rodea un hermoso halo, como una guirnalda de luz enjoyada."
     }
   }
 }
