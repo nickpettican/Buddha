@@ -1,5 +1,6 @@
 // Run after a build: node tools/check-seo.mjs. Every address in the sitemap must have a file whose
 // canonical is itself and whose translations point back, and no restricted passage may leak into the HTML.
+// Addresses that leave out English or Mahāyāna (/deeds.html) must hold that same page.
 import assert from 'node:assert/strict';
 import { existsSync, readFileSync } from 'node:fs';
 import { LANGS } from '../src/js/lang.js';
@@ -23,8 +24,12 @@ for (const url of urls) {
   titles.add(html.match(/<title>(.+)<\/title>/)[1]);
 
   const parts = new URL(url).pathname.split('/');
-  const lang = parts.find((s) => LANGS.includes(s)) ?? 'en';
-  const mode = parts.find((s) => s in MODES) ?? 'mahayana';
+  const lang = parts.find((s) => LANGS.includes(s));
+  const mode = parts.find((s) => s in MODES);
+  assert(lang && mode, `no language or vehicle in ${url}`);
+  for (const short of [url.replace('/en/', '/'), url.replace('/mahayana/', '/'), url.replace('/en/', '/').replace('/mahayana/', '/')]) {
+    assert.equal(read(short), html, `${short} differs from ${url}`);
+  }
   const page = parts.at(-1).replace('.html', '') || 'index';
   if (page === 'marks') continue;
   const data = readFileSync(`public/content/${lang}/${mode}/${page === 'index' ? 'landing' : page}.json`, 'utf8');

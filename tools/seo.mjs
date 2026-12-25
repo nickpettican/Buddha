@@ -61,9 +61,9 @@ function render(html, page, lang, mode, pages) {
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="${t('ogImageAlt', null, lang)}" />
-  <meta name="twitter:card" content="summary_large_image" />${url === `${SITE}/` ? `
+  <meta name="twitter:card" content="summary_large_image" />${page === 'index' && lang === 'en' && mode === 'mahayana' ? `
   <script type="application/ld+json">${JSON.stringify({
-    '@context': 'https://schema.org', '@type': 'WebSite', name: t('siteTitle', null, lang), url,
+    '@context': 'https://schema.org', '@type': 'WebSite', name: t('siteTitle', null, lang), url: `${SITE}/`,
   })}</script>` : ''}`;
 
   const links = [
@@ -94,9 +94,13 @@ export default function seo() {
         const urls = [];
         for (const page of pages) for (const lang of LANGS) for (const mode of Object.keys(MODES)) {
           const { out, url } = render(sources[page], page, lang, mode, pages);
-          const fileName = address(page, lang, mode).slice(1).replace(/(^|\/)$/, '$1index.html');
-          if (bundle[fileName]) bundle[fileName].source = out;
-          else this.emitFile({ type: 'asset', fileName, source: out });
+          // Addresses may leave out English or Mahāyāna (/, /deeds.html, /es/, /sravaka/deeds.html).
+          // They hold the same page, whose canonical is the full address.
+          for (const l of lang === 'en' ? [lang, ''] : [lang]) for (const m of mode === 'mahayana' ? [mode, ''] : [mode]) {
+            const fileName = address(page, l, m).slice(1).replace(/(^|\/)$/, '$1index.html');
+            if (bundle[fileName]) bundle[fileName].source = out;
+            else this.emitFile({ type: 'asset', fileName, source: out });
+          }
           if (url) urls.push(url);
         }
         this.emitFile({ type: 'asset', fileName: 'sitemap.xml', source: `<?xml version="1.0" encoding="UTF-8"?>

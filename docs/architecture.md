@@ -48,7 +48,7 @@ landing.js, marks-page.js, pages.js  ── page controllers       → use all o
 ## The mode (yana) system — `src/js/mode.js`
 
 - `MODES` — the three modes with `label` (full Sanskrit) and `short` names.
-- `getMode()` reads the address (`/sravaka/…`), then `localStorage.yana`, defaulting to `mahayana` if unset/invalid.
+- `getMode()` reads the address (`/en/sravaka/…`), then `localStorage.yana`, defaulting to `mahayana` if unset/invalid.
 - `setMode(mode)` runs the transition: shows the `.mode-veil` overlay, writes
   `localStorage.yana`, sets `data-mode` on `<html>`, updates the address and title, re-syncs the header, then
   dispatches a `modechange` CustomEvent. Pages listen for it and re-render. **No navigation, no reload.**
@@ -87,8 +87,11 @@ After any render that may contain restricted passages, call
 ## Addresses and search engines — `tools/seo.mjs`
 
 Search engines read addresses and HTML, not localStorage, and have no WebGL. A Vite
-plugin therefore writes each page out once per language and mode, 42 files in all:
-`/deeds.html`, `/es/deeds.html`, `/sravaka/deeds.html`, `/es/sravaka/deeds.html`…
+plugin therefore writes each page out once per language and mode, 42 in all:
+`/en/mahayana/deeds.html`, `/es/mahayana/deeds.html`, `/en/sravaka/deeds.html`…
+Addresses that leave out English or Mahāyāna (`/`, `/deeds.html`, `/es/deeds.html`,
+`/sravaka/deeds.html`) are copies of the same page with the full address as canonical; in
+the browser the missing part is the reader's last choice.
 Each has its own title, description, canonical, `hreflang` and sharing tags, plus the
 page's text in a `<noscript>` (restricted passages give their name only). It also writes
 `sitemap.xml` and `robots.txt`. The Śrāvaka kāyas page is `noindex` and left out of the

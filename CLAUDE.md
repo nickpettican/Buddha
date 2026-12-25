@@ -44,10 +44,10 @@ only after "Accept", localStorage `cookies`), `viewer.js` (three.js scene + came
   **No navigation, no reload.**
 - Changing **language** *does* load a page (the picker is plain links): the
   header/content are built once at load from `t()` strings.
-- **Every language and mode has its own address** (`/es/sravaka/deeds.html`; English and
-  Mahāyāna are left out), and the address wins over localStorage. The build writes these
-  pages, their head tags, `sitemap.xml` and `robots.txt` (`tools/seo.mjs`; check a build
-  with `node tools/check-seo.mjs`). So: links between pages stay relative, asset and
+- **Every language and mode has its own address** (`/en/sravaka/deeds.html`), and the
+  address wins over localStorage. Shorter ones (`/deeds.html`, `/sravaka/deeds.html`) still
+  open, with the full address as canonical. The build writes these pages, their head tags,
+  `sitemap.xml` and `robots.txt` (`tools/seo.mjs`; check a build with `node tools/check-seo.mjs`). So: links between pages stay relative, asset and
   content URLs start with `/`.
 - Pages must render their text without the 3D: search engines have no WebGL.
 - Kāyas nav link is hidden in Śrāvaka mode (doctrine is Mahā/Vajra only).

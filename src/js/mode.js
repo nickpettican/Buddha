@@ -23,11 +23,10 @@ export function getMode() {
   return m in MODES ? m : 'mahayana';
 }
 
-// The address and title of a page in one language and vehicle. The defaults (English,
-// Mahāyāna) stay out of the address. Also used by the build: see tools/seo.mjs.
+// The address and title of a page in one language and vehicle, both always in the address.
+// Also used by the build: see tools/seo.mjs.
 export function address(page, lang, mode) {
-  const dirs = [lang !== 'en' && lang, mode !== 'mahayana' && mode].filter(Boolean);
-  return ['', ...dirs, page === 'index' ? '' : `${page}.html`].join('/');
+  return ['', ...[lang, mode].filter(Boolean), page === 'index' ? '' : `${page}.html`].join('/');
 }
 
 export function pageTitle(page, lang, mode) {

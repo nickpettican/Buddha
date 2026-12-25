@@ -13,7 +13,7 @@ in the repo root is the one-page orientation; these files are the depth behind i
 ## The shape of the thing
 
 One site, **three modes** — Śrāvakayāna, Mahāyāna, Vajrayāna. The active mode is
-in the address (`/sravaka/…`), or else in `localStorage.yana`, and mirrored to `data-mode` on `<html>`. It
+in the address (`/en/sravaka/…`), or else in `localStorage.yana`, and mirrored to `data-mode` on `<html>`. It
 drives three things at once:
 
 1. **Theme** — each mode is a `[data-mode="…"]` block of CSS custom properties in `src/styles/main.css`.
